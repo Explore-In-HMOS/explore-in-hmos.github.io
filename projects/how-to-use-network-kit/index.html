@@ -55,7 +55,7 @@ The goal is to ensure stable, secure, and bug-free networking in HarmonyOS appli
 <h1>Tech Stack</h1>
 <ul>
 <li><strong>Languages</strong>: ArkTS/ArkUI</li>
-<li><strong>Frameworks</strong>: HarmonyOS SDK 5.0.0.25</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 5.1.0(18)</li>
 <li><strong>Tools</strong>: DevEco Studio 5.0.1.403</li>
 <li><strong>Libraries</strong>:
 <ul>
@@ -67,31 +67,31 @@ The goal is to ensure stable, secure, and bug-free networking in HarmonyOS appli
 </ul>
 <h1>Directory Structure</h1>
 <pre><code>entry/src/main/ets/
-
 |---entryability
 | |---EntryAbility.ets
 |---entrybackupability
-| |---EntryBackupAbility.ets  
-|---ui
-| |---pages
-| | |---Index.ets
-| | |---HttpPage.ets
-| | |---TcpSocket.ets
-| | |---WebSocket.ets
-| | 
-| |---utils
-| | |---PermissionUtils.ets
-| | 
-| 
-
+| |---EntryBackupAbility.ets
+|---pages
+| |---Index.ets
+| |---HttpPage.ets
+| |---TcpSocket.ets
+| |---WebSocket.ets
+|---utils
+| |---PermissionsUtil.ets
 </code></pre>
 <h1>Constraints and Restrictions</h1>
 <h2>Supported Devices</h2>
 <ul>
 <li>Huawei Watch 5</li>
 </ul>
-<h1>LICENSE</h1>
-<p>ArcList is distributed under the terms of the MIT License.
+<h2>Limitations</h2>
+<ul>
+<li>The tests use public echo servers (jsonplaceholder.typicode.com, echo.websocket.org, tcpbin.com), so the watch needs internet access.</li>
+<li>Set <code>bindAddress</code> in <code>TcpSocket.ets</code> to the watch's local IP address before running the TCP test.</li>
+<li>Set <code>streamByteUrl</code> in <code>HttpPage.ets</code> to a URL that returns a large response before running the streaming test.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Use Network Kit</strong> is distributed under the terms of the MIT License.
 See the <a href="https://github.com/Explore-In-HMOS/how-to-use-network-kit/blob/main/LICENSE">LICENSE</a> for more information.</p>
 </section>
   <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-2d-path-engine/" data-platform="watch" data-search="how to build 2d path engine how-to-build-2d-path-engine arkgraphics2d path codelab for harmonyos watches with interactive stroke effects, path inspection and geometric transformations on a round screen. arkgraphics2d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch path-rendering smartwatch vector-graphics wearable abilitykit arkgraphics2d arkui imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 2D Path Engine</strong><span class="desc">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Image Kit</span></span></a><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a></div></section>

@@ -48,7 +48,7 @@ Demonstrates message transmission, file transfer, and device management using We
 <p><strong>P2P Communication Setup:</strong></p>
 <ul>
 <li><code>p2pClient.setPeerPkgName(&quot;&quot;)</code> // Set peer package name
-// Set peer fingerprint (For Smart Next Watch(like watch5) use appID, for <a href="https://developer.huawei.com/consumer/en/doc/connectivity-guides/signature-0000001053969657">lite(like gt/fit/d/ultimate series)/smart wearable(watch4/3)</a>)</li>
+// Set peer fingerprint (for HarmonyOS smart watches like Watch 5, use the app ID; for <a href="https://developer.huawei.com/consumer/en/doc/connectivity-guides/signature-0000001053969657">SportWatch (Lite Wearable) devices like the GT/Fit/D/Ultimate series and older smart watches like Watch 4/3, use the signing fingerprint</a>)</li>
 <li><code>p2pClient.setPeerFingerPrint(&quot;&quot;)</code> Set peer fingerprint</li>
 </ul>
 <p>Documentation Link:</p>
@@ -133,14 +133,14 @@ Demonstrates message transmission, file transfer, and device management using We
 <h2>Requirements</h2>
 <ul>
 <li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/applying-wearengine-0000001050777982">Applying for the Wear Engine Service</a></li>
-<li>Huawei Health App need to be installed on Phone</li>
+<li>Huawei Health app installed on the phone</li>
 <li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/integrating-phone-sdk-0000001051137958">Wear Engine SDK</a></li>
 <li>Paired Huawei wearable</li>
 <li>Device Manager permissions</li>
-<li>Configured peer fingerprints (SportWatch/Lite Wearable or smart wearable)</li>
+<li>Configured peer package name and fingerprint (<code>YOUR_WEARABLE_PACKAGE_NAME</code>, <code>YOUR_WEARABLE_FINGERPRINT</code> in <code>P2pManager.kt</code>)</li>
 </ul>
-<h1>LICENSE</h1>
-<p>[Mobile to Watch] WearEngine Message &amp; File Send/Receiver is distributed under the terms of the MIT License.
+<h1>License</h1>
+<p><strong>[Mobile to Watch] WearEngine Message &amp; File Send/Receiver</strong> is distributed under the terms of the MIT License.
 See the <a href="https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch/blob/main/LICENSE">license</a> for more information.</p>
 </section>
   <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/moveo-mobile/" data-platform="other" data-search="moveo mobile moveo-mobile android companion for moveo using huawei wear engine for discovery, connection monitoring and watch-to-phone health-data exchange. android health-data huawei jetpack-compose kotlin p2p wear-engine wearengine "><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/moveo-mobile/main/screenshots/img1.jpg" alt="Moveo Mobile screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Moveo Mobile</strong><span class="desc">Android companion for Moveo using Huawei Wear Engine for discovery, connection monitoring and watch-to-phone health-data exchange.</span><span class="meta"><i class="pf other">Android / iOS phone</i></span></span></a><a class="card" href="../../projects/wear-engine-ios-to-watch-file-message/" data-platform="other" data-search="wear engine ios to watch file message wear-engine-ios-to-watch-file-message swiftui sample for huawei wear engine on ios with watch messaging, device discovery and app reachability/version checks. huawei ios messaging p2p swift swiftui wear-engine wearengine "><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-ios-to-watch-file-message/main/screenshots/preview_01.png" alt="Wear Engine iOS To Watch File Message screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Wear Engine iOS To Watch File Message</strong><span class="desc">SwiftUI sample for Huawei Wear Engine on iOS with watch messaging, device discovery and app reachability/version checks.</span><span class="meta"><i class="pf other">Android / iOS phone</i></span></span></a></div></section>
