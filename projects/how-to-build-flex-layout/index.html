@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Flex Layout: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkUI Flex layout codelab for HarmonyOS watches demonstrating growth ratios, shrinking, reversed direction and wrapped content on round screens."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-flex-layout/"><meta property="og:title" content="How To Build Flex Layout: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkUI Flex layout codelab for HarmonyOS watches demonstrating growth ratios, shrinking, reversed direction and wrapped content on round screens."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-flex-layout/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Flex Layout", "description": "ArkUI Flex layout codelab for HarmonyOS watches demonstrating growth ratios, shrinking, reversed direction and wrapped content on round screens.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-flex-layout", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, flexbox, harmonyos, harmonyos-next, huawei-watch, responsive-layout, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS1.png" alt="How To Build Flex Layout screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS2.png" alt="How To Build Flex Layout screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS3.png" alt="How To Build Flex Layout screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Flex Layout</h1>
+      <p class="lead">ArkUI Flex layout codelab for HarmonyOS watches demonstrating growth ratios, shrinking, reversed direction and wrapped content on round screens.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 5.1.0(18)+, API 23 and below</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-flex-layout">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-flex-layout.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-flex-layout.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aflexbox&type=repositories">flexbox</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aresponsive-layout&type=repositories">responsive-layout</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A wearable codelab app for the ArkUI <strong>Flex</strong> container. A round-screen swiper routes to three full-screen pages, each
+isolating one axis of Flex behaviour: <strong>AxisPage</strong> (distributing leftover space), <strong>AdaptPage</strong> (running out of space),
+and <strong>WrapPage</strong> (multi-line flow). Shared tile faces come from global <code>@Builder</code> functions so every page renders an
+identical metric card.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-flex-layout/main/screenshots/SS3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Swipe through three Flex demos, each one full-screen and self-contained.</li>
+<li><strong>AxisPage</strong> — split leftover main-axis space by <code>flexGrow</code> ratio (2:1 and 1:1:1), and flip reading order with
+<code>FlexDirection.RowReverse</code>. Tap a support tile to promote it to hero.</li>
+<li><strong>AdaptPage</strong> — squeeze a metric strip with a slider and watch it degrade: tiles yield width by <code>flexShrink</code> weight,
+stop at a <code>constraintSize</code> floor, then drop by <code>displayPriority</code>. Tap a tile to pin it.</li>
+<li><strong>WrapPage</strong> — reflow activity chips across lines with <code>FlexWrap.Wrap</code>, adjust the chip count, and toggle gap density
+via <code>space.main</code> / <code>space.cross</code>.</li>
+<li>Round-screen navigation — hand-drawn page crumbs replace the native Swiper indicator, which the circular bezel clips.</li>
+</ul>
+<h1>Technology</h1>
+<h3>Stack</h3>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 5.1.0(18)+, API 23 and below</li>
+<li><strong>Tools</strong>: DevEco Studio Version 5.1.0.828+</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.ArkUI</code> (UI Components &amp; Layouts — <code>LengthMetrics</code>)</li>
+</ul>
+</li>
+</ul>
+<h3>Flex Properties Covered</h3>
+<p><strong>Container properties</strong> (passed to the <code>Flex({ ... })</code> constructor):</p>
+<ul>
+<li><code>direction</code> — which way tiles line up. Left-to-right everywhere; <code>RowReverse</code> flips AxisPage around.</li>
+<li><code>justifyContent</code> — where tiles sit along the row when there is space left over.</li>
+<li><code>alignItems</code> — how tiles line up top-to-bottom. Centred for tile rows, full-height for the AdaptPage strip.</li>
+<li><code>wrap</code> — lets WrapPage chips drop to a new line instead of being squeezed.</li>
+<li><code>alignContent</code> — spreads those wrapped lines evenly down the screen.</li>
+<li><code>space</code> — the gap between tiles. <code>main</code> along the row, <code>cross</code> between lines on WrapPage.</li>
+</ul>
+<p><strong>Child properties</strong> (chained onto children of a <code>Flex</code>):</p>
+<ul>
+<li><code>flexGrow</code> — how big a share of the row each tile takes. 2 makes a tile twice as wide as 1.</li>
+<li><code>flexBasis</code> — the width a tile asks for before growing or shrinking. <code>0</code> on AxisPage.</li>
+<li><code>flexShrink</code> — how readily a tile gives up width when the row gets tight. <code>0</code> means it never does.</li>
+<li><code>displayPriority</code> — which tile disappears first once nothing more can be given up.</li>
+<li><code>alignSelf</code> — lets one pinned tile ignore the row's vertical alignment and stretch full-height.</li>
+<li><code>constraintSize</code> — the smallest width a tile will accept. It stops shrinking here.
+|</li>
+</ul>
+<h3>Key Technical Implementations</h3>
+<ul>
+<li><strong>Set <code>flexBasis(0)</code> before using <code>flexGrow</code>.</strong> Otherwise the ratio only splits the space left over after each tile's
+natural width, so a 2:1 ratio does not actually look 2:1.</li>
+<li><strong>Shrinking has to stop before dropping can start.</strong> With <code>flexShrink</code> alone tiles just keep getting narrower and the
+row never runs out of room, so <code>displayPriority</code> never comes into play. A <code>constraintSize</code> minimum width is what
+puts the brakes on. Worth checking on a real watch, not just the Previewer.</li>
+<li><strong>Global <code>@Builder</code> functions</strong> live in <code>MetricCommon.ets</code> outside any struct and are called without <code>this.</code>, so all
+three pages share the same tile face.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>FlexCodelab
+|--- entry/src/main/ets/
+| |--- pages/
+| | |--- Index.ets              # Swiper host and page routing
+| |
+| |--- view/
+| | |--- AxisPage.ets           # flexGrow / flexBasis / FlexDirection demo
+| | |--- AdaptPage.ets          # flexShrink / displayPriority / alignSelf demo
+| | |--- WrapPage.ets           # FlexWrap / alignContent / space demo
+| | |--- MetricCommon.ets       # Global Builders and per-key config functions
+| |
+| |--- model/
+| | |--- HealthData.ets         # Metric type and sample data
+| | |--- Theme.ets              # Color and radius tokens
+|--- screenshots/           # UI Preview images for documentation
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS wearable emulator (UI, navigation, web page, lifecycle logs)</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>Targets API 23 and below.</li>
+<li><code>flexShrink</code> defaults to <code>1</code> under a <code>Flex</code> parent but <code>0</code> under <code>Row</code> / <code>Column</code>. This is the most common cause of a
+layout changing when the container is swapped.</li>
+<li><code>Flex</code> resolves grow/shrink with an extra measure pass, so it is slower than <code>Row</code> / <code>Column</code>. Prefer the simpler
+containers where the resolution is not needed.</li>
+</ul>
+<h1>License</h1>
+<p><strong>FlexCodelab</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-flex-layout/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

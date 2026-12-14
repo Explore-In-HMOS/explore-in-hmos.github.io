@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build 2D Path Engine: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-2d-path-engine/"><meta property="og:title" content="How To Build 2D Path Engine: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-2d-path-engine/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build 2D Path Engine", "description": "ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-2d-path-engine", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkgraphics2d, arkts, arkui, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, path-rendering, smartwatch, vector-graphics, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_2.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build 2D Path Engine</h1>
+      <p class="lead">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-2d-path-engine">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-2d-path-engine.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-2d-path-engine.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkgraphics2d/">ArkGraphics2D</a><span>ArkUI</span><a href="../../kits/image-kit/">Image Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkgraphics2d&type=repositories">arkgraphics2d</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Apath-rendering&type=repositories">path-rendering</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Avector-graphics&type=repositories">vector-graphics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How To Build 2D Path Engine</strong> is a HarmonyOS wearable codelab that walks through seven ArkGraphics2D modules
+on a single round screen. Each step focuses on one module, shows a compact step indicator, and lets the user
+feel its effect on the same editable path.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" loading="lazy" alt="Step 1 PathEffect" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_2.png" loading="lazy" alt="Step 6 Sampling comparison" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Step 1 — PathEffect</strong>
+<ul>
+<li>Try: Tap a chip (<code>Dash</code>, <code>Corner</code>, <code>Sketch</code>, <code>Compose</code>) and scrub the ArcSlider.</li>
+<li>Observe: The same path keeps its geometry, but the stroke style changes.</li>
+<li>API used: <code>drawing.PathEffect.createDashPathEffect</code>, <code>createCornerPathEffect</code>, <code>createDiscretePathEffect</code>,
+<code>createComposePathEffect</code>.</li>
+</ul>
+</li>
+<li><strong>Step 2 — PathIterator</strong>
+<ul>
+<li>Try: Stay on the step and watch the overlay.</li>
+<li>Observe: Large blue dots mark cubic endpoints; small dots mark cubic control handles.</li>
+<li>API used: <code>drawing.PathIterator.next(buffer)</code> with <code>PathIteratorVerb</code> switching on <code>MOVE</code>, <code>CUBIC</code>, <code>CLOSE</code>.</li>
+</ul>
+</li>
+<li><strong>Step 3 — Matrix</strong>
+<ul>
+<li>Try: Rotate the ArcSlider on the right edge.</li>
+<li>Observe: The whole path rotates around the canvas center while the step indicator stays out of the way.</li>
+<li>API used: <code>drawing.Matrix.setRotation(deg, cx, cy)</code> plus <code>canvas.concatMatrix(matrix)</code>.</li>
+</ul>
+</li>
+<li><strong>Step 4 — Region</strong>
+<ul>
+<li>Try: Move to the Region step.</li>
+<li>Observe: A tinted right-half region appears and the stroke is clipped to it.</li>
+<li>API used: <code>drawing.Region.setPath(path, bounds)</code>, <code>Region.op(...)</code>, <code>canvas.clipRegion(region, ClipOp.INTERSECT)</code>.</li>
+</ul>
+</li>
+<li><strong>Step 5 — RectUtils</strong>
+<ul>
+<li>Try: Drag a yellow hit rectangle around any anchor.</li>
+<li>Observe: The dragged anchor fills its hit rectangle while it follows the finger.</li>
+<li>API used: <code>drawing.RectUtils.contains(rect, x, y)</code>.</li>
+</ul>
+</li>
+<li><strong>Step 6 — SamplingOptions</strong>
+<ul>
+<li>Try: Move to the Sampling step.</li>
+<li>Observe: The same trace bitmap is drawn on both halves of the canvas — the left half uses <code>NEAREST</code>, the
+right half uses <code>LINEAR</code>. The filter difference is visible in the rings.</li>
+<li>API used: <code>new drawing.SamplingOptions(drawing.FilterMode.FILTER_MODE_NEAREST)</code>,
+<code>new drawing.SamplingOptions(drawing.FilterMode.FILTER_MODE_LINEAR)</code>,
+<code>canvas.drawImageRect(bitmap, dst, samplingOptions)</code>.</li>
+</ul>
+</li>
+<li><strong>Step 7 — Lattice</strong>
+<ul>
+<li>Try: Move to the Lattice step.</li>
+<li>Observe: A small 30×30 frame bitmap is stretched across the canvas; the four corners keep their original
+size while the edges stretch.</li>
+<li>API used: <code>drawing.Lattice.createImageLattice(xDivs, yDivs, 2, 2)</code>,
+<code>canvas.drawImageLattice(bitmap, lattice, dstRect, FilterMode.FILTER_MODE_NEAREST)</code>.</li>
+</ul>
+</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio NEXT</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.ArkGraphics2D</code> — <code>drawing.Path</code>, <code>PathEffect</code>, <code>PathIterator</code>, <code>Matrix</code>, <code>Region</code>, <code>RectUtils</code>,
+<code>SamplingOptions</code>, <code>Lattice</code>, <code>displaySync</code></li>
+<li><code>@kit.ArkUI</code> — <code>RenderNode</code>, <code>FrameNode</code>, <code>NodeController</code>, <code>DrawContext</code>, <code>ArcSlider</code></li>
+<li><code>@kit.ImageKit</code> — <code>image.PixelMap</code></li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/ets/
+├── components/
+│   ├── ControlPanel.ets           # Compact step pager, effect chips, ArcSlider
+│   └── PathLabCanvas.ets          # NodeContainer host, drag gesture, displaySync loop
+├── constants/
+│   └── PathLabConfig.ets          # Layout, palette, parameter ranges, default anchors
+├── entryability/
+│   └── EntryAbility.ets
+├── entrybackupability/
+│   └── EntryBackupAbility.ets
+├── model/
+│   ├── EffectMode.ets             # Dash / Corner / Sketch / Compose
+│   ├── LessonStep.ets             # Seven codelab steps and helpers
+│   └── PathLabState.ets           # Observed editor state
+├── pages/
+│   └── Index.ets                  # Navigation host and Stack overlay layout
+├── render/
+│   ├── PathLabRenderNode.ets      # RenderNode subclass; step-based draw flow
+│   └── RenderCache.ets            # Cached pens, brushes, sampling, regions
+├── services/
+│   ├── DrawingService.ets         # Pen, Brush, PathEffect factories
+│   ├── MatrixController.ets       # Rotation builder and inverse mapping
+│   └── RegionHelper.ets           # Path region and right-half clip
+└── utils/
+    ├── LatticeFrame.ets           # Frame PixelMap and Lattice for Step 7
+    ├── PathCache.ets              # Memoized editable path and length
+    ├── PathFactory.ets            # Catmull-Rom cubic path through anchors
+    └── TraceBitmap.ets            # Procedural target bitmap for Steps 6 and 7
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>DevEco Studio Simulator</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Build 2D Path Engine</strong> is distributed under the terms of the MIT License.</p>
+<p>See the <a href="https://github.com/Explore-In-HMOS/how-to-build-2d-path-engine/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-network-usage-dashboard/" data-platform="watch" data-search="how to build network usage dashboard how-to-build-network-usage-dashboard network diagnostics for harmonyos watches with metered status, certificate trust checks, mdns discovery and traffic-counter availability. arkts arkui certificates codelab deveco-studio diagnostics harmonyos harmonyos-next huawei-watch mdns networking smartwatch wearable abilitykit arkdata arkui basicserviceskit networkkit notificationkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/1.png" alt="How To Build Network Usage Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Network Usage Dashboard</strong><span class="desc">Network diagnostics for HarmonyOS watches with metered status, certificate trust checks, mDNS discovery and traffic-counter availability.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit, Network Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

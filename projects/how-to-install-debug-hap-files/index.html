@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Install Debug HAP Files: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Setup guide for Huawei watches: enable developer options, connect DevEco Studio over Wi-Fi and install debug HAP files with HDC commands."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-install-debug-hap-files/"><meta property="og:title" content="How To Install Debug HAP Files: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Setup guide for Huawei watches: enable developer options, connect DevEco Studio over Wi-Fi and install debug HAP files with HDC commands."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-install-debug-hap-files/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Install Debug HAP Files", "description": "Setup guide for Huawei watches: enable developer options, connect DevEco Studio over Wi-Fi and install debug HAP files with HDC commands.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-install-debug-hap-files", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, debugging, deveco-studio, developer-options, hap, harmonyos, harmonyos-next, hdc, huawei-watch, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/1.png" alt="How To Install Debug HAP Files screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/2.png" alt="How To Install Debug HAP Files screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/3.png" alt="How To Install Debug HAP Files screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/4.png" alt="How To Install Debug HAP Files screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Install Debug HAP Files</h1>
+      <p class="lead">Setup guide for Huawei watches: enable developer options, connect DevEco Studio over Wi-Fi and install debug HAP files with HDC commands.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-install-debug-hap-files">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-install-debug-hap-files.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-install-debug-hap-files.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adebugging&type=repositories">debugging</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveloper-options&type=repositories">developer-options</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahap&type=repositories">hap</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahdc&type=repositories">hdc</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How to Install Debug HAP Files</strong> demonstrates how to prepare Huawei Smart Wearable devices for HarmonyOS application development and
+debugging. It provides a step-by-step guide to setting up the development environment, enabling Developer Options,
+establishing an HDC connection, and installing <code>.hap</code> files on a physical Huawei Watch.</p>
+<p>The application is developed using ArkTS and ArkUI with the MVVM architecture, offering an interactive guide with step
+navigation and progress tracking.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/1.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/2.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/3.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-install-debug-hap-files/main/screenshots/4.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Configuring DevEco Studio and preparing the HarmonyOS development environment.</li>
+<li>Enabling Developer Options and HDC debugging on Huawei Smart Wearable devices.</li>
+<li>Connecting a Huawei Watch to DevEco Studio over Wi-Fi.</li>
+<li>Using HDC commands to retrieve device information and install <code>.hap</code> files.</li>
+<li>Following step-by-step instructions to deploy and debug HarmonyOS applications on physical wearable devices.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Language:</strong> ArkTS</li>
+<li><strong>Framework:</strong> HarmonyOS SDK (project-specific version)</li>
+<li><strong>Tools:</strong> DevEco Studio, HDC (HarmonyOS Device Connector)</li>
+<li><strong>Architecture:</strong> MVVM (Model-View-ViewModel)</li>
+<li><strong>Libraries:</strong>
+<ul>
+<li><strong>ArkUI:</strong> Used to build the interactive wearable user interface.</li>
+<li><strong>Ability Kit:</strong> Used for the application lifecycle and entry ability.</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/
+├── ets/
+│   ├── entryability/
+│   │   └── EntryAbility.ets       # Application entry point
+│   ├── model/
+│   │   └── GuideModels.ets       # Guide chapters and step models
+│   ├── pages/
+│   │   └── Index.ets             # Main screen and navigation
+│   ├── services/
+│   │   └── GuideRules.ets        # Progress and completion calculations
+│   ├── view/
+│   │   ├── WatchHeader.ets       # Reusable watch header
+│   │   ├── ChapterCard.ets       # Chapter selection component
+│   │   ├── CommonCard.ets        # Reusable card component
+│   │   └── StepCard.ets          # Step-by-step instruction component
+│   └── viewmodel/
+│       └── GuideViewModel.ets    # Navigation, state and progress logic
+├── module.json5
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Install Debug HAP Files</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-install-debug-hap-files/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

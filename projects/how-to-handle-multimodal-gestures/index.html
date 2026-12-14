@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Handle Multimodal Gestures: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Multimodal input codelab for HarmonyOS watches combining touch pan, digital crown rotation and accelerometer wrist tilt with per-frame updates."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-handle-multimodal-gestures/"><meta property="og:title" content="How To Handle Multimodal Gestures: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Multimodal input codelab for HarmonyOS watches combining touch pan, digital crown rotation and accelerometer wrist tilt with per-frame updates."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-handle-multimodal-gestures/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss2.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Handle Multimodal Gestures", "description": "Multimodal input codelab for HarmonyOS watches combining touch pan, digital crown rotation and accelerometer wrist tilt with per-frame updates.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-handle-multimodal-gestures", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "accelerometer, arkts, arkui, codelab, deveco-studio, digital-crown, display-sync, gestures, harmonyos, harmonyos-next, huawei-watch, input-handling, sensor-service-kit, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss2.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss1.gif" alt="How To Handle Multimodal Gestures screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss2.png" alt="How To Handle Multimodal Gestures screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Handle Multimodal Gestures</h1>
+      <p class="lead">Multimodal input codelab for HarmonyOS watches combining touch pan, digital crown rotation and accelerometer wrist tilt with per-frame updates.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-handle-multimodal-gestures">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-handle-multimodal-gestures.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-handle-multimodal-gestures.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><a href="../../kits/arkgraphics2d/">ArkGraphics2D</a><span>ArkUI</span><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaccelerometer&type=repositories">accelerometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adigital-crown&type=repositories">digital-crown</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adisplay-sync&type=repositories">display-sync</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Agestures&type=repositories">gestures</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ainput-handling&type=repositories">input-handling</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to combine three inputs on one object: touch pan, digital crown rotation, and wrist tilt from the accelerometer. The app collects continuous gestures between frames and applies them one time per frame. A low-pass filter and a deadzone remove wrist jitter from the accelerometer. The app starts and stops the sensor and the frame callback with the page lifecycle.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss1.gif" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/main/screenshots/ss2.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Collect continuous pan deltas and crown steps, and apply them one time per display frame</li>
+<li>Continue a pan with inertia after the finger leaves the screen</li>
+<li>Keep an object inside a round area with a polar clamp</li>
+<li>Smooth accelerometer data with a low-pass filter</li>
+<li>Remove wrist jitter with a radial deadzone that has no jump at its edge</li>
+<li>Give touch priority over tilt</li>
+<li>Stop the sensor and the frame callback when the page is not visible</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, Hypium</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.ArkUI</code> (<code>PanGesture</code>, <code>onDigitalCrown</code>, <code>Polyline</code>)</li>
+<li><code>@kit.ArkGraphics2D</code> (<code>displaySync</code>)</li>
+<li><code>@kit.SensorServiceKit</code> (<code>sensor</code>)</li>
+<li><code>@kit.ArkData</code> (<code>preferences</code>)</li>
+<li><code>@ohos/hypium</code> (unit tests)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.ACCELEROMETER</li>
+</ul>
+<h2>Inputs</h2>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Function</th>
+<th>Source shown</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pan (one finger)</td>
+<td>Moves the object</td>
+<td><code>TOUCH</code></td>
+</tr>
+<tr>
+<td>Digital crown</td>
+<td>Changes the zoom of the object (0.5 to 2.0)</td>
+<td><code>CROWN</code></td>
+</tr>
+<tr>
+<td>Wrist tilt</td>
+<td>Moves the object at a speed that increases with the tilt</td>
+<td><code>TILT</code></td>
+</tr>
+<tr>
+<td>No input</td>
+<td>The object does not move</td>
+<td><code>IDLE</code></td>
+</tr>
+</tbody>
+</table>
+<p>The source label at the top of the screen and the color of the object show the active source. You can use pan and the crown at the same time, because the crown changes the zoom and not the position.</p>
+<h2>Gesture Accumulation</h2>
+<p><code>GestureAccumulator</code> collects input between two frames:</p>
+<ul>
+<li><code>PanGesture</code> gives the total offset since the start of the pan. The app adds only the new part of each event.</li>
+<li>Crown events add their rotation in degrees.</li>
+<li>A <code>displaySync</code> frame callback applies all collected input one time per frame. Thus, many events in one frame do not cause many UI updates, and no delta is lost.</li>
+<li>After a pan, the object continues at the release speed and slows down (inertia). The edge of the area stops it.</li>
+<li>The object cannot go out of the round area. The polar clamp keeps the direction and limits the distance from the center.</li>
+</ul>
+<h2>Accelerometer Filter and Deadzone</h2>
+<p>Each accelerometer sample (50 Hz) goes through two steps:</p>
+<ol>
+<li><strong>Low-pass filter</strong>: <code>filtered = filtered + α × (raw − filtered)</code>. The default α is 0.2.</li>
+<li><strong>Radial deadzone</strong>: if the length of the x/y vector is less than the deadzone, the result is zero. If not, the vector keeps its direction and its length becomes <code>length − deadzone</code>. The default deadzone is 0.6 m/s².</li>
+</ol>
+<p>Because the output starts at 0 at the edge of the deadzone, the object does not jump when the tilt leaves the deadzone. The chart in the settings panel shows the raw x value (gray) and the result after the filter and the deadzone (green). The dashed lines show the deadzone.</p>
+<h2>Input Priority</h2>
+<p><code>InputArbiter</code> gives touch the priority:</p>
+<ul>
+<li>While a finger is on the screen, tilt does not move the object.</li>
+<li>After the finger leaves the screen, tilt waits 300 ms.</li>
+<li>The crown does not block the other inputs.</li>
+</ul>
+<h2>Lifecycle</h2>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>onPageShow</code></td>
+<td>Starts the accelerometer and the <code>displaySync</code> frame callback</td>
+</tr>
+<tr>
+<td><code>onPageHide</code> (background, screen off)</td>
+<td>Stops the accelerometer and the frame callback. Resets the collected input, the filter, and the input priority.</td>
+</tr>
+<tr>
+<td><code>aboutToDisappear</code></td>
+<td>Same as <code>onPageHide</code></td>
+</tr>
+</tbody>
+</table>
+<p>The settings panel shows the number of active sensor subscriptions and the state of the frame callback.</p>
+<h2>Settings</h2>
+<p>Tap <strong>Settings</strong> to open the panel. The app saves the deadzone, α, the sensitivity, and the inertia setting in preferences.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Range</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deadzone (m/s²)</td>
+<td>0.0 to 1.5</td>
+<td>0.6</td>
+</tr>
+<tr>
+<td>Low-pass α</td>
+<td>0.05 to 1.0</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>Touch sensitivity</td>
+<td>0.5 to 3.0</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Inertia after pan</td>
+<td>on / off</td>
+<td>on</td>
+</tr>
+</tbody>
+</table>
+<p>Tap <strong>Center</strong> to put the object back in the center.</p>
+<h2>Test the Deadzone</h2>
+<ol>
+<li>Hold the watch still for 5 seconds with the default settings.</li>
+<li>Make sure that the object does not move.</li>
+<li>Open <strong>Settings</strong> and decrease the deadzone to 0.0.</li>
+<li>Close the panel and hold the watch still again.</li>
+<li>Make sure that the object now moves slowly because of small wrist movements.</li>
+</ol>
+<h2>Simulated Tilt</h2>
+<p>The emulator does not have an accelerometer. Without an accelerometer, the app uses simulated tilt automatically. You can also set <strong>Simulated tilt</strong> to on.</p>
+<ul>
+<li>Move the <strong>Tilt X</strong> and <strong>Tilt Y</strong> sliders to tilt the simulated watch.</li>
+<li><strong>Add wrist jitter</strong> adds random noise of ±0.4 m/s². With the default deadzone, this noise does not move the object.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Logger.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───input
+│   │       AccelFilter.ets
+│   │       Deadzone.ets
+│   │       GestureAccumulator.ets
+│   │       InputArbiter.ets
+│   │       InputLifecycle.ets
+│   │       InputSettings.ets
+│   │       Vec2.ets
+│   │
+│   └───pages
+│           Index.ets
+│
+|       test/
+│           Filters.test.ets
+│           Gestures.test.ets
+│           List.test.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The app requires HarmonyOS 6.0.1 (API 21) or later. The digital crown API (<code>onDigitalCrown</code>) requires API 18 or later.</li>
+<li>Crown events go to the focused component and then to its parents. A container can get the focus only through a focusable child, so the arena (a <code>Stack</code> with shapes only) cannot get the focus. Thus, the crown handler is on the page root. The focus goes to a button, and the crown event goes up from the button to the root.</li>
+<li>The emulator accelerometer can show gravity on the y axis. Then the object moves to the bottom of the area. On the emulator, set <strong>Simulated tilt</strong> to on.</li>
+<li><code>uinput</code> and <code>uitest</code> cannot send crown events. To test the crown on the emulator, use the crown control of the emulator.</li>
+<li>The tilt direction uses the device axes: x points to the right and y points up. If the object moves in the wrong direction on a device, change the signs in <code>onAccel</code> in <code>Index.ets</code>.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Handle Multimodal Gestures</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-handle-multimodal-gestures/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-fused-sensor-inclinometer/" data-platform="watch" data-search="how to build fused sensor inclinometer how-to-build-fused-sensor-inclinometer inclinometer codelab for harmonyos watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles. accelerometer arkts arkui barometer codelab deveco-studio gyroscope harmonyos harmonyos-next huawei-watch inclinometer sensor-fusion sensor-service-kit smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fused Sensor Inclinometer</strong><span class="desc">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

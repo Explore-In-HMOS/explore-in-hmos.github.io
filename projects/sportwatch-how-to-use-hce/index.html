@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Use HCE: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="Host card emulation (HCE) demo for Huawei SportWatch devices showing NFC payment-style flows with @ohos.nfc.cardEmulation and local storage."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-use-hce/"><meta property="og:title" content="How To Use HCE: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="Host card emulation (HCE) demo for Huawei SportWatch devices showing NFC payment-style flows with @ohos.nfc.cardEmulation and local storage."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-use-hce/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Use HCE", "description": "Host card emulation (HCE) demo for Huawei SportWatch devices showing NFC payment-style flows with @ohos.nfc.cardEmulation and local storage.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-use-hce", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "card-emulation, codelab, deveco-studio, harmonyos, hce, huawei-watch, javascript, lite-wearable, nfc, sportwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/1.png" alt="How To Use HCE screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/2.png" alt="How To Use HCE screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/3.png" alt="How To Use HCE screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/4.png" alt="How To Use HCE screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Use HCE</h1>
+      <p class="lead">Host card emulation (HCE) demo for Huawei SportWatch devices showing NFC payment-style flows with @ohos.nfc.cardEmulation and local storage.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>SDK</dt><dd>4.0.0(10)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-use-hce">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-use-hce.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-use-hce.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>@ohos.nfc.card Emulation</span><span>@ohos.router</span><span>@system.file</span><span>@system.storage</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acard-emulation&type=repositories">card-emulation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahce&type=repositories">hce</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anfc&type=repositories">nfc</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This app shows how to implement hce payment feature.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-use-hce/main/screenshots/4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Use NFC to make payments.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: HML, JS</li>
+<li><strong>Frameworks</strong>: 4.0.0(10)</li>
+<li><strong>Tools</strong>: DevEco Studio Version 5.1.1.830</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li>@ohos.router</li>
+<li>@system.storage</li>
+<li>@system.file</li>
+<li>@ohos.nfc.cardEmulation</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.NFC_CARD_EMULATION</code>
+<blockquote>
+<p>To make payment</p>
+</blockquote>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/js/MainAbility
+│   app.js
+│   
+├───common
+│   ├───img
+│   │       checkmark_circle_fill.png
+│   │       xmark_circle_fill.png
+│   └───js
+│           router.js
+├───pages
+│   ├───cardTransferSuccess
+│   │       cardTransferSuccess.css
+│   │       cardTransferSuccess.hml
+│   │       cardTransferSuccess.js
+│   ├───index
+│   │       index.css
+│   │       index.hml
+│   │       index.js
+│   └───noSuk
+│           noSuk.css
+│           noSuk.hml
+│           noSuk.js
+└───util
+        dataStore.js
+        hce.js
+        keyStore.js
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Sport (Lite) Watch GT 4/5/6</li>
+<li>Huawei Sport (Lite) GT4/5 Pro</li>
+<li>Huawei Sport (Lite) Fit 3/4</li>
+<li>Huawei Sport (Lite) D2</li>
+<li>Huawei Sport (Lite) Ultimate</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Use HCE</strong> is distributed under the terms of the MIT License
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-use-hce/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,326 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement FFT: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Pure ArkTS radix-2 FFT codelab for HarmonyOS watches analysing live microphone audio with windowing, dBFS scaling and peak detection."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-fft/"><meta property="og:title" content="How To Implement FFT: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Pure ArkTS radix-2 FFT codelab for HarmonyOS watches analysing live microphone audio with windowing, dBFS scaling and peak detection."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-fft/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/111.PNG"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement FFT", "description": "Pure ArkTS radix-2 FFT codelab for HarmonyOS watches analysing live microphone audio with windowing, dBFS scaling and peak detection.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-fft", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-kit, codelab, deveco-studio, dsp, fft, harmonyos, harmonyos-next, huawei-watch, signal-processing, smartwatch, spectrum-analyzer, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/111.PNG"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/111.PNG" alt="How To Implement FFT screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/112.PNG" alt="How To Implement FFT screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/113.PNG" alt="How To Implement FFT screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/114.PNG" alt="How To Implement FFT screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement FFT</h1>
+      <p class="lead">Pure ArkTS radix-2 FFT codelab for HarmonyOS watches analysing live microphone audio with windowing, dBFS scaling and peak detection.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-fft">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-fft.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-fft.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkts/">ArkTS</a><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-kit&type=repositories">audio-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adsp&type=repositories">dsp</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afft&type=repositories">fft</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asignal-processing&type=repositories">signal-processing</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aspectrum-analyzer&type=repositories">spectrum-analyzer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How To Implement FFT</strong> is a HarmonyOS wearable codelab that implements a Cooley-Tukey
+radix-2 Fast Fourier Transform <strong>in pure ArkTS with zero dependencies</strong>, and applies it to
+live audio frames on a watch.</p>
+<h1>Preview</h1>
+<div>    
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/111.PNG" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/112.PNG" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/113.PNG" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-fft/main/screenshots/114.PNG" loading="lazy">
+</div> 
+<p>The headline constraint is the point of the whole project:</p>
+<blockquote>
+<p><code>entry/src/main/ets/dsp/</code> imports nothing outside itself. No <code>@kit.*</code>, no <code>@ohos.*</code>, no
+ArkUI. Only ArkTS built-ins — <code>Math</code>, <code>Float64Array</code>, <code>Uint16Array</code>. Copy that folder
+into any ArkTS project and it works unchanged.</p>
+</blockquote>
+<p><code>oh-package.json5</code> has an empty dependency list, and it stays that way.</p>
+<p><code>What You'll Learn</code></p>
+<ul>
+<li>Write an iterative, in-place, decimation-in-time radix-2 FFT, and understand the
+butterfly it is built from.</li>
+<li>Precompute bit-reversal and twiddle-factor tables, and measure what that buys you — the
+app benchmarks the table-driven transform against a naive one that calls <code>Math.cos</code>
+inside the inner loop.</li>
+<li>Turn <code>AudioCapturer</code>'s arbitrarily-sized buffers into exactly 4096 samples, with
+configurable overlap and zero allocation in the steady-state path.</li>
+<li>Scale a magnitude spectrum so the numbers mean something: amplitude-correct dBFS that
+reads the same under any window and at any N.</li>
+<li>Recover a peak frequency far more precisely than the bin spacing suggests, using
+parabolic interpolation.</li>
+<li>Decide between the UI thread and <code>@ohos.taskpool</code> by measuring rather than guessing —
+and work around the ArkTS rule that stops a <code>@Concurrent</code> function keeping its tables warm.</li>
+<li>Prove the implementation is correct with eight numerical checks, including a comparison
+against a direct O(N²) DFT.</li>
+<li>Lay out a wearable UI for a <strong>round</strong> display using <code>Swiper</code> + <code>ArcList</code>.</li>
+</ul>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>See a signal's frequency content</strong>, live, on a watch — 2049 bins at N = 4096, on a
+log-frequency axis so every octave gets equal width.</li>
+<li><strong>Verify a DSP implementation on-device</strong>, by running the self-test from the Diagnostics
+page and reading the measured error of each check.</li>
+<li><strong>Compare analysis windows</strong> by switching between Rectangular, Hann, Hamming and
+Blackman while a tone plays, and watching spectral leakage tighten or spread.</li>
+<li><strong>Find a dominant frequency more precisely than the bin grid allows</strong> — at 44.1 kHz and
+N = 4096 the bins are 10.77 Hz apart, and interpolation recovers the peak to a fraction
+of a hertz.</li>
+<li><strong>Choose a threading strategy from measurements</strong> taken on the actual target hardware,
+rather than from an assumption about what a watch CPU can do in 46 ms.</li>
+<li><strong>Analyse audio without a microphone</strong>, using the built-in synthetic generator — which
+also means you always know what the right answer looks like.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio 6.0</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><strong>None for the FFT itself.</strong> <code>dsp/</code> is dependency-free by design.</li>
+<li><code>@kit.AudioKit</code> (<code>audio.AudioCapturer</code>) — live PCM capture.</li>
+<li><code>@kit.ArkTS</code> (<code>taskpool</code>) — off-main-thread transforms.</li>
+<li><code>@kit.ArkUI</code> (<code>ArcList</code>, <code>ArcListItem</code>, <code>Swiper</code>, <code>Canvas</code>) — round-screen layout and plotting.</li>
+<li><code>@kit.AbilityKit</code> (<code>abilityAccessCtrl</code>) — runtime microphone permission.</li>
+<li><code>@kit.BasicServicesKit</code> (<code>systemDateTime</code>) — nanosecond monotonic clock for benchmarking.</li>
+<li><code>@ohos/hypium</code> — unit tests.</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.MICROPHONE</code> — only for the live source. The app launches on the
+synthetic source and needs no permission to be fully functional.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/ets/
+├── entryability/
+│   └── EntryAbility.ets
+├── entrybackupability/
+│   └── EntryBackupAbility.ets
+│
+├── dsp/                          # ← ZERO EXTERNAL IMPORTS. Copy-paste portable.
+│   ├── Fft.ets                   # radix-2 DIT + bit-rev/twiddle tables; also NaiveFft, the benchmark baseline
+│   ├── Window.ets                # Rect / Hann / Hamming / Blackman + coherent gain
+│   ├── Spectrum.ets              # magnitude, amplitude-correct dBFS, peak + parabolic interpolation
+│   └── FftSelfTest.ets           # eight numerical checks, runnable on-device
+│
+├── audio/
+│   ├── FrameAssembler.ets        # ragged PCM chunks → fixed-N frames with hop/overlap
+│   ├── SignalGenerator.ets       # sine / two-tone / harmonics / chirp / noise
+│   └── MicSource.ets             # AudioCapturer with sample-rate negotiation
+│
+├── engine/
+│   ├── FftEngine.ets             # frame → window → FFT → spectrum
+│   ├── FftTask.ets               # @Concurrent taskpool entry point
+│   ├── FftWorkerCache.ets        # keeps a worker's twiddle tables warm (see Implementation Notes)
+│   └── AnalyzerController.ets    # source wiring, timing, statistics
+│
+├── common/
+│   ├── types.ets                 # SourceKind, SignalKind, EngineMode, FftConfig, EngineStats
+│   ├── Format.ets                # Hz / dB / ms formatting, frequency → note name
+│   ├── Clock.ets                 # nanosecond monotonic clock
+│   ├── Theme.ets                 # palette, type scale, round-screen safe area
+│   └── SpectrumStore.ets         # the latest frame, held where the UI can read it
+│
+├── components/
+│   ├── SpectrumCanvas.ets        # log-frequency dBFS plot
+│   ├── PeakReadout.ets           # frequency, bin, level, note, measured error
+│   ├── ControlsPanel.ets         # ArcList of tap-to-cycle settings
+│   └── DiagnosticsPanel.ets      # timings, self-test runner, twiddle-table benchmark
+│
+└── pages/
+    └── Index.ets                 # Swiper hosting the four pages
+
+entry/src/test/
+└── FftTest.ets                   # 16 hypium unit tests
+</code></pre>
+<h1>Implementation Notes</h1>
+<h2>The transform</h2>
+<p>Iterative in-place radix-2 DIT, with real and imaginary parts in two separate
+<code>Float64Array</code>s rather than one interleaved array — the butterfly reads like the textbook
+version instead of drowning in <code>*2</code> / <code>+1</code> index arithmetic.</p>
+<p>Everything expensive is built once in the constructor: a <code>Uint16Array</code> bit-reversal table
+and two <code>Float64Array</code> twiddle tables of <code>N/2</code> entries each (40 KB total at N = 4096).
+Nothing is allocated in the analysis path after that.</p>
+<p>The inverse transform is the same code with the sign of the twiddle's imaginary part
+flipped, plus a <code>1/N</code> scale — three lines, and it buys the round-trip correctness test.</p>
+<h2>Why precompute the twiddles</h2>
+<p>A naive implementation calls <code>Math.cos</code>/<code>Math.sin</code> inside the butterfly: <strong>24,576
+transcendental calls per 4096-point frame</strong>. <code>NaiveFft</code> in <code>dsp/Fft.ets</code> exists solely so
+the difference can be measured rather than asserted. On desktop Node 18 the table-driven
+version runs a 4096-point frame in <strong>0.081 ms</strong> against the naive version's <strong>0.527 ms</strong> —
+<strong>6.5× faster</strong>. Press <em>Benchmark tables</em> on the Diagnostics page for the figure on your
+own hardware; a watch CPU will be considerably slower than a laptop, and the ratio is what
+matters.</p>
+<h2>Bins are not frequencies</h2>
+<p>At 44.1 kHz with N = 4096, bin spacing is <strong>10.766 Hz</strong> — close to a semitone at guitar
+pitch. Reporting the peak bin's centre frequency is therefore not good enough for anything
+pitch-related.</p>
+<p><code>Spectrum.findPeak</code> fits a parabola through the dB values of the peak bin and its two
+neighbours and takes the vertex. Measured on a tone deliberately placed 0.37 bins off
+centre at N = 4096:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raw peak bin</td>
+<td>3.98 Hz</td>
+</tr>
+<tr>
+<td>Parabolic interpolation</td>
+<td><strong>0.15 Hz</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The Readout page shows the raw bin, the sub-bin offset, and — on the synthetic source —
+the measured error against the frequency the generator was asked for, so the claim is
+checkable on screen.</p>
+<h2>Scaling that means something</h2>
+<p>A bar chart of raw <code>|X[k]|</code> is a picture, not a measurement. For a windowed real sine of
+amplitude <code>A</code> on a bin centre, <code>|X[k]| = A · N · CG / 2</code>, where <code>CG</code> is the window's
+coherent gain. Dividing it back out gives dBFS where a full-scale sine reads 0 dB — at any
+N, under any window. A unit test asserts a 0.25-amplitude sine reads <strong>−12.0412 dBFS</strong>
+under all four windows.</p>
+<h2>The <code>@Concurrent</code> restriction</h2>
+<p>This one cost a build failure and is worth knowing before you hit it:</p>
+<pre><code>10705000 Syntax Error: Concurrent function should only use import variable or
+local variable, 'cachedEngine' is not one of them
+</code></pre>
+<p>A <code>@Concurrent</code> function may reference <strong>imported</strong> variables and <strong>local</strong> variables —
+but a plain module-level <code>let</code> in its own file is neither. That matters here because
+rebuilding the engine locally on every call means recomputing 2048 cosines and 2048 sines
+per frame, which is roughly the cost of the transform itself and would make TaskPool look
+far worse than it is for reasons unrelated to threading.</p>
+<p><code>engine/FftWorkerCache.ets</code> exists solely to solve this: the cache lives in its own module
+and is reached through an import binding, which the rule permits. Each taskpool worker
+loads its own instance, so it is per-worker state — no locking, nothing crossing a thread
+boundary.</p>
+<h2>Main thread or TaskPool</h2>
+<p>Both are implemented and switchable at runtime, with a live millisecond readout, because
+the answer genuinely depends on hardware and N. TaskPool avoids blocking the UI thread but
+pays for dispatch, a copy into a transferable buffer, a copy back out, and a cold worker
+on the first frame. At small N that overhead can exceed the transform — TaskPool being
+<em>slower</em> is a real result, not a bug.</p>
+<p>The TaskPool path <strong>drops</strong> frames when the worker is busy rather than queueing them.
+Queueing would grow an unbounded backlog and leave the display lagging further behind live
+audio; dropping keeps the spectrum current and surfaces overload as a visible
+dropped-frame count.</p>
+<p>Frame timings are measured with <code>systemDateTime.getUptime(ACTIVE, true)</code> — nanoseconds.
+<code>Date.now()</code> resolves to 1 ms, which would report every measurement as 0, 1 or 2.</p>
+<h2>Frames from ragged buffers</h2>
+<p><code>AudioCapturer</code>'s <code>readData</code> delivers buffers sized by the audio HAL — not a power of two,
+not necessarily constant between calls. <code>FrameAssembler</code> is a circular buffer of exactly
+one frame that emits fixed <code>N</code>-sample frames at a configurable hop, converts S16LE to
+<code>[-1, 1)</code>, and allocates nothing after construction. (Dividing by 32768 rather than 32767
+maps the asymmetric int16 range without clipping −32768.)</p>
+<p>Default hop is <code>N/2</code> — 50% overlap. At 44.1 kHz and N = 4096 that is 21.5 frames/s and a
+~46 ms budget per frame.</p>
+<h2>Synthetic first, microphone second</h2>
+<p>The app launches on the synthetic generator, and that is a design decision rather than a
+fallback. You know the answer before you look, it works on the simulator where there is no
+microphone, and no permission dialog stands between opening the app and seeing a spectrum.
+The Readout page shows the expected peak next to the measured one.</p>
+<p>The microphone path negotiates its sample rate — 44.1 kHz first, 16 kHz fallback — and
+reads back what it actually got, because every bin-to-hertz conversion depends on it.</p>
+<h2>Round-screen layout</h2>
+<p>A circular display clips on distance from the centre in <strong>both</strong> axes, so a vertical split
+pushes content toward the poles where the bezel cuts it into slivers. Four full-bleed
+<code>Swiper</code> pages avoid that; list-shaped content uses <code>ArcList</code>/<code>ArcListItem</code>, which insets
+each row by its distance from the pole. The largest square that fits inside a circle is
+<code>d/√2</code> ≈ 70% of the diameter — <code>SAFE_SQUARE</code> in <code>common/Theme.ets</code> uses 76%.</p>
+<p>The spectrum is drawn on a <code>Canvas</code> rather than a component tree: 2049 bins arriving ~21
+times a second through ArkUI's diffing would spend more time in layout than in the FFT it
+displays. Bins are reduced to one value per pixel column by taking the <strong>maximum</strong>, not
+the average — a narrow peak sharing a column with forty other bins would otherwise be
+averaged into invisibility, and that peak is the whole point.</p>
+<h2>Two more ArkTS gotchas</h2>
+<ul>
+<li><strong>Don't name a component callback <code>onSizeChange</code>.</strong> <code>CustomComponent</code> already declares
+it as a layout callback, and the clash fails the build with a confusing error about
+<code>SizeChangeCallback</code>. Renamed to <code>onFrameSizeChange</code>.</li>
+<li><strong><code>Int16Array.buffer</code> is typed <code>ArrayBufferLike</code></strong>, and passing it to a parameter
+declared <code>ArrayBuffer</code> trips <code>arkts-no-structural-typing</code>. Construct the view over an
+explicit <code>ArrayBuffer</code> and pass that.</li>
+</ul>
+<h2>Correctness</h2>
+<p>A hand-written FFT with a subtle index bug still produces output that <em>looks</em> like a
+spectrum, so correctness is tested rather than eyeballed. Eight checks live in
+<code>dsp/FftSelfTest.ets</code>, runnable on-device from the Diagnostics page and also run as unit
+tests:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Asserts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DC input</td>
+<td>All energy in bin 0</td>
+</tr>
+<tr>
+<td>Impulse at n=0</td>
+<td>Flat magnitude across all bins</td>
+</tr>
+<tr>
+<td>Sine on a bin centre</td>
+<td>Correct bin, amplitude recovered to 1e−9</td>
+</tr>
+<tr>
+<td>Sine between bins</td>
+<td>Interpolated frequency within 0.5%, and better than the raw bin</td>
+</tr>
+<tr>
+<td>Linearity</td>
+<td><code>FFT(a·x + b·y) == a·FFT(x) + b·FFT(y)</code></td>
+</tr>
+<tr>
+<td>Parseval's theorem</td>
+<td>Time-domain energy equals frequency-domain energy</td>
+</tr>
+<tr>
+<td>Forward → inverse</td>
+<td>Round-trip error &lt; 1e−10</td>
+</tr>
+<tr>
+<td><strong>Matches direct DFT (N=64)</strong></td>
+<td>Agrees with an O(N²) DFT computed from the definition</td>
+</tr>
+</tbody>
+</table>
+<p>The last one is the important one: it depends on none of the machinery under test, so a
+wrong bit-reversal table or twiddle stride has nowhere to hide.</p>
+<p><code>entry/src/test/FftTest.ets</code> runs all eight at <strong>every</strong> supported frame size (256 through
+4096) plus guard, window, scaling and <code>FrameAssembler</code> tests.</p>
+<p><strong>Current status: 16 tests, 16 pass, 0 failures</strong>, executed on the ArkTS runtime via
+<code>hvigor test</code>.</p>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch (HarmonyOS wearable, round display, 466×466)</li>
+<li>DevEco Studio Simulator — fully functional on the synthetic source</li>
+</ul>
+<h2>Known Limitations</h2>
+<ul>
+<li><strong>No signing configuration</strong>, so the app is verified to compile (<code>assembleHap</code> produces
+a 433 KB unsigned HAP) and the unit tests pass, but it has <strong>not been deployed to a
+device or emulator</strong>. Nothing here has been seen on a physical watch screen.</li>
+<li><strong>On-device performance numbers are unmeasured.</strong> The 6.5× twiddle-table speedup quoted
+above is from desktop Node 18. The Diagnostics page exists so you can take the real
+figures on your own hardware.</li>
+<li><strong>Radix-2 only</strong>, so frame sizes must be powers of two. Non-power-of-two lengths would
+need Bluestein's algorithm, which is out of scope.</li>
+<li><strong>No real-input FFT optimization.</strong> Packing N real samples into an N/2 complex transform
+is roughly 2× faster and halves memory, but it obscures the butterfly this codelab
+exists to teach. It is the first thing to reach for if you need more headroom.</li>
+<li><strong>Mono only.</strong> <code>FrameAssembler</code> assumes a single channel; multi-channel input would need
+deinterleaving or downmixing first.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Implement FFT</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-implement-fft/blob/main/LICENSE">LICENSE</a> for more information</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

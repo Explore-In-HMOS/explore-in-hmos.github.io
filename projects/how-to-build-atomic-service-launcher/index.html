@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Atomic Service Launcher: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Atomic service launcher codelab for HarmonyOS watches with on-watch search, full/half-screen launch, AtomicServiceWeb and watch-to-phone migration."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-atomic-service-launcher/"><meta property="og:title" content="How To Build Atomic Service Launcher: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Atomic service launcher codelab for HarmonyOS watches with on-watch search, full/half-screen launch, AtomicServiceWeb and watch-to-phone migration."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-atomic-service-launcher/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_home.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Atomic Service Launcher", "description": "Atomic service launcher codelab for HarmonyOS watches with on-watch search, full/half-screen launch, AtomicServiceWeb and watch-to-phone migration.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-atomic-service-launcher", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "ability-kit, arkts, arkui, atomic-services, codelab, cross-device, deveco-studio, harmonyos, harmonyos-next, huawei-watch, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_home.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_home.png" alt="How To Build Atomic Service Launcher screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_search.png" alt="How To Build Atomic Service Launcher screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_launch.png" alt="How To Build Atomic Service Launcher screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Atomic Service Launcher</h1>
+      <p class="lead">Atomic service launcher codelab for HarmonyOS watches with on-watch search, full/half-screen launch, AtomicServiceWeb and watch-to-phone migration.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS 6.0.1</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-atomic-service-launcher">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-atomic-service-launcher.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-atomic-service-launcher.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aability-kit&type=repositories">ability-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aatomic-services&type=repositories">atomic-services</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Across-device&type=repositories">cross-device</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab demonstrates how to build a wearable atomic service discovery and launch platform on HarmonyOS. Users browse a catalog of atomic services, search for them on-watch, launch them in full-screen (immersive), half-screen (bottom sheet), or embedded web form, and migrate an in-progress session seamlessly from watch to phone.</p>
+<p>In this guide, you will learn how to structure an atomic service (<code>bundleType: atomicService</code>), read the system service capsule geometry with <strong>AtomicServiceBar</strong>, implement on-watch discovery with <strong>AtomicServiceSearch</strong>, embed web content with <strong>AtomicServiceWeb</strong>, present services with <strong>FullScreenLaunchComponent</strong> and <strong>HalfScreenLaunchComponent</strong>, lay out content in a <strong>Frame</strong>-based root container, tag components with <strong>Distributed Migration Identifiers</strong> (<code>restoreId</code>) for watch-to-phone handoff, and manage the full <strong>WindowStage</strong> lifecycle including creation, foreground, restore, and destruction stages.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_home.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_search.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/main/screenshots/hub_launch.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ol>
+<li>Users can discover atomic services on the watch by searching (<code>AtomicServiceSearch</code>) or tapping category chips, without installing full applications (<code>installationFree</code>).</li>
+<li>Services launch in the presentation style that fits the interaction: immersive full screen for focused experiences (workouts, breathing), bottom-sheet half screen for quick glances (weather, transit, notes), or embedded web content for lightweight information services.</li>
+<li>An in-progress session — search keyword, selected service, and list position — migrates from watch to phone through <code>onContinue()</code> and component <code>restoreId</code> tags, and the phone shows a &quot;Continued from your watch&quot; banner on arrival.</li>
+<li>The service window lifecycle (creation, shown/active/inactive/hidden, restore after migration, destruction) is observed and logged through <code>WindowStage</code>, providing a template for lifecycle-aware wearable services.</li>
+</ol>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS 6.0.1</li>
+<li><strong>Tools</strong>: DevEco Studio (matching the 6.0.1 SDK)</li>
+<li><strong>Libraries / Components</strong>:
+<ul>
+<li>@kit.ArkUI</li>
+<li>@kit.AbilityKit</li>
+<li>@kit.PerformanceAnalysisKit</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.INTERNET</code></li>
+<li><code>ohos.permission.DISTRIBUTED_DATASYNC</code></li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>│
+├───entryability
+│       EntryAbility.ets          # WindowStage lifecycle + onContinue migration
+│
+├───components
+│       ServiceFrame.ets          # Frame: round-bezel-safe root container
+│       ServiceCard.ets           # Color-coded, press-animated service card
+│
+├───model
+│       ServiceModel.ets          # Service catalog + migratable HubState
+│
+├───pages
+│       Index.ets                 # Hub: search, chips, bar rect, launch surfaces
+│       ServiceWebPage.ets        # AtomicServiceWeb embedded content page
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS wearable emulator (UI, navigation, web page, lifecycle logs)</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li><code>FullScreenLaunchComponent</code> and <code>HalfScreenLaunchComponent</code> resolve real atomic services only; the placeholder <code>appId</code> values in <code>ServiceModel.ets</code> must be replaced with appIds provisioned in AppGallery Connect, otherwise taps trigger the <code>onError</code> callback.</li>
+<li>Watch-to-phone migration cannot be tested on Previewer or Emulator; it requires two real devices signed into the same Huawei ID with Bluetooth, Wi-Fi, and Multi-Device Collaboration enabled.</li>
+<li>Running as <code>bundleType: atomicService</code> on a real device requires AGC auto-signing while logged in; for quick emulator iteration, <code>bundleType</code> can be temporarily switched to <code>app</code>.</li>
+<li>The system service capsule (<code>AtomicServiceBar</code>) may be absent on the Previewer; the layout falls back to a zero offset.</li>
+<li>Network access is required for AtomicServiceWeb pages and embedded service launches.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to build an Atomic Service Hub for Wearables</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-atomic-service-launcher/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

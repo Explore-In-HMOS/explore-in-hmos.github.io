@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Custom Event Gesture: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkUI event and gesture routing demo for HarmonyOS watches with custom interception, exclusive gesture handling and a round-screen fitness interface."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-custom-event-gesture/"><meta property="og:title" content="How To Build Custom Event Gesture: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkUI event and gesture routing demo for HarmonyOS watches with custom interception, exclusive gesture handling and a round-screen fitness interface."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-custom-event-gesture/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Custom Event Gesture", "description": "ArkUI event and gesture routing demo for HarmonyOS watches with custom interception, exclusive gesture handling and a round-screen fitness interface.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-custom-event-gesture", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, event-handling, gesture-recognition, harmonyos, harmonyos-next, huawei-watch, smartwatch, touch-events, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/1.png" alt="How To Build Custom Event Gesture screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/2.png" alt="How To Build Custom Event Gesture screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/3.png" alt="How To Build Custom Event Gesture screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Custom Event Gesture</h1>
+      <p class="lead">ArkUI event and gesture routing demo for HarmonyOS watches with custom interception, exclusive gesture handling and a round-screen fitness interface.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.1.1</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-custom-event-gesture">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-custom-event-gesture.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-custom-event-gesture.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aevent-handling&type=repositories">event-handling</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Agesture-recognition&type=repositories">gesture-recognition</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Atouch-events&type=repositories">touch-events</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>Fit Dial is a compact HarmonyOS wearable demo for a round-screen fitness tracker. It uses ArkTS and ArkUI common event callbacks, event monopolization, custom event dispatch, custom event interception, gesture blocking enhancement, bound gesture configuration, custom gesture judgment, and <code>KeyboardAvoidMode.RESIZE_WITH_CARET</code> for the Coach note field.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-event-gesture/main/screenshots/3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Handle tap, touch, and input callbacks from a compact watch UI</li>
+<li>Bind tap, long-press, pan, and rotation gestures to round-screen controls</li>
+<li>Give emergency SOS gestures exclusive control over the current event flow</li>
+<li>Intercept guarded gestures before child components process them</li>
+<li>Resolve conflicts between circular dial navigation and nested child gestures</li>
+<li>Judge custom circular gestures for rotating between wearable fitness sections</li>
+<li>Keep the Coach note field usable when keyboard avoidance is enabled</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.1.1</li>
+<li><strong>Tools</strong>: DevEco Studio</li>
+<li><strong>Libraries and APIs</strong>:
+<ul>
+<li>Common Event Callbacks: <code>onClick</code>, <code>onTouch</code>, <code>onChange</code></li>
+<li>Event Monopolization: <code>monopolizeEvents</code></li>
+<li>Custom Event Dispatch: <code>onChildTouchTest</code>, <code>TouchResult</code>, <code>TouchTestStrategy</code></li>
+<li>Custom Event Interception: <code>onTouchIntercept</code>, <code>HitTestMode</code></li>
+<li>Gesture Blocking Enhancement: <code>onGestureRecognizerJudgeBegin</code>, <code>shouldBuiltInRecognizerParallelWith</code>, <code>GestureJudgeResult</code></li>
+<li>Bound Gesture Configuration: <code>gesture</code>, <code>parallelGesture</code>, <code>GestureGroup</code>, <code>GestureMask</code></li>
+<li>Custom Gesture Judgment: <code>onGestureJudgeBegin</code></li>
+<li>ArkUI <code>KeyboardAvoidMode.RESIZE_WITH_CARET</code></li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|-- src/
+|   |-- main/
+|   |   |-- module.json5
+|   |   `-- ets/
+|   |       |-- entryability/
+|   |       |   `-- EntryAbility.ets
+|   |       |-- entrybackupability/
+|   |       |   `-- EntryBackupAbility.ets
+|   |       `-- pages/
+|   |           `-- Index.ets
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS wearable emulator</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Build Custom Event Gesture</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-build-custom-event-gesture/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

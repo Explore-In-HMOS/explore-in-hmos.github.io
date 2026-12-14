@@ -1,0 +1,192 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement Countly Analytics: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Countly analytics codelab for HarmonyOS watches integrating the Countly SDK for session and view tracking, custom events and offline mode."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-countly-analytics/"><meta property="og:title" content="How To Implement Countly Analytics: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Countly analytics codelab for HarmonyOS watches integrating the Countly SDK for session and view tracking, custom events and offline mode."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-countly-analytics/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-countly-analytics/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement Countly Analytics", "description": "Countly analytics codelab for HarmonyOS watches integrating the Countly SDK for session and view tracking, custom events and offline mode.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-countly-analytics", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "analytics, arkts, arkui, codelab, countly, deveco-studio, event-tracking, harmonyos, harmonyos-next, huawei-watch, smartwatch, third-party-sdk, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-countly-analytics/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-countly-analytics/main/screenshots/ss1.png" alt="How To Implement Countly Analytics screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement Countly Analytics</h1>
+      <p class="lead">Countly analytics codelab for HarmonyOS watches integrating the Countly SDK for session and view tracking, custom events and offline mode.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-countly-analytics">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-countly-analytics.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-countly-analytics.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkts/">ArkTS</a><span>ArkUI</span><a href="../../kits/network-kit/">Network Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aanalytics&type=repositories">analytics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acountly&type=repositories">countly</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aevent-tracking&type=repositories">event-tracking</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Athird-party-sdk&type=repositories">third-party-sdk</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to integrate the official <a href="https://github.com/Countly/countly-sdk-hos">Countly HarmonyOS SDK</a> (version 26.1.0) in an ArkTS watch app. The app starts the SDK in an <code>AbilityStage</code>, sets up automatic session and view tracking, and records custom events. The screen shows the SDK state, the request queue, and the SDK log.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-countly-analytics/main/screenshots/ss1.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Initialize the Countly SDK in <code>AbilityStage.onCreate</code>, before any UIAbility starts</li>
+<li>Configure the network permissions that the SDK needs</li>
+<li>Use automatic session tracking and automatic view tracking</li>
+<li>Record simple events, events with a sum, and events with segmentation</li>
+<li>Send the queues on request, and keep requests in offline mode</li>
+<li>Show the SDK log on the watch with a log listener</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, ohpm</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>countly-sdk-hos</code> 26.1.0 (Countly HarmonyOS SDK, MIT License)</li>
+<li><code>@kit.AbilityKit</code> (<code>AbilityStage</code>, <code>UIAbility</code>)</li>
+<li><code>@kit.NetworkKit</code> (<code>connection</code>)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<p><code>entry/src/main/module.json5</code> requests the two permissions that the SDK needs:</p>
+<ul>
+<li><code>ohos.permission.INTERNET</code></li>
+<li><code>ohos.permission.GET_NETWORK_INFO</code></li>
+</ul>
+<h2>Add the SDK</h2>
+<p>The SDK is a prebuilt <code>.har</code> file from the <a href="https://github.com/Countly/countly-sdk-hos/releases/tag/26.1.0">GitHub release</a>. This project contains it in <code>entry/libs</code>.</p>
+<ol>
+<li>Put <code>countly-sdk-hos-26.1.0.har</code> in <code>entry/libs</code>.</li>
+<li>Add the dependency to <code>entry/oh-package.json5</code>:<pre><code class="language-json5">&quot;dependencies&quot;: {
+  &quot;countly-sdk-hos&quot;: &quot;file:./libs/countly-sdk-hos-26.1.0.har&quot;
+}
+</code></pre>
+</li>
+<li>Run <code>ohpm install</code>, or sync the project in DevEco Studio.</li>
+</ol>
+<blockquote>
+<p><strong>NOTE:</strong> When the SDK is available in ohpm, change the dependency to <code>&quot;countly-sdk-hos&quot;: &quot;^26.1.0&quot;</code>.</p>
+</blockquote>
+<h2>Initialization in AbilityStage</h2>
+<p><code>AbilityStage.onCreate</code> runs one time for each module process, before any UIAbility. Thus, the SDK registers its lifecycle listeners before the first foreground change, and it records the first session and view of a cold start.</p>
+<ol>
+<li><code>module.json5</code> sets the module entry: <code>&quot;srcEntry&quot;: &quot;./ets/myabilitystage/MyAbilityStage.ets&quot;</code>.</li>
+<li><code>MyAbilityStage.onCreate</code> calls <code>startCountly(this.context)</code> in <code>countly/CountlySetup.ets</code>.</li>
+<li><code>startCountly</code> reads <code>rawfile/countly.json</code>, makes the <code>CountlyConfig</code>, and calls <code>Countly.initShared(config)</code>. <code>onCreate</code> is synchronous, so the app does not wait for the promise.</li>
+</ol>
+<p><code>EntryAbility</code> has no SDK code. <code>Countly.initShared</code> is idempotent: a second call returns the same instance.</p>
+<h2>Configuration</h2>
+<pre><code class="language-typescript">const config = new CountlyConfig(context, serverUrl, appKey);
+config.setAppVersion('1.0.0');
+config.logging.enableLogging().setMinLevel(LogLevel.DEBUG).setListener(onSdkLog);
+config.sessions.setUpdateIntervalSec(60);        // automatic sessions, update every 60 s
+config.views.enableAutomaticViewTracking();      // automatic views
+config.events.setQueueSizeToSend(10);            // send the event queue at 10 events
+Countly.initShared(config);
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Automatic sessions</td>
+<td>The SDK starts a session when the app comes to the foreground, sends an update every 60 seconds, and ends the session in the background</td>
+</tr>
+<tr>
+<td>Automatic views</td>
+<td>The SDK records a view when an ability comes to the foreground</td>
+</tr>
+<tr>
+<td>Event queue</td>
+<td>The SDK sends the events when the queue has 10 events, and at its own timer</td>
+</tr>
+<tr>
+<td>Log listener</td>
+<td>Every SDK log line also goes to the on-screen log</td>
+</tr>
+</tbody>
+</table>
+<h2>Events</h2>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>SDK call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tap Event</td>
+<td><code>events.recordEvent('tap_event')</code></td>
+</tr>
+<tr>
+<td>Sum Event</td>
+<td><code>events.recordEvent('purchase', null, 1, 9.99)</code></td>
+</tr>
+<tr>
+<td>Segmented</td>
+<td><code>events.recordEvent('theme_change', { color: 'red' })</code></td>
+</tr>
+<tr>
+<td>Flush Now</td>
+<td><code>flushEvents()</code>, then <code>requests.flushQueues()</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Offline Mode</h2>
+<ul>
+<li>If <code>serverUrl</code> or <code>appKey</code> in <code>countly.json</code> is empty, the app starts the SDK with <code>config.network.enableOfflineMode()</code>. The SDK records sessions, views, and events, and keeps all requests in its persistent queue. The <strong>Request queue</strong> counter shows the number.</li>
+<li>If a server is set, the <strong>Offline mode</strong> switch calls <code>requests.enableOfflineMode()</code> and <code>requests.disableOfflineMode()</code>. When offline mode goes off, the SDK sends the queue.</li>
+</ul>
+<h2>Connect a Countly Server</h2>
+<ol>
+<li>In the Countly dashboard, open <strong>Management</strong> &gt; <strong>Applications</strong>, and copy the app key.</li>
+<li>Write the server URL and the app key in <code>entry/src/main/resources/rawfile/countly.json</code>:<pre><code class="language-json">{ &quot;serverUrl&quot;: &quot;https://your-server.count.ly&quot;, &quot;appKey&quot;: &quot;YOUR_APP_KEY&quot; }
+</code></pre>
+</li>
+<li>Build and run the app.</li>
+<li>Tap the event buttons, then tap <strong>Flush Now</strong>.</li>
+<li>Make sure that the session, the view, and the three events show in the dashboard.</li>
+</ol>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   libs/
+|       countly-sdk-hos-26.1.0.har
+|   oh-package.json5
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Logger.ets
+│   │
+│   ├───countly
+│   │       CountlySetup.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───myabilitystage
+│   │       MyAbilityStage.ets
+│   │
+│   └───pages
+│           Index.ets
+│
+└───resources/rawfile
+        countly.json
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The SDK is a byte-code HAR. Its source code is in the <a href="https://github.com/Countly/countly-sdk-hos">SDK repository</a>.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Implement Countly Analytics in HarmonyOS Wearable Apps</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-implement-countly-analytics/blob/main/LICENSE">LICENSE</a> for more information. The Countly HarmonyOS SDK in <code>entry/libs</code> is distributed by Countly under the MIT License.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-2d-path-engine/" data-platform="watch" data-search="how to build 2d path engine how-to-build-2d-path-engine arkgraphics2d path codelab for harmonyos watches with interactive stroke effects, path inspection and geometric transformations on a round screen. arkgraphics2d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch path-rendering smartwatch vector-graphics wearable abilitykit arkgraphics2d arkui imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 2D Path Engine</strong><span class="desc">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Image Kit</span></span></a><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

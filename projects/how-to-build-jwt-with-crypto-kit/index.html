@@ -1,0 +1,291 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build JWT With Crypto Kit: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="JWT signing codelab for HarmonyOS watches using Crypto Architecture Kit PS256 RSA-PSS signatures to get a service account access token."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-jwt-with-crypto-kit/"><meta property="og:title" content="How To Build JWT With Crypto Kit: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="JWT signing codelab for HarmonyOS watches using Crypto Architecture Kit PS256 RSA-PSS signatures to get a service account access token."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-jwt-with-crypto-kit/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build JWT With Crypto Kit", "description": "JWT signing codelab for HarmonyOS watches using Crypto Architecture Kit PS256 RSA-PSS signatures to get a service account access token.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, crypto-architecture-kit, deveco-studio, harmonyos, harmonyos-next, huawei-watch, jwt, network-kit, oauth2, rsa-pss, security, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss1.png" alt="How To Build JWT With Crypto Kit screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss2.png" alt="How To Build JWT With Crypto Kit screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build JWT With Crypto Kit</h1>
+      <p class="lead">JWT signing codelab for HarmonyOS watches using Crypto Architecture Kit PS256 RSA-PSS signatures to get a service account access token.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkts/">ArkTS</a><span>ArkUI</span><a href="../../kits/crypto-architecture-kit/">Crypto Architecture Kit</a><a href="../../kits/network-kit/">Network Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acrypto-architecture-kit&type=repositories">crypto-architecture-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajwt&type=repositories">jwt</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anetwork-kit&type=repositories">network-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aoauth2&type=repositories">oauth2</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arsa-pss&type=repositories">rsa-pss</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asecurity&type=repositories">security</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to build and sign a JSON Web Token (JWT) on a smart watch with Crypto Architecture Kit. The app loads an RSA private key from a PEM file, signs the token with SHA256withRSA/PSS (PS256) and a 32-byte salt, and gets an access token for a service account. Then it uses the access token to call a protected API.</p>
+<blockquote>
+<p><strong>WARNING:</strong> The key in <code>rawfile/keys</code> is a test key. Do not put a real private key in an app package. In a real app, generate the key on the device with HUKS, or let a server sign the JWT.</p>
+</blockquote>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss1.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/main/screenshots/ss2.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Encode the JWT header and payload with Base64URL and no padding</li>
+<li>Load an RSA private key from a PKCS#8 or PKCS#1 PEM file with <code>convertPemKey</code></li>
+<li>Sign data with <code>RSA2048|PSS|SHA256|MGF1_SHA256</code> and a salt length of 32 bytes</li>
+<li>Verify the signature with the public key before the app sends the JWT</li>
+<li>Combine the header, the payload, and the signature into a complete JWT</li>
+<li>Exchange the JWT for an access token (JWT bearer grant, RFC 7523) and call a protected API</li>
+<li>Refresh the access token automatically when it expires</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, Hypium, Node.js (reference server)</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.CryptoArchitectureKit</code> (<code>cryptoFramework</code>)</li>
+<li><code>@kit.NetworkKit</code> (<code>http</code>)</li>
+<li><code>@kit.ArkTS</code> (<code>util</code>)</li>
+<li><code>@kit.AbilityKit</code> (<code>UIAbility</code>)</li>
+<li><code>@ohos/hypium</code> (unit tests)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.INTERNET</li>
+</ul>
+<h2>Flow</h2>
+<p>The app shows each step with its status and duration:</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Function</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Load key</td>
+<td>Reads the PEM files and converts them to a key pair</td>
+<td><code>PemKeyLoader.load</code></td>
+</tr>
+<tr>
+<td>Build header + payload</td>
+<td>Makes the header and the claims, and encodes them with Base64URL</td>
+<td><code>JwtBuilder</code></td>
+</tr>
+<tr>
+<td>Sign PS256</td>
+<td>Signs <code>header.payload</code></td>
+<td><code>PssSigner.sign</code></td>
+</tr>
+<tr>
+<td>Self-verify</td>
+<td>Verifies the signature with the public key</td>
+<td><code>PssSigner.verify</code></td>
+</tr>
+<tr>
+<td>Token request</td>
+<td>Sends the JWT to the token endpoint</td>
+<td><code>AuthTransport.exchange</code></td>
+</tr>
+<tr>
+<td>API call</td>
+<td>Calls the protected API with the access token</td>
+<td><code>AuthTransport.callApi</code></td>
+</tr>
+</tbody>
+</table>
+<h2>JWT Content</h2>
+<p>Header:</p>
+<pre><code class="language-json">{ &quot;alg&quot;: &quot;PS256&quot;, &quot;typ&quot;: &quot;JWT&quot;, &quot;kid&quot;: &quot;&lt;keyId&gt;&quot; }
+</code></pre>
+<p>Payload:</p>
+<pre><code class="language-json">{ &quot;iss&quot;: &quot;&lt;issuer&gt;&quot;, &quot;sub&quot;: &quot;&lt;subject&gt;&quot;, &quot;aud&quot;: &quot;&lt;audience&gt;&quot;, &quot;iat&quot;: 1761050000, &quot;exp&quot;: 1761053600, &quot;jti&quot;: &quot;&lt;UUID&gt;&quot; }
+</code></pre>
+<p>The token is <code>base64url(header) + &quot;.&quot; + base64url(payload) + &quot;.&quot; + base64url(signature)</code>. The screen shows the three parts in blue, green, and orange.</p>
+<h2>Signing</h2>
+<pre><code class="language-typescript">const signer = cryptoFramework.createSign('RSA2048|PSS|SHA256|MGF1_SHA256');
+await signer.init(privateKey);
+signer.setSignSpec(cryptoFramework.SignSpecItem.PSS_SALT_LEN_NUM, 32);
+const signature = await signer.sign({ data: signingInput });
+</code></pre>
+<p>Set the salt length after <code>init</code> and before <code>sign</code>. A server that expects PS256 rejects a signature with a different salt length.</p>
+<h2>Buttons</h2>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generate JWT</td>
+<td>Runs the first four steps</td>
+</tr>
+<tr>
+<td>Get token</td>
+<td>Makes a new JWT if necessary, then gets an access token</td>
+</tr>
+<tr>
+<td>Call API</td>
+<td>Gets an access token if necessary, then calls the API. If the API returns 401, the app gets a new token one time and tries again.</td>
+</tr>
+</tbody>
+</table>
+<p>The app uses a JWT and an access token again until 30 seconds before they expire.</p>
+<h2>Server Modes</h2>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>When</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local mock server</td>
+<td><code>tokenUrl</code> and <code>apiUrl</code> in <code>config.json</code> are empty</td>
+<td>An in-app server verifies the signature with its own copy of the public key. It checks <code>aud</code>, <code>exp</code>, and <code>iat</code>, and gives a 120-second access token.</td>
+</tr>
+<tr>
+<td>HTTP server</td>
+<td><code>tokenUrl</code> and <code>apiUrl</code> are set</td>
+<td>The app sends the requests to the server. You can use the reference server in <code>tools/verify-server</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>When both URLs are set, the <strong>Local mock server</strong> switch selects the mode.</p>
+<h2>Use the Reference Server</h2>
+<ol>
+<li>Open a terminal in <code>tools/verify-server</code>.</li>
+<li>Run <code>node server.js</code>. The server shows its <code>tokenUrl</code> and <code>apiUrl</code>.</li>
+<li>Copy the two URLs into <code>entry/src/main/resources/rawfile/config.json</code>.</li>
+<li>Make sure that the watch and the computer are on the same network.</li>
+<li>Build and run the app.</li>
+<li>Set <strong>Local mock server</strong> to off.</li>
+<li>Tap <strong>Call API</strong>.</li>
+</ol>
+<p>The server checks the PS256 signature with a salt length of 32, the audience, the expiry, and <code>iat</code>. It rejects a JWT that has a different salt length, a changed signature, or an <code>iat</code> in the future.</p>
+<blockquote>
+<p><strong>NOTE:</strong> If <code>audience</code> in <code>config.json</code> changes, start the server with the same value: <code>AUDIENCE=&lt;value&gt; node server.js</code>.</p>
+</blockquote>
+<h2>Clock Check</h2>
+<p>After a token request, the app compares the watch clock with the <code>Date</code> header of the server. If the difference is more than 60 seconds, the event log shows a warning. A watch clock that is fast makes <code>iat</code> a time in the future, and the server rejects the JWT.</p>
+<h2>Configuration</h2>
+<p><code>entry/src/main/resources/rawfile/config.json</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tokenUrl</td>
+<td>Token endpoint. Empty: local mock server</td>
+</tr>
+<tr>
+<td>apiUrl</td>
+<td>Protected API. Empty: local mock server</td>
+</tr>
+<tr>
+<td>issuer, subject</td>
+<td><code>iss</code> and <code>sub</code> claims</td>
+</tr>
+<tr>
+<td>audience</td>
+<td><code>aud</code> claim. It must match the server.</td>
+</tr>
+<tr>
+<td>keyId</td>
+<td><code>kid</code> header</td>
+</tr>
+<tr>
+<td>lifetimeSeconds</td>
+<td>JWT lifetime. <code>exp = iat + lifetimeSeconds</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Change the Key</h2>
+<ol>
+<li>Make a 2048-bit RSA key pair. For example:<pre><code class="language-bash">openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out service_account.pem
+openssl pkey -in service_account.pem -pubout -out service_account.pub.pem
+</code></pre>
+</li>
+<li>Put both files in <code>entry/src/main/resources/rawfile/keys</code>.</li>
+<li>Copy <code>service_account.pub.pem</code> to <code>tools/verify-server/public.pem</code>.</li>
+</ol>
+<p>The app accepts PKCS#8 (<code>BEGIN PRIVATE KEY</code>) and PKCS#1 (<code>BEGIN RSA PRIVATE KEY</code>) keys. It does not accept encrypted keys. The app never writes the private key to the log.</p>
+<h2>Unit Tests</h2>
+<p>The <code>entry/src/test</code> folder has 16 local unit tests for <code>Base64Url</code>, <code>JwtBuilder</code>, and <code>PemKeyLoader</code>.</p>
+<p>To run the tests from the command line, use this command in the project folder:</p>
+<pre><code class="language-bash">hvigorw --mode module -p module=entry@default -p product=default -p buildMode=test test
+</code></pre>
+<blockquote>
+<p><strong>NOTE:</strong> <code>Base64Url</code> uses plain ArkTS code and not <code>util.Base64Helper</code>. In local unit tests, the native <code>util</code> functions do not return real values. With plain ArkTS code, the same code runs on the watch and in the tests.</p>
+</blockquote>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───auth
+│   │       AuthConfig.ets
+│   │       AuthTransport.ets
+│   │       HttpAuthTransport.ets
+│   │       MockAuthTransport.ets
+│   │       ServiceAccountAuth.ets
+│   │
+│   ├───common
+│   │       Constants.ets
+│   │       Logger.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───jwt
+│   │       Base64Url.ets
+│   │       JwtBuilder.ets
+│   │       PemKeyLoader.ets
+│   │       PssSigner.ets
+│   │
+│   └───pages
+│           Index.ets
+│
+├───resources/rawfile
+│   │   config.json
+│   └───keys
+│           service_account.pem
+│           service_account.pub.pem
+│
+|       test/
+│           Base64Url.test.ets
+│           JwtBuilder.test.ets
+│           List.test.ets
+
+tools/
+└───verify-server
+        public.pem
+        server.js
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The sample uses a 2048-bit RSA key (<code>RSA2048</code>). For a different key size, change <code>KEY_ALGORITHM</code> and <code>SIGN_ALGORITHM</code> in <code>Constants.ets</code>.</li>
+<li>The reference server uses HTTP for a local test. Use HTTPS for a real server.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Build JWT with Crypto Kit</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-build-jwt-with-crypto-kit/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

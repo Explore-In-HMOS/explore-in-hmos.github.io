@@ -1,0 +1,225 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ArkORM Library: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Type-safe ArkTS ORM library for HarmonyOS with decorators, a fluent query builder, relations, migrations and transactions."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/library-arkorm/"><meta property="og:title" content="ArkORM Library: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Type-safe ArkTS ORM library for HarmonyOS with decorators, a fluent query builder, relations, migrations and transactions."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/library-arkorm/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "ArkORM Library", "description": "Type-safe ArkTS ORM library for HarmonyOS with decorators, a fluent query builder, relations, migrations and transactions.", "codeRepository": "https://github.com/Explore-In-HMOS/library-arkorm", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkdata, arkts, arkui, database, deveco-studio, harmonyos, harmonyos-next, huawei-watch, library, ohpm, orm, relational-database, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../libraries/">Libraries</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch empty " aria-hidden="true"><b>A</b></span></div>
+    <div class="p-info">
+      <h1>ArkORM Library</h1>
+      <p class="lead">Type-safe ArkTS ORM library for HarmonyOS with decorators, a fluent query builder, relations, migrations and transactions.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/library-arkorm">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/library-arkorm.git"><code>git clone https://github.com/Explore-In-HMOS/library-arkorm.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span><a href="../../kits/test-kit/">Test Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkdata&type=repositories">arkdata</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adatabase&type=repositories">database</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alibrary&type=repositories">library</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aohpm&type=repositories">ohpm</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aorm&type=repositories">orm</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arelational-database&type=repositories">relational-database</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A <strong>type-safe</strong>, fully open-source ORM for HarmonyOS with a fluent query builder and relation support. Inspired by Android Room, written in pure ArkTS.
+You can access the demo application click here 👉 <strong><a href="https://github.com/Explore-In-HMOS/library-arkorm/tree/main/example">ArkORM Demo</a></strong></p>
+<h2>Features</h2>
+<ul>
+<li>🧩 <strong>Pure ArkTS decorators</strong> — <code>@Table</code>, <code>@Column</code>, <code>@PrimaryKey</code> …</li>
+<li>🔍 <strong>Fluent, type-safe query builder</strong> — chain queries without writing raw SQL</li>
+<li>🔗 <strong>Relations</strong> — <code>@OneToMany</code>, <code>@ManyToOne</code>, <code>@ForeignKey</code> (CASCADE/SET NULL/RESTRICT), lazy/eager loading</li>
+<li>🔄 <strong>Automatic + manual migration</strong> — new tables/columns handled automatically; <code>Migration</code> API for data moves</li>
+<li>💳 <strong>Transactions</strong> — callback-based commit/rollback</li>
+<li>🧪 <strong>TypeConverter</strong> — custom type conversions for <code>Date</code>, JSON, etc.</li>
+<li>🗂️ <strong>Multiple databases</strong>, batch insert, pagination (<code>PageResult</code>), debug logging.</li>
+</ul>
+<h2>ArkTS Notes (important)</h2>
+<p>ArkTS strict mode bans some TypeScript features; the ArkORM API is adapted accordingly:</p>
+<table>
+<thead>
+<tr>
+<th>Constraint</th>
+<th>ArkORM approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new () =&gt; T</code> constructor types are banned</td>
+<td>The entity class is passed as a <code>Function</code> value; the type argument is given <strong>explicitly</strong>: <code>db.from&lt;User&gt;(User)</code></td>
+</tr>
+<tr>
+<td><code>Object.getPrototypeOf</code> / <code>any</code> banned</td>
+<td><code>@Database</code> class is an identity marker; <code>Object</code> + union types</td>
+</tr>
+<tr>
+<td><code>Function.apply/call/bind</code> banned</td>
+<td>No <code>@Transaction</code> method decorator — use the <strong>callback</strong> <code>db.transaction(cb)</code></td>
+</tr>
+<tr>
+<td>Circular imports</td>
+<td>Relations use a <code>targetEntity: () =&gt; User</code> <strong>thunk</strong></td>
+</tr>
+<tr>
+<td>No <code>Proxy</code></td>
+<td>Lazy load is <code>db.from&lt;T&gt;(T).load(entity, 'rel')</code> instead of <code>entity.load()</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Installation</h2>
+<pre><code class="language-bash">ohpm i @explore-in-hmos/arkorm
+# or
+ohpm install @explore-in-hmos/arkorm
+</code></pre>
+<p>Or reference it locally in <code>oh-package.json5</code>:</p>
+<pre><code class="language-json5">{
+  &quot;dependencies&quot;: {
+    &quot;@explore-in-hmos/arkorm&quot;: &quot;^1.0.0&quot;
+  }
+}
+</code></pre>
+<h2>Quick Start</h2>
+<h3>1. Define an entity</h3>
+<pre><code class="language-typescript">import { Table, Column, PrimaryKey, Unique, ColumnType, TypeConverter, DateConverter } from 'arkorm';
+
+@Table({ name: 'users', indexes: [{ columns: ['email'], unique: true, name: 'idx_users_email' }] })
+export class User {
+  @PrimaryKey({ autoGenerate: true })
+  @Column({ type: ColumnType.INT })
+  id: number = 0;
+
+  @Column({ type: ColumnType.STR })
+  name: string = '';
+
+  @Unique()
+  @Column({ type: ColumnType.STR })
+  email: string = '';
+
+  @Column({ type: ColumnType.INT, nullable: true })
+  age: number | null = null;
+
+  @TypeConverter({ converter: new DateConverter() })
+  @Column({ type: ColumnType.INT })
+  createdAt: Date = new Date(0);
+}
+</code></pre>
+<h3>2. Define a database</h3>
+<pre><code class="language-typescript">import { Database } from 'arkorm';
+
+@Database({ entities: [User], name: 'app.db', version: 1 })
+export class AppDatabase {}   // not instantiated — just an identity marker
+</code></pre>
+<h3>3. Open and use</h3>
+<pre><code class="language-typescript">import { ArkORM, ArkORMDatabase } from 'arkorm';
+
+await ArkORM.init(getContext(this) as common.Context, AppDatabase);
+const db: ArkORMDatabase = ArkORM.getDatabase(AppDatabase);
+
+const user = new User();
+user.name = 'Demo';
+user.email = 'demo@example.com';
+const id = await db.from&lt;User&gt;(User).insert(user);   // id is written back: user.id
+</code></pre>
+<h2>CRUD</h2>
+<pre><code class="language-typescript">const dao = db.from&lt;User&gt;(User);
+await dao.insert(user);                  // → rowId (auto PK written back to entity)
+await dao.insertAll([u1, u2, u3]);       // batch (sliced by pageSize)
+await dao.update(user);                   // by PK
+await dao.delete(user);                   // by PK
+await dao.insert(user, OnConflictStrategy.IGNORE);  // conflict strategy
+</code></pre>
+<h2>Fluent Query Builder</h2>
+<pre><code class="language-typescript">const adults = await db.from&lt;User&gt;(User)
+  .where('age').gte(18)
+  .and('email').isNotNull()
+  .orderBy('name')
+  .limit(20)
+  .findAll();
+
+const one   = await db.from&lt;User&gt;(User).where('email').eq('demo@example.com').findOne();
+const count = await db.from&lt;User&gt;(User).where('age').gt(18).count();
+const ok    = await db.from&lt;User&gt;(User).where('email').eq('demo@example.com').exists();
+const page  = await db.from&lt;User&gt;(User).orderBy('id').findPage(1, 20); // PageResult
+
+// OR grouping
+await db.from&lt;User&gt;(User).where('age').lt(20).or('age').gt(40).findAll();
+</code></pre>
+<p>Comparisons: <code>eq, ne, gt, gte, lt, lte, between, like, glob, isNull, isNotNull, inList</code>.
+Terminals: <code>findAll, findOne, count, exists, delete, update, findPage</code>.</p>
+<h2>Relations</h2>
+<pre><code class="language-typescript">@Table({ name: 'posts' })
+export class Post {
+  @PrimaryKey({ autoGenerate: true }) @Column({ type: ColumnType.INT }) id: number = 0;
+  @Column({ type: ColumnType.STR }) title: string = '';
+
+  @ForeignKey({ entity: () =&gt; User, parentColumn: 'id', childColumn: 'authorId', onDelete: ForeignKeyAction.CASCADE })
+  @Column({ type: ColumnType.INT }) authorId: number = 0;
+
+  @ManyToOne({ targetEntity: () =&gt; User, joinColumn: 'authorId' })
+  author: User | null = null;
+}
+
+// On the User side:
+@OneToMany({ targetEntity: () =&gt; Post, mappedBy: 'author' })
+posts: Post[] = [];
+</code></pre>
+<pre><code class="language-typescript">// Eager (auto-filled during the query)
+const u = await db.from&lt;User&gt;(User).eager('posts').where('id').eq(1).findOne();
+console.log(u.posts.length);
+
+// Lazy (explicit load)
+const post = await db.from&lt;Post&gt;(Post).where('id').eq(1).findOne();
+await db.from&lt;Post&gt;(Post).load(post, 'author');   // fills post.author
+</code></pre>
+<p>The <code>@EagerLoad</code> decorator forces a relation to load on every query. With <code>@ForeignKey</code> + <code>ON DELETE CASCADE</code>, child rows are deleted automatically when the parent is deleted (<code>PRAGMA foreign_keys = ON</code> is enabled automatically).</p>
+<h2>Transactions</h2>
+<pre><code class="language-typescript">await db.transaction(async (tx) =&gt; {
+  const uid = await tx.from&lt;User&gt;(User).insert(user);
+  await tx.from&lt;Post&gt;(Post).insert({ ...post, authorId: uid });
+  // throwing an error triggers an automatic rollback
+});
+</code></pre>
+<h2>TypeConverter</h2>
+<pre><code class="language-typescript">import { PropertyConverter } from 'arkorm';
+import { relationalStore } from '@kit.ArkData';
+
+export class JsonConverter extends PropertyConverter {
+  convertToEntityProperty(dbValue: relationalStore.ValueType): Object {
+    return JSON.parse(dbValue as string) as Object;
+  }
+  convertToDatabaseValue(value: Object): relationalStore.ValueType {
+    return JSON.stringify(value);
+  }
+}
+// usage: @TypeConverter({ converter: new JsonConverter() })
+</code></pre>
+<p>A built-in <code>DateConverter</code> (Date ↔ epoch-millis) ships out of the box.</p>
+<h2>Migration</h2>
+<p>Bump the version number and ArkORM updates the schema automatically:</p>
+<ul>
+<li><strong>New table</strong> → <code>CREATE TABLE</code></li>
+<li><strong>New column</strong> → <code>ALTER TABLE ADD COLUMN</code> (the diff is found via <code>PRAGMA table_info</code>)</li>
+</ul>
+<pre><code class="language-typescript">import { Migration } from 'arkorm';
+
+const M_1_2 = new Migration(1, 2, async (store) =&gt; {
+  await store.executeSql('UPDATE users SET name = name || \' \' || surname');
+});
+
+@Database({
+  entities: [User], name: 'app.db', version: 2,
+  migrations: [M_1_2],
+  // destructiveMigration: true   // dev: drop + recreate tables
+})
+export class AppDatabase {}
+</code></pre>
+<p>Manual <code>Migration</code>s run first, then automatic migration fills in any gaps.</p>
+<h2>Raw Query</h2>
+<pre><code class="language-typescript">const rows = await db.rawQuery&lt;User&gt;(
+  'SELECT * FROM users WHERE age &gt; ?', [18], User);
+
+const rs = await db.rawResultSet('PRAGMA table_info(users)', []);
+</code></pre>
+<h2>Multiple Databases &amp; Debug</h2>
+<pre><code class="language-typescript">await ArkORM.init(context, AppDatabase);
+await ArkORM.init(context, CacheDatabase);
+await ArkORM.close(AppDatabase);
+
+ArkORM.setDebugLog(true);   // logs executed SQL/DDL + migration steps to hilog
+</code></pre>
+<h2>License</h2>
+<p>MIT</p>
+</section>
+  
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

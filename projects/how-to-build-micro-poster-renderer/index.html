@@ -1,0 +1,408 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Micro Poster Renderer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkGraphics2D rendering sample for HarmonyOS watches with a RenderNode poster pipeline, display-synchronized animation, gradients and shadows."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-micro-poster-renderer/"><meta property="og:title" content="How To Build Micro Poster Renderer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkGraphics2D rendering sample for HarmonyOS watches with a RenderNode poster pipeline, display-synchronized animation, gradients and shadows."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-micro-poster-renderer/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-micro-poster-renderer/main/screenshots/ss1.gif"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Micro Poster Renderer", "description": "ArkGraphics2D rendering sample for HarmonyOS watches with a RenderNode poster pipeline, display-synchronized animation, gradients and shadows.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-micro-poster-renderer", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "animation, arkgraphics2d, arkts, arkui, canvas, codelab, custom-rendering, deveco-studio, harmonyos, harmonyos-next, huawei-watch, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-micro-poster-renderer/main/screenshots/ss1.gif"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-micro-poster-renderer/main/screenshots/ss1.gif" alt="How To Build Micro Poster Renderer screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Micro Poster Renderer</h1>
+      <p class="lead">ArkGraphics2D rendering sample for HarmonyOS watches with a RenderNode poster pipeline, display-synchronized animation, gradients and shadows.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 5.1.0(18)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-micro-poster-renderer">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-micro-poster-renderer.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-micro-poster-renderer.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkgraphics2d/">ArkGraphics2D</a><span>ArkUI</span><a href="../../kits/image-kit/">Image Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aanimation&type=repositories">animation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkgraphics2d&type=repositories">arkgraphics2d</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acanvas&type=repositories">canvas</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acustom-rendering&type=repositories">custom-rendering</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This project demonstrates how to build a micro poster renderer on HarmonyOS wearable devices using every ArkGraphics2D drawing module via a RenderNode-based pipeline driven by displaySync animation.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-micro-poster-renderer/main/screenshots/ss1.gif" loading="lazy"/>
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>PosterRenderer</strong>: A custom RenderNode that drives drawing.Canvas directly to render a micro poster with multiple ArkGraphics2D modules.
+<ul>
+<li><strong>RoundRect</strong>: Draws the rounded poster frame with configurable corner radii.</li>
+<li><strong>ShaderEffect</strong>: Applies a linear gradient fill across the poster body.</li>
+<li><strong>ShadowLayer</strong>: Casts a soft shadow beneath the rounded poster frame.</li>
+<li><strong>MaskFilter</strong>: Adds a blur mask effect to the header badge circle.</li>
+<li><strong>ImageFilter</strong>: Applies a blur image filter to the promo strip.</li>
+<li><strong>Path</strong>: Builds and draws a custom star shape in the header.</li>
+<li><strong>PathIterator</strong>: Walks the star path to position decorative tick circles.</li>
+<li><strong>PathEffect</strong>: Animates a dashed border with composed dash and corner effects.</li>
+<li><strong>Matrix</strong>: Rotates headline text around the header center.</li>
+<li><strong>RectUtils</strong>: Builds, insets, and intersects all layout rectangles.</li>
+<li><strong>Region</strong>: Clips subsequent drawing bounds to the body region.</li>
+<li><strong>Lattice</strong>: Draws a nine-patch image lattice at the poster footer.</li>
+</ul>
+</li>
+<li><strong>Index</strong>: Entry page hosting the renderer through a NodeContainer with displaySync ~30 fps animation and uiEffect blur filter.</li>
+</ul>
+<p>Modules and Methods</p>
+<p>@kit.ArkGraphics2D</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawColor()</td>
+<td>Clears the canvas with a solid color</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawRoundRect()</td>
+<td>Draws the rounded poster frame</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawCircle()</td>
+<td>Draws the header badge and decorative ticks</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawRect()</td>
+<td>Draws the promo strip rectangle</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawPath()</td>
+<td>Draws the custom star shape</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawTextBlob()</td>
+<td>Draws rotated headline and body labels</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>drawImageLattice()</td>
+<td>Draws the nine-patch lattice footer</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>clipRegion()</td>
+<td>Clips drawing bounds to a region</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>concatMatrix()</td>
+<td>Applies a rotation matrix to the canvas</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>attachBrush() / detachBrush()</td>
+<td>Binds/unbinds a brush for fill operations</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>attachPen() / detachPen()</td>
+<td>Binds/unbinds a pen for stroke operations</td>
+</tr>
+<tr>
+<td>drawing.Canvas</td>
+<td>save() / restore()</td>
+<td>Saves and restores canvas state</td>
+</tr>
+<tr>
+<td>drawing.RoundRect</td>
+<td>constructor()</td>
+<td>Creates a rounded rectangle with corner radii</td>
+</tr>
+<tr>
+<td>drawing.RoundRect</td>
+<td>setCorner()</td>
+<td>Configures individual corner radius</td>
+</tr>
+<tr>
+<td>drawing.RoundRect</td>
+<td>offset()</td>
+<td>Offsets the rounded rectangle position</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>makeLtrb()</td>
+<td>Creates a rect from left, top, right, bottom</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>makeCopy()</td>
+<td>Copies an existing rect</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>inset()</td>
+<td>Shrinks a rect by given margins</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>intersect()</td>
+<td>Intersects two rects</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>getWidth() / getHeight()</td>
+<td>Returns rect dimensions</td>
+</tr>
+<tr>
+<td>drawing.RectUtils</td>
+<td>centerX() / centerY()</td>
+<td>Returns rect center coordinates</td>
+</tr>
+<tr>
+<td>drawing.ShaderEffect</td>
+<td>createLinearGradient()</td>
+<td>Creates a linear gradient shader for body fill</td>
+</tr>
+<tr>
+<td>drawing.ShadowLayer</td>
+<td>create()</td>
+<td>Creates a shadow layer beneath the poster frame</td>
+</tr>
+<tr>
+<td>drawing.MaskFilter</td>
+<td>createBlurMaskFilter()</td>
+<td>Creates a blur mask filter for the badge</td>
+</tr>
+<tr>
+<td>drawing.ImageFilter</td>
+<td>createBlurImageFilter()</td>
+<td>Creates a blur image filter for the promo strip</td>
+</tr>
+<tr>
+<td>drawing.PathEffect</td>
+<td>createDashPathEffect()</td>
+<td>Creates an animated dash effect for the border</td>
+</tr>
+<tr>
+<td>drawing.PathEffect</td>
+<td>createCornerPathEffect()</td>
+<td>Creates a corner rounding effect</td>
+</tr>
+<tr>
+<td>drawing.PathEffect</td>
+<td>createComposePathEffect()</td>
+<td>Composes dash and corner effects together</td>
+</tr>
+<tr>
+<td>drawing.Path</td>
+<td>moveTo() / lineTo() / close()</td>
+<td>Builds the custom star path geometry</td>
+</tr>
+<tr>
+<td>drawing.PathIterator</td>
+<td>constructor()</td>
+<td>Creates an iterator to walk a path</td>
+</tr>
+<tr>
+<td>drawing.PathIterator</td>
+<td>hasNext() / next()</td>
+<td>Iterates path segments for tick positions</td>
+</tr>
+<tr>
+<td>drawing.Region</td>
+<td>constructor()</td>
+<td>Creates a clipping region</td>
+</tr>
+<tr>
+<td>drawing.Region</td>
+<td>setRect()</td>
+<td>Defines the region bounds</td>
+</tr>
+<tr>
+<td>drawing.Region</td>
+<td>op()</td>
+<td>Combines regions with UNION operation</td>
+</tr>
+<tr>
+<td>drawing.Matrix</td>
+<td>constructor()</td>
+<td>Creates a transformation matrix</td>
+</tr>
+<tr>
+<td>drawing.Matrix</td>
+<td>setRotation()</td>
+<td>Sets rotation around a pivot point</td>
+</tr>
+<tr>
+<td>drawing.Lattice</td>
+<td>createImageLattice()</td>
+<td>Creates a nine-patch lattice definition</td>
+</tr>
+<tr>
+<td>drawing.Brush</td>
+<td>setColor() / setAntiAlias()</td>
+<td>Configures brush color and anti-aliasing</td>
+</tr>
+<tr>
+<td>drawing.Brush</td>
+<td>setShaderEffect()</td>
+<td>Applies a shader effect to the brush</td>
+</tr>
+<tr>
+<td>drawing.Brush</td>
+<td>setShadowLayer()</td>
+<td>Applies a shadow layer to the brush</td>
+</tr>
+<tr>
+<td>drawing.Brush</td>
+<td>setMaskFilter()</td>
+<td>Applies a mask filter to the brush</td>
+</tr>
+<tr>
+<td>drawing.Brush</td>
+<td>setImageFilter()</td>
+<td>Applies an image filter to the brush</td>
+</tr>
+<tr>
+<td>drawing.Pen</td>
+<td>setStrokeWidth() / setColor()</td>
+<td>Configures pen stroke width and color</td>
+</tr>
+<tr>
+<td>drawing.Pen</td>
+<td>setPathEffect()</td>
+<td>Applies a path effect to the pen</td>
+</tr>
+<tr>
+<td>drawing.Font</td>
+<td>setSize()</td>
+<td>Sets font size for text rendering</td>
+</tr>
+<tr>
+<td>drawing.TextBlob</td>
+<td>makeFromString()</td>
+<td>Creates a text blob from a string</td>
+</tr>
+<tr>
+<td>displaySync</td>
+<td>create()</td>
+<td>Creates a display sync instance</td>
+</tr>
+<tr>
+<td>displaySync.DisplaySync</td>
+<td>setExpectedFrameRateRange()</td>
+<td>Sets target frame rate to ~30 fps</td>
+</tr>
+<tr>
+<td>displaySync.DisplaySync</td>
+<td>on('frame')</td>
+<td>Registers frame callback for animation</td>
+</tr>
+<tr>
+<td>displaySync.DisplaySync</td>
+<td>start() / stop()</td>
+<td>Starts and stops the animation loop</td>
+</tr>
+<tr>
+<td>uiEffect</td>
+<td>createFilter()</td>
+<td>Creates a UI effect filter</td>
+</tr>
+<tr>
+<td>uiEffect.Filter</td>
+<td>blur()</td>
+<td>Applies a blur filter to the host Stack</td>
+</tr>
+</tbody>
+</table>
+<p>@kit.ArkUI</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RenderNode</td>
+<td>draw()</td>
+<td>Override to push drawing commands onto canvas</td>
+</tr>
+<tr>
+<td>RenderNode</td>
+<td>invalidate()</td>
+<td>Triggers a repaint of the render node</td>
+</tr>
+<tr>
+<td>NodeController</td>
+<td>makeNode()</td>
+<td>Creates and returns the FrameNode tree</td>
+</tr>
+<tr>
+<td>FrameNode</td>
+<td>getRenderNode()</td>
+<td>Retrieves the underlying render node</td>
+</tr>
+</tbody>
+</table>
+<p>@kit.ImageKit</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>image</td>
+<td>createPixelMapSync()</td>
+<td>Creates a 60x60 RGBA pixel map for lattice</td>
+</tr>
+</tbody>
+</table>
+<p>@kit.PerformanceAnalysisKit</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hilog</td>
+<td>info()</td>
+<td>Logs displaySync lifecycle events</td>
+</tr>
+</tbody>
+</table>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 5.1.0(18)</li>
+<li><strong>Tools</strong>: DevEco Studio Vers 5.1.0.842</li>
+<li><strong>Libraries</strong>: @kit.ArkGraphics2D, @kit.ArkUI, @kit.ImageKit, @kit.PerformanceAnalysisKit</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/ets/
+|---pages
+|---|---Index
+|---poster
+|---|---PosterRenderer
+|---entryability
+|---|---EntryAbility
+|---entrybackupability
+|---|---EntryBackupAbility
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>how-to-build-micro-poster-renderer</strong> is distributed under the terms of the MIT License
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-micro-poster-renderer/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

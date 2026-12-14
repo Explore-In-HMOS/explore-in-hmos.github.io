@@ -1,0 +1,223 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement Sun Exposure Risk: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Sun exposure risk codelab for HarmonyOS watches fusing ambient light and temperature sensors into a tiered score with haptic alerts."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-sun-exposure-risk/"><meta property="og:title" content="How To Implement Sun Exposure Risk: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Sun exposure risk codelab for HarmonyOS watches fusing ambient light and temperature sensors into a tiered score with haptic alerts."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-sun-exposure-risk/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement Sun Exposure Risk", "description": "Sun exposure risk codelab for HarmonyOS watches fusing ambient light and temperature sensors into a tiered score with haptic alerts.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "ambient-light, arkts, arkui, codelab, deveco-studio, harmonyos, harmonyos-next, health, huawei-watch, sensor-fusion, sensor-service-kit, smartwatch, temperature-sensor, vibrator, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss1.png" alt="How To Implement Sun Exposure Risk screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss2.png" alt="How To Implement Sun Exposure Risk screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement Sun Exposure Risk</h1>
+      <p class="lead">Sun exposure risk codelab for HarmonyOS watches fusing ambient light and temperature sensors into a tiered score with haptic alerts.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aambient-light&type=repositories">ambient-light</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahealth&type=repositories">health</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-fusion&type=repositories">sensor-fusion</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Atemperature-sensor&type=repositories">temperature-sensor</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Avibrator&type=repositories">vibrator</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to calculate a sun exposure risk in real time. The app fuses data from the ambient light sensor and the ambient temperature sensor. A tiered risk model changes the data into a score from 0 to 100 and a risk level. The screen shows the level with colors. When the risk is high, the watch vibrates, but not too frequently.</p>
+<blockquote>
+<p><strong>NOTE:</strong> The watch does not have a UV sensor. The score is an estimate from light and temperature. Do not use it as a medical or UV index value.</p>
+</blockquote>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss1.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/main/screenshots/ss2.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Fuse ambient light and ambient temperature data with a 5-second moving average</li>
+<li>Calculate a tiered risk level with hysteresis, so that the level does not change too frequently</li>
+<li>Increase the risk when the user stays in strong light for a long time</li>
+<li>Show the risk level with a color-coded ring and smooth color transitions</li>
+<li>Vibrate for high risk with a cooldown for each level</li>
+<li>Continue with one sensor when the other sensor is not available</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, Hypium</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.SensorServiceKit</code> (<code>sensor</code>, <code>vibrator</code>)</li>
+<li><code>@kit.ArkUI</code> (<code>animateTo</code>, <code>Progress</code>, <code>Slider</code>)</li>
+<li><code>@kit.AbilityKit</code> (<code>UIAbility</code>)</li>
+<li><code>@kit.PerformanceAnalysisKit</code> (<code>hilog</code>)</li>
+<li><code>@ohos/hypium</code> (unit tests)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.VIBRATE</li>
+</ul>
+<h2>Sensor Fusion</h2>
+<p><code>SensorFusion</code> subscribes to <code>AMBIENT_LIGHT</code> and <code>AMBIENT_TEMPERATURE</code> with a 200 ms interval. The sensor callbacks only add samples to a buffer. One time each second, the page reads the fused values:</p>
+<ul>
+<li>Each value is the average of the last 5 seconds.</li>
+<li>If the newest sample is older than 3 seconds, the value is missing.</li>
+<li>If one value is missing, the model uses only the other value. A banner shows &quot;Partial fusion&quot;.</li>
+<li>If both sensors are not available, the app uses simulated data automatically.</li>
+</ul>
+<p>The UI updates a maximum of one time each second.</p>
+<h2>Risk Model</h2>
+<pre><code>score = (0.7 × light + 0.3 × temperature) × 100 × (1 + exposure gain)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Normalization</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>light</td>
+<td>0 to 100,000 lx changes to 0 to 1</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>15 to 40 °C changes to 0 to 1</td>
+</tr>
+<tr>
+<td>exposure gain</td>
+<td>+2% for each minute of continuous light at or above 20,000 lx. The maximum is +40%.</td>
+</tr>
+</tbody>
+</table>
+<p>The exposure time resets after 60 seconds below 20,000 lx. A short shadow does not reset it. The score is limited to 100.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Score</th>
+<th>Color</th>
+<th>Advice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LOW</td>
+<td>less than 25</td>
+<td>Green</td>
+<td>No protection needed</td>
+</tr>
+<tr>
+<td>MODERATE</td>
+<td>25 to 49</td>
+<td>Yellow</td>
+<td>Use sunscreen outside</td>
+</tr>
+<tr>
+<td>HIGH</td>
+<td>50 to 74</td>
+<td>Orange</td>
+<td>Move to the shade</td>
+</tr>
+<tr>
+<td>VERY HIGH</td>
+<td>75 or more</td>
+<td>Red</td>
+<td>Avoid the sun now</td>
+</tr>
+</tbody>
+</table>
+<p>The level uses a hysteresis of ±3 points. To go up into a level, the score must be at least the bound + 3. To go down out of a level, the score must be less than the bound − 3.</p>
+<h2>Haptic Alerts</h2>
+<p><code>HapticThrottler</code> decides when the watch vibrates:</p>
+<ul>
+<li>Only HIGH and VERY HIGH give an alert.</li>
+<li>HIGH gives a maximum of one alert each 5 minutes.</li>
+<li>VERY HIGH gives a maximum of one alert each 2 minutes.</li>
+<li>When the level goes down and up again, the cooldown continues. It does not start again.</li>
+<li>A change from VERY HIGH down to HIGH does not give an alert during the cooldown.</li>
+</ul>
+<p>The app uses the <code>haptic.effect.hard</code> preset if <code>vibrator.isSupportEffectSync</code> returns true. If not, the app uses a 300 ms vibration.</p>
+<h2>Simulated Data</h2>
+<ol>
+<li>Set <strong>Simulated data</strong> to on.</li>
+<li>Move the <strong>Light (lx)</strong> slider and the <strong>Temperature (°C)</strong> slider.</li>
+<li>Examine the score, the level, and the color of the ring.</li>
+</ol>
+<p>To see all four levels, use these values:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Light</th>
+<th>Temperature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LOW</td>
+<td>5k</td>
+<td>18 °C</td>
+</tr>
+<tr>
+<td>MODERATE</td>
+<td>30k</td>
+<td>28 °C</td>
+</tr>
+<tr>
+<td>HIGH</td>
+<td>60k</td>
+<td>32 °C</td>
+</tr>
+<tr>
+<td>VERY HIGH</td>
+<td>95k</td>
+<td>38 °C</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>NOTE:</strong> At 20k lx or more, the exposure gain increases the score each minute. Thus, the level can go up after some minutes with the same slider values. When you change the <strong>Simulated data</strong> switch, the exposure time resets.</p>
+</blockquote>
+<h2>Lifecycle</h2>
+<p>When the page goes to the background, the app stops the sensors and the timer. The exposure time stops and does not increase in the background.</p>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Logger.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───model
+│   │       ExposureTracker.ets
+│   │       HapticThrottler.ets
+│   │       RiskLevel.ets
+│   │       RiskModel.ets
+│   │
+│   ├───pages
+│   │       Index.ets
+│   │
+│   └───service
+│           Haptics.ets
+│           SensorFusion.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS smart wearables</li>
+<li>Round-screen wearable layouts are the primary target</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>Some watches do not give the <code>AMBIENT_TEMPERATURE</code> sensor to third-party apps. Then the app uses only the light value.</li>
+<li>The watch body and the wrist can change the temperature value. The temperature is not always the air temperature.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Implement Sun Exposure Risk</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-implement-sun-exposure-risk/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-fused-sensor-inclinometer/" data-platform="watch" data-search="how to build fused sensor inclinometer how-to-build-fused-sensor-inclinometer inclinometer codelab for harmonyos watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles. accelerometer arkts arkui barometer codelab deveco-studio gyroscope harmonyos harmonyos-next huawei-watch inclinometer sensor-fusion sensor-service-kit smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fused Sensor Inclinometer</strong><span class="desc">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Handle Resource Cleanup In Media Operations: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Media cleanup codelab for HarmonyOS watches releasing AVPlayer, AVRecorder and file descriptors in every error path with try/finally."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-handle-resource-cleanup-in-media-operations/"><meta property="og:title" content="How To Handle Resource Cleanup In Media Operations: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Media cleanup codelab for HarmonyOS watches releasing AVPlayer, AVRecorder and file descriptors in every error path with try/finally."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-handle-resource-cleanup-in-media-operations/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Handle Resource Cleanup In Media Operations", "description": "Media cleanup codelab for HarmonyOS watches releasing AVPlayer, AVRecorder and file descriptors in every error path with try/finally.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, avplayer, avrecorder, codelab, core-file-kit, deveco-studio, error-handling, harmonyos, harmonyos-next, huawei-watch, media-kit, resource-cleanup, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss1.png" alt="How To Handle Resource Cleanup In Media Operations screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss2.png" alt="How To Handle Resource Cleanup In Media Operations screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss3.png" alt="How To Handle Resource Cleanup In Media Operations screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss4.png" alt="How To Handle Resource Cleanup In Media Operations screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Handle Resource Cleanup In Media Operations</h1>
+      <p class="lead">Media cleanup codelab for HarmonyOS watches releasing AVPlayer, AVRecorder and file descriptors in every error path with try/finally.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><a href="../../kits/media-kit/">Media Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavplayer&type=repositories">avplayer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavrecorder&type=repositories">avrecorder</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acore-file-kit&type=repositories">core-file-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aerror-handling&type=repositories">error-handling</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amedia-kit&type=repositories">media-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aresource-cleanup&type=repositories">resource-cleanup</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab demonstrates how to release media resources correctly on a HarmonyOS wearable, on the success path and in every error path. Using MediaKit (<code>AVPlayer</code>, <code>AVRecorder</code>), the resource manager (<code>getRawFd</code>/<code>closeRawFd</code>) and Core File Kit (<code>fileIo</code>), the watch app runs six scenarios. Each one wraps its media work in <code>try</code>/<code>catch</code>/<code>finally</code>. The scenario screen shows live counters for open players, recorders and file descriptors, a log of every acquisition and cleanup step, and a result that is green only when every counter is back to 0.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/main/screenshots/ss4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Scenario list</strong> — The home screen lists the six scenarios. Each card shows a number, a title and one line stating what the scenario proves.</li>
+<li><strong>Scenario screen</strong> — Explains what the scenario tests, shows four live counters (Player, Rec, RawFd, Fd) that turn amber while a resource is held, and runs the scenario on tap. Each log line is tagged STEP, CLEAN or ERROR. The run ends with a green &quot;All resources released&quot; banner, or a red banner with the number of resources still open.</li>
+<li><strong>Clean playback</strong> — Creates an <code>AVPlayer</code>, opens a rawfile fd, prepares, plays for 3 seconds and stops. <code>finally</code> removes the listeners, releases the player, then closes the rawfile fd. The fd is closed after the player is released because the player reads from it until then.</li>
+<li><strong>Missing file</strong> — <code>getRawFd()</code> fails with <code>9001005</code> before any fd exists. <code>finally</code> releases the player and skips <code>closeRawFd()</code>, because closing an fd that was never opened is also a cleanup bug. A per-resource flag tells the cleanup code what was actually acquired.</li>
+<li><strong>Corrupt file</strong> — A text file with an <code>.mp3</code> extension is opened successfully, then <code>prepare()</code> fails with <code>5400106</code>. The fd is open at this point and must be closed. The player also enters the <code>error</code> state, which starts its own release; the release in <code>finally</code> reuses it instead of running a second time.</li>
+<li><strong>Double release</strong> — Part A calls <code>release()</code> twice on an unguarded <code>AVPlayer</code>; the second call fails with <code>5400102</code>. Part B starts two releases on a guarded session at the same time, for example a Stop tap and an error callback. Both calls share one release run, so cleanup happens exactly once.</li>
+<li><strong>Record and play</strong> — Checks the microphone permission before creating anything, so a denial leaves nothing to clean up. Records 3 seconds to a sandbox file, then releases the recorder and closes its fd before an <code>AVPlayer</code> opens the same file for playback.</li>
+<li><strong>Failed recording</strong> — <code>prepare()</code> fails on an invalid sample rate after the output file has been created. <code>finally</code> releases the recorder, closes the fd and deletes the incomplete file, then the app checks that no partial file is left on disk.</li>
+<li><strong>Leaving mid-run</strong> — Swiping back from a scenario screen while it runs calls <code>aboutToDisappear()</code>, which releases every active session.</li>
+<li><strong>Audio focus and device changes</strong> — <code>audioInterrupt</code> pauses, resumes or releases the player depending on the hint. <code>audioOutputDeviceChangeWithInfo</code> pauses playback when the output device disconnects.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Language</strong>: ArkTS</li>
+<li><strong>UI Framework</strong>: ArkUI (Stage Model)</li>
+<li><strong>Tools</strong>: DevEco Studio 6.0.0 or later</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.MediaKit</code> — <code>AVPlayer</code> and <code>AVRecorder</code> creation, state handling, <code>reset()</code>/<code>release()</code></li>
+<li><code>@kit.AudioKit</code> — audio interruption and output device change types</li>
+<li><code>@kit.CoreFileKit</code> — <code>fileIo.open</code>/<code>close</code>/<code>unlinkSync</code>/<code>accessSync</code> for the recording file</li>
+<li><code>@kit.LocalizationKit</code> (via <code>context.resourceManager</code>) — <code>getRawFd()</code>/<code>closeRawFd()</code>, <code>getStringByNameSync()</code></li>
+<li><code>@kit.AbilityKit</code> — <code>abilityAccessCtrl</code> runtime permission request</li>
+<li><code>@kit.ArkUI</code> — <code>ArcList</code>/<code>ArcListItem</code> for the round display, <code>Navigation</code>/<code>NavPathStack</code> for the scenario screens</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — <code>hilog</code> mirror of the on-screen log</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.MICROPHONE</code>
+<blockquote>
+<p>Needed by scenarios 5 and 6 to record audio. Requested at runtime (<code>user_grant</code>) before the recorder is created.</p>
+</blockquote>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── common/
+│   │   ├── Constants.ets          // Rawfile names, timings, error codes, PlayerState/RecorderState enums
+│   │   ├── Logger.ets             // hilog wrapper
+│   │   └── TimeUtils.ets          // delay()
+│   ├── components/
+│   │   ├── ResourceChip.ets       // Live counter for one resource type
+│   │   ├── ScenarioCard.ets       // Home list card
+│   │   └── ScenarioDetail.ets     // Scenario screen: description, counters, Run, result, log
+│   ├── entryability/
+│   │   └── EntryAbility.ets
+│   ├── model/
+│   │   ├── CleanupError.ets       // App-defined error with a code; Releasable interface
+│   │   ├── CleanupLog.ets         // Log resolved from string.json, mirrored to hilog
+│   │   ├── ResourceTracker.ets    // Counts open players, recorders and fds
+│   │   └── Scenario.ets           // Scenario list with titles, summaries and descriptions
+│   ├── pages/
+│   │   └── Index.ets              // Navigation host and scenario list
+│   └── service/
+│       ├── PermissionHelper.ets   // Microphone permission check and request
+│       ├── PlaybackSession.ets    // AVPlayer + fd, idempotent ordered release
+│       ├── RecordingSession.ets   // AVRecorder + fd + output file, deletes incomplete files
+│       └── ScenarioRunner.ets     // try/catch/finally for each scenario, error hints
+├── resources/
+│   ├── base/
+│   │   ├── element/               // string.json, color.json, float.json
+│   │   ├── media/                 // icon.png, startIcon.png
+│   │   └── profile/main_pages.json
+│   └── rawfile/
+│       ├── sample_tone.wav        // Valid 5 s audio for playback scenarios
+│       └── corrupt_audio.mp3      // Text data with an .mp3 extension, used by the corrupt file scenario
+└── module.json5
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h3>Minimum API Version</h3>
+<table>
+<thead>
+<tr>
+<th>API</th>
+<th>Min version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AVPlayer</code>, <code>AVRecorder</code></td>
+<td>Wearable 18</td>
+</tr>
+<tr>
+<td><code>fileIo.open</code>/<code>close</code>/<code>closeSync</code>/<code>unlinkSync</code></td>
+<td>Wearable 20</td>
+</tr>
+</tbody>
+</table>
+<p>The project targets API 20 because the recorder output fd comes from <code>fileIo</code>, which is available on Wearable from API 20.</p>
+<h3>Corrupt File Error Code</h3>
+<p>Scenario 3 expects <code>prepare()</code> to fail with <code>5400106</code> (unsupported format). The exact code and whether the <code>error</code> state is reported first can vary by firmware. The cleanup result is the same either way: the fd is closed and the player is released once.</p>
+<h3>Microphone Permission</h3>
+<p>If the permission is denied, the Record and play and Failed recording scenarios stop before creating any recorder or file and log that there is nothing to clean up. To test those scenarios again after a denial, grant the permission in the watch settings.</p>
+<h1>License</h1>
+<p><strong>How To Handle Resource Cleanup In Media Operations</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Share ResourceManager Between Ability And Components: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ResourceManager sharing codelab for HarmonyOS watches passing the ability context to a singleton audio service with init guards and cleanup."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-share-resourcemanager-between-ability-and-components/"><meta property="og:title" content="How To Share ResourceManager Between Ability And Components: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ResourceManager sharing codelab for HarmonyOS watches passing the ability context to a singleton audio service with init guards and cleanup."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-share-resourcemanager-between-ability-and-components/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components/main/screenshots/s1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Share ResourceManager Between Ability And Components", "description": "ResourceManager sharing codelab for HarmonyOS watches passing the ability context to a singleton audio service with init guards and cleanup.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, avplayer, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, lifecycle, rawfile, resource-manager, smartwatch, uiability, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components/main/screenshots/s1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components/main/screenshots/s1.png" alt="How To Share ResourceManager Between Ability And Components screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Share ResourceManager Between Ability And Components</h1>
+      <p class="lead">ResourceManager sharing codelab for HarmonyOS watches passing the ability context to a singleton audio service with init guards and cleanup.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21) compatibility</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/localization-kit/">Localization Kit</a><a href="../../kits/media-kit/">Media Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavplayer&type=repositories">avplayer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alifecycle&type=repositories">lifecycle</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arawfile&type=repositories">rawfile</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aresource-manager&type=repositories">resource-manager</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Auiability&type=repositories">uiability</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A practical ResourceManager sharing sample for HarmonyOS smart wearables. The ability passes its ResourceManager directly to AudioService, while pages and components access their host context through <code>getUIContext().getHostContext()</code>. The application plays a packaged rawfile tone through a singleton AudioService. The codelab also demonstrates initialization guards, concurrent initialization handling, retry after failure, and lifecycle aware cleanup.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components/main/screenshots/s1.png" loading="lazy" alt="Shared Audio application preview">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Shared ResourceManager</strong>: Passes the ability ResourceManager into AudioService and obtains the host context in components, keeping context access within its owning ability.</li>
+<li><strong>Guarded Audio Initialization</strong>: Uses an initialized flag and a shared pending promise to prevent duplicate AudioService initialization, including concurrent calls from the ability and page.</li>
+<li><strong>Rawfile Resource Access</strong>: Reads <code>tone.wav</code> from a component with <code>getRawFileContent</code> and opens the same packaged resource in AudioService with <code>getRawFd</code>.</li>
+<li><strong>Lifecycle Aware Cleanup</strong>: Pauses playback in the background, releases the player before closing its rawfile descriptor when its owning ability is destroyed.</li>
+<li><strong>Retry After Failure</strong>: Cleans up partial initialization and allows another attempt when the rawfile or player is unavailable.</li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UIAbility</td>
+<td><code>onCreate</code> / <code>context</code></td>
+<td>Passes the ability ResourceManager to AudioService before page loading</td>
+</tr>
+<tr>
+<td>UIContext</td>
+<td><code>getHostContext</code></td>
+<td>Obtains the component host context with an undefined check</td>
+</tr>
+<tr>
+<td>Context</td>
+<td><code>resourceManager</code></td>
+<td>Provides resource access from the ability and its hosted components</td>
+</tr>
+<tr>
+<td>ResourceManager</td>
+<td><code>getRawFileContent</code></td>
+<td>Reads the packaged tone from the ResourceInfo component</td>
+</tr>
+<tr>
+<td>ResourceManager</td>
+<td><code>getRawFd</code> / <code>closeRawFd</code></td>
+<td>Opens and closes the rawfile descriptor used for playback</td>
+</tr>
+<tr>
+<td>Media Kit</td>
+<td><code>media.createAVPlayer</code></td>
+<td>Creates the single audio player managed by AudioService</td>
+</tr>
+<tr>
+<td>AVPlayer</td>
+<td><code>fdSrc</code> / <code>on</code> / <code>prepare</code> / <code>play</code></td>
+<td>Sets the descriptor source, waits for state changes, prepares, and plays audio</td>
+</tr>
+<tr>
+<td>AVPlayer</td>
+<td><code>pause</code> / <code>release</code></td>
+<td>Pauses background playback and releases player resources</td>
+</tr>
+<tr>
+<td>Promise</td>
+<td><code>all</code> / <code>finally</code></td>
+<td>Demonstrates concurrent initialization and clears the pending-operation guard</td>
+</tr>
+<tr>
+<td>UIAbility lifecycle</td>
+<td><code>onForeground</code> / <code>onBackground</code> / <code>onDestroy</code></td>
+<td>Controls foreground playback and final resource cleanup</td>
+</tr>
+</tbody>
+</table>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21) compatibility</li>
+<li><strong>Tools</strong>: DevEco Studio</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.AbilityKit</code> — UIAbility lifecycle and UIAbilityContext</li>
+<li><code>@kit.LocalizationKit</code> — Shared ResourceManager and rawfile access</li>
+<li><code>@kit.MediaKit</code> — AVPlayer creation, preparation, playback, and release</li>
+<li><code>@kit.ArkUI</code> — Wearable interface, resource information, and page lifecycle</li>
+<li><code>@kit.BasicServicesKit</code> — Typed platform errors</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — Ability and audio lifecycle diagnostics</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<p>No additional permissions are required to read and play the packaged rawfile audio.</p>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── components/
+│   │   └── ResourceInfo.ets           // Component access to the shared ResourceManager
+│   ├── entryability/
+│   │   └── EntryAbility.ets           // ResourceManager injection and service lifecycle
+│   ├── pages/
+│   │   └── Index.ets                  // Playback, retry, and initialization counter
+│   └── service/
+│       └── AudioService.ets          // Singleton, initialization guards, and player cleanup
+└── resources/
+    ├── base/
+    │   ├── element/
+    │   │   ├── color.json            // UI color resources
+    │   │   └── string.json           // Labels, status text, and resource information
+    │   └── profile/
+    │       └── main_pages.json       // Application page registration
+    └── rawfile/
+        └── tone.wav                 // Original one-second PCM audio
+scripts/
+├── generate-tone.mjs                 // Reproduces the packaged tone
+└── test-audio-service.mjs            // Injected ResourceManager and service guard tests
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>HarmonyOS wearable with AVPlayer audio playback support</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>HarmonyOS API level 21 or higher</li>
+<li>DevEco Studio compatible with HarmonyOS SDK 6.0.1 or later</li>
+<li>A signing profile matching <code>com.hmosdemos.wearable.how_to_share_resourcemanager_between_ability_and_components</code></li>
+<li>A physical wearable for playback, audio routing, and lifecycle verification</li>
+<li>The sample has one UIAbility and one AudioService instance; the service is released when that ability is destroyed</li>
+<li>Components obtain their host context with <code>this.getUIContext().getHostContext()</code> and check for <code>undefined</code> before resource access</li>
+<li>AudioService receives a ResourceManager parameter instead of retaining a global UIAbilityContext; all application code is in <code>.ets</code> files</li>
+<li>Initialization completes only after AVPlayer reaches <code>prepared</code>; concurrent callers share one promise, and preparation times out after ten seconds</li>
+<li>The rawfile descriptor stays open until the player is released and is closed through the same ResourceManager that opened it</li>
+<li>Playback pauses when the application enters the background and does not resume automatically</li>
+<li>Pressing <strong>Initialize again</strong> should keep the initialization count at <code>1</code> during a healthy session; the packaged resource size is <code>44144</code> bytes</li>
+<li>Generate the audio with <code>node scripts/generate-tone.mjs</code></li>
+<li>Run automated checks with <code>node scripts/test-audio-service.mjs &quot;&lt;DevEco Studio SDK directory&gt;&quot;</code>; tests cover the injected ResourceManager, concurrent initialization, retry, cleanup, and background pause</li>
+<li>ArkTS compilation, automated checks, and unsigned HAP packaging passed; signing requires a profile matching the bundle name, and physical-device playback has not been verified</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Share ResourceManager Between Ability and Components</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-share-resourcemanager-between-ability-and-components/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

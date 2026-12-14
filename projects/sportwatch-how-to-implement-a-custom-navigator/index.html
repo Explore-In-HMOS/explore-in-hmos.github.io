@@ -1,0 +1,237 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement A Custom Navigator: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="Stack-based custom router for Huawei SportWatch devices adding push, pop and replace with object params where router.back is unavailable."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-implement-a-custom-navigator/"><meta property="og:title" content="How To Implement A Custom Navigator: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="Stack-based custom router for Huawei SportWatch devices adding push, pop and replace with object params where router.back is unavailable."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-implement-a-custom-navigator/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/1o.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement A Custom Navigator", "description": "Stack-based custom router for Huawei SportWatch devices adding push, pop and replace with object params where router.back is unavailable.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "codelab, deveco-studio, harmonyos, huawei-watch, javascript, lite-wearable, navigation, router, sportwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/1o.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/1o.png" alt="How To Implement A Custom Navigator screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/2o.png" alt="How To Implement A Custom Navigator screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/3o.png" alt="How To Implement A Custom Navigator screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/4o.png" alt="How To Implement A Custom Navigator screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement A Custom Navigator</h1>
+      <p class="lead">Stack-based custom router for Huawei SportWatch devices adding push, pop and replace with object params where router.back is unavailable.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>@system.file</span><span>@system.router</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anavigation&type=repositories">navigation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arouter&type=repositories">router</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A tiny stack-based router for HarmonyOS / OpenHarmony <strong>SportWatch</strong> apps,
+where <code>router.push</code> / <code>router.back</code> don't work.</p>
+<pre><code class="language-js">customRouter.push(uri, params)         // forward
+customRouter.pop(result)               // back (optionally return a value)
+customRouter.pushReplace(uri, params)  // replace the current page
+</code></pre>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/1o.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/2o.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/3o.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/4o.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Easier and cleaner page navigation for SportWatch devices</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li>Languages: CSS, HML, JS</li>
+<li>Frameworks: 5.1.1(19)</li>
+<li>Tools: DevEco Studio Version 6.0.1.251</li>
+<li>Libraries:
+<ul>
+<li>@system.router</li>
+<li>@system.file</li>
+</ul>
+</li>
+</ul>
+<h2>Setup</h2>
+<ol>
+<li>Copy <code>common/customRouter.js</code> and <code>common/fileUtils.js</code>into your project.</li>
+<li>List every page in <code>config.json</code> → <code>module.js[0].pages</code>.</li>
+<li>Wrap each page export with <code>customRouter.page(...)</code>.</li>
+</ol>
+<h2>Usage</h2>
+<pre><code class="language-js">import customRouter from '../../common/customRouter.js';
+
+// --- Sender ---
+customRouter.push('pages/detail/detail', { name: 'Ada', age: 36 });
+
+// --- Receiver: pages/detail/detail.js ---
+export default customRouter.page({
+    data: { name: '', age: 0 },
+    onInit(params, result) {
+        this.name = params.name;                 // 'Ada' — no JSON.parse
+        if (result) { /* a value a popped page returned */ }
+    },
+    save() { customRouter.pop({ ok: true }); },   // back, returning a value
+    swap() { customRouter.pushReplace('pages/detail/detail', { name: 'Bob' }); }
+});
+</code></pre>
+<ul>
+<li>Params arrive as the <strong>first</strong> <code>onInit</code> argument.</li>
+<li>A value from <code>pop(value)</code> arrives as the <strong>second</strong> argument.</li>
+<li><code>pushReplace</code> swaps the current page (a later <code>pop</code> skips it).</li>
+</ul>
+<h2>Visual Flow</h2>
+<pre><code class="language-mermaid">stateDiagram-v2
+    direction LR
+    [*] --&gt; Home
+    Home: Stack: [Home]
+
+    Home --&gt; Detail : push(Detail)
+    Detail: Stack: [Home, Detail]
+
+    Detail --&gt; Editor : push(Editor)
+    Editor: Stack: [Home, Detail, Editor]
+
+    Editor --&gt; Detail : pop() hands a value back to Detail
+    Detail --&gt; Home : pop()
+
+    Detail --&gt; Editor2 : pushReplace(Editor)
+    Editor2: Stack: [Home, Editor] — Detail is skipped on pop
+</code></pre>
+<h2>Old vs. new</h2>
+<pre><code class="language-js">// OLD — @system.router
+router.replace({ uri: 'pages/detail/detail', params: { item: JSON.stringify(item) } });
+//   receive:  onInit() { const item = JSON.parse(this.item); }
+//   back:     not possible — replace again and rebuild everything
+
+// NEW — customRouter
+customRouter.push('pages/detail/detail', { item });   // real object
+//   receive:  onInit(params) { const item = params.item; }
+customRouter.pop();                                   // real back
+</code></pre>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Old <code>router.replace</code></th>
+<th><code>customRouter</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forward</td>
+<td><code>router.replace({ uri, params })</code></td>
+<td><code>push(uri, params)</code></td>
+</tr>
+<tr>
+<td>Back</td>
+<td>not possible</td>
+<td><code>pop()</code></td>
+</tr>
+<tr>
+<td>Replace</td>
+<td><code>router.replace({ uri, params })</code></td>
+<td><code>pushReplace(uri, params)</code></td>
+</tr>
+<tr>
+<td>Object params</td>
+<td>stringify / parse by hand</td>
+<td>plain objects</td>
+</tr>
+<tr>
+<td>Read params</td>
+<td><code>this.field</code></td>
+<td><code>onInit(params)</code></td>
+</tr>
+<tr>
+<td>Return a value</td>
+<td>not possible</td>
+<td><code>pop(value)</code> → <code>onInit(_, value)</code></td>
+</tr>
+</tbody>
+</table>
+<h2>API</h2>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>page(config)</code></td>
+<td>Wrap a page export; passes <code>(params, result)</code> to <code>onInit</code>.</td>
+</tr>
+<tr>
+<td><code>push(uri, params)</code></td>
+<td>Push a page.</td>
+</tr>
+<tr>
+<td><code>pushReplace(uri, params)</code></td>
+<td>Replace the current page.</td>
+</tr>
+<tr>
+<td><code>pop(result)</code></td>
+<td>Go back, with an optional return value.</td>
+</tr>
+<tr>
+<td><code>length()</code> / <code>canPop()</code></td>
+<td>Stack size / is there a page to go back to.</td>
+</tr>
+<tr>
+<td><code>reset(uri, params)</code></td>
+<td>Clear history and start fresh.</td>
+</tr>
+<tr>
+<td><code>getParams()</code> / <code>getResult()</code></td>
+<td>Manual reads (usually use the <code>onInit</code> args).</td>
+</tr>
+</tbody>
+</table>
+<h2>Rules</h2>
+<ul>
+<li>Register every page in <code>config.json</code>.</li>
+<li>Wrap every page with <code>customRouter.page(...)</code>.</li>
+<li>Params must be JSON-serializable (no functions) — the stack is serialized to
+survive each hop.</li>
+</ul>
+<blockquote>
+<p>If your application has a large navigation tree with many parameters on the pages, set USE_FILE_STACK to 'true'. This will make the customRouter keep navigation stack on a file instead of passing the whole stack as a parameter to each page, reducing performance-related issues massively.</p>
+</blockquote>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── config.json
+├── js/
+│   └── MainAbility/
+│       ├── app.js
+│       ├── common/
+│       │   └── customRouter.js  # Custom Router implementation using a stack
+│       │   └── fileUtils.js     # File Utilities for file operations
+│       ├── i18n/
+│       │   ├── en-US.json
+│       │   └── zh-CN.json
+│       └── pages/               # Demo pages to test the customRouter
+│           ├── detail/
+│           │   ├── detail.css
+│           │   ├── detail.hml
+│           │   └── detail.js
+│           ├── editor/
+│           │   ├── editor.css
+│           │   ├── editor.hml
+│           │   └── editor.js
+│           └── index/
+│               ├── index.css
+│               ├── index.hml
+│               └── index.js
+│           └── loadtest/       # Load testing page to test for performance on real devices
+│               ├── loadtest.css
+│               ├── loadtest.hml
+│               └── loadtest.js
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Sport (Lite) Watch GT 4/5/6</li>
+<li>Huawei Sport (Lite) GT4/5 Pro</li>
+<li>Huawei Sport (Lite) Fit 3/4</li>
+<li>Huawei Sport (Lite) D2</li>
+<li>Huawei Sport (Lite) Ultimate</li>
+</ul>
+<h1>LICENSE</h1>
+<p><strong>How To Implement a Custom Navigator</strong> is distributed under the terms of the <strong>MIT License</strong>.
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-how-to-calculate-distance/" data-platform="sport" data-search="how to calculate distance sportwatch-how-to-calculate-distance gps distance codelab for huawei sportwatch devices using the haversine formula and periodically updated distances to saved waypoints. codelab deveco-studio distance-calculation geolocation gps harmonyos haversine huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-calculate-distance/main/screenshots/2_lite.png" alt="How To Calculate Distance screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Calculate Distance</strong><span class="desc">GPS distance codelab for Huawei SportWatch devices using the Haversine formula and periodically updated distances to saved waypoints.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-dynamic-screen-changes/" data-platform="sport" data-search="how to create dynamic screen changes sportwatch-how-to-create-dynamic-screen-changes screen-transition demo for huawei sportwatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback. call-simulation codelab deveco-studio haptics harmonyos huawei-watch javascript lite-wearable navigation sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss1.png" alt="How To Create Dynamic Screen Changes screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Dynamic Screen Changes</strong><span class="desc">Screen-transition demo for Huawei SportWatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-radial-menu/" data-platform="sport" data-search="how to create radial menu sportwatch-how-to-create-radial-menu radial quick-access menu codelab for huawei sportwatch devices, opened with a button press and built with hml, css and javascript. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable navigation radial-menu sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-radial-menu/main/screenshots/output.png" alt="How To Create Radial Menu screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Radial Menu</strong><span class="desc">Radial quick-access menu codelab for Huawei SportWatch devices, opened with a button press and built with HML, CSS and JavaScript.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-show-user-location/" data-platform="sport" data-search="how to show user location sportwatch-how-to-show-user-location current-location sample for huawei sportwatch devices displaying latitude and longitude through geolocation apis. codelab deveco-studio geolocation gps harmonyos huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-show-user-location/main/screenshots/screenshot1.png" alt="How To Show User Location screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Show User Location</strong><span class="desc">Current-location sample for Huawei SportWatch devices displaying latitude and longitude through geolocation APIs.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

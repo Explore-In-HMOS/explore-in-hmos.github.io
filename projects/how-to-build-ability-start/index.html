@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Ability Start: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-ability-start/"><meta property="og:title" content="How To Build Ability Start: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-ability-start/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Ability Start", "description": "Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-ability-start", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "ability-kit, arkts, arkui, codelab, deep-linking, deveco-studio, harmonyos, harmonyos-next, huawei-watch, navigation, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png" alt="How To Build Ability Start screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/2.png" alt="How To Build Ability Start screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/3.png" alt="How To Build Ability Start screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Ability Start</h1>
+      <p class="lead">Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-ability-start">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-ability-start.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-ability-start.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aability-kit&type=repositories">ability-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeep-linking&type=repositories">deep-linking</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anavigation&type=repositories">navigation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab demonstrates <strong>AbilityKit ability-launch and deep-link routing APIs</strong> on a HarmonyOS wearable device. The app implements a <strong>Notification Deep Link Router</strong> that simulates incoming notification taps and a custom universal link, resolves each one into the correct target ability, launches it with a configurable window/animation setup, and reports back the launch status plus any structured result the target ability returns. Every target ability is a lightweight mock <code>UIAbility</code> inside the same sample project — there is no real push/notification service, Health app, or Messaging app behind it.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Trigger a Health Notification route</strong> — tap &quot;Health Notification&quot; to request the <code>ohos.permission.ACTIVITY_MOTION</code> permission via <code>requestPermissionsFromUser()</code>, then launch the mock <code>MockHealthAbility</code> with <code>startAbility()</code> and see the resolved page/source parameters on the Route Result screen.</li>
+<li><strong>Trigger a Message Notification route</strong> — tap &quot;Message Notification&quot; to launch the mock <code>MockMessagingAbility</code> with <code>startAbilityForResult()</code>; the mock ability replies via <code>terminateSelfWithResult()</code>, and the <code>AbilityResult</code> (<code>resultCode</code> + <code>want</code>) is displayed once it comes back.</li>
+<li><strong>Trigger a Custom Universal Link route</strong> — tap &quot;Custom Universal Link&quot; to open <code>https://example.com/watch/promo</code> through <code>UIAbilityContext.openLink()</code>, which falls back from App Linking to Deep Linking to the system browser since no App Linking domain is verified for this sample.</li>
+<li><strong>Configure launch behavior</strong> — toggle <code>withAnimation</code>, fullscreen vs. split-primary <code>windowMode</code>, <code>appLinkingOnly</code>, and <code>hideFailureTipDialog</code> from the Route Trigger screen and see each setting reflected in the <code>StartOptions</code> / <code>OpenLinkOptions</code> summary on the result screen.</li>
+<li><strong>Track the launch request separately from the ability result</strong> — every route wires up a <code>CompletionHandler</code> (<code>onRequestSuccess</code> / <code>onRequestFailure</code>) so the router can report whether the launch request itself was accepted, independent of the target ability's own lifetime and result.</li>
+<li><strong>See a simple route status</strong> — the Route Result screen always resolves to one of Route Success, Route Fallback (Browser), Route Failed, or Permission Denied.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages:</strong> ArkTS</li>
+<li><strong>Frameworks:</strong> HarmonyOS SDK, API version 6.0.1(21)+</li>
+<li><strong>Tools:</strong> DevEco Studio 6.0.1 or later</li>
+<li><strong>Libraries &amp; Kits:</strong>
+<ul>
+<li><code>@kit.AbilityKit</code> — <code>UIAbilityContext.startAbility()</code>/<code>startAbilityForResult()</code>/<code>openLink()</code>/<code>terminateSelfWithResult()</code>/<code>requestPermissionsFromUser()</code>, <code>StartOptions</code>, <code>OpenLinkOptions</code>, <code>AbilityStartCallback</code>, <code>CompletionHandler</code>, <code>AbilityResult</code></li>
+<li><code>@kit.ArkUI</code> — <code>ArcList</code>, <code>ArcListItem</code>, <code>display.getDefaultDisplaySync()</code></li>
+<li><code>@kit.PerformanceAnalysisKit</code> — <code>hilog</code></li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>how-to-build-ability-start/
+├── build-profile.json5
+├── AppScope/
+│   └── app.json5
+└── entry/
+    ├── build-profile.json5
+    └── src/main/
+        ├── module.json5
+        ├── ets/
+        │   ├── entryability/
+        │   │   └── EntryAbility.ets           # UIAbility hosting the Route Trigger page
+        │   ├── entrybackupability/
+        │   │   └── EntryBackupAbility.ets     # Default backup extension ability
+        │   ├── mockability/
+        │   │   ├── MockHealthAbility.ets      # Mock target for the Health Notification route
+        │   │   └── MockMessagingAbility.ets   # Mock target that replies via terminateSelfWithResult()
+        │   ├── model/
+        │   │   ├── RouteModels.ets            # RouteTriggerType, RouteStatus, RouteSettings, RouteResultData
+        │   │   ├── LinkRouteResolver.ets       # Maps a trigger to a Want or a URL route target
+        │   │   └── StartOptionsBuilder.ets     # Builds StartOptions from the in-app settings
+        │   ├── service/
+        │   │   └── AbilityLaunchService.ets    # Wraps startAbility/startAbilityForResult/openLink + permission checks
+        │   └── pages/
+        │       ├── Index.ets                  # Route Trigger screen — triggers + settings toggles
+        │       ├── MockHealthPage.ets         # UI for MockHealthAbility
+        │       ├── MockMessagingPage.ets      # UI for MockMessagingAbility
+        │       └── RouteResultPage.ets        # Displays route status, StartOptions, AbilityResult
+        └── resources/base/element/
+     
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>HarmonyOS wearable Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>how-to-build-ability-start</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-ability-start/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-advanced-map-overlays/" data-platform="watch" data-search="how to build advanced map overlays how-to-build-advanced-map-overlays advanced map kit overlays for harmonyos watches with custom arcs, animated route traces, dynamic markers and map interaction events. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch map-kit map-overlays maps route-animation smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-advanced-map-overlays/main/screenshots/i1.png" alt="How To Build Advanced Map Overlays screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Advanced Map Overlays</strong><span class="desc">Advanced Map Kit overlays for HarmonyOS watches with custom arcs, animated route traces, dynamic markers and map interaction events.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-coordinate-toolkit/" data-platform="watch" data-search="how to build coordinate toolkit how-to-build-coordinate-toolkit offline coordinate conversion sample for harmonyos watches using synchronous and asynchronous wgs84-to-gcj02 conversion and distance calculations. arkts arkui codelab coordinates deveco-studio gcj02 harmonyos harmonyos-next huawei-watch map-kit smartwatch wearable wgs84 abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-coordinate-toolkit/main/screenshots/1.png" alt="How To Build Coordinate Toolkit screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Coordinate Toolkit</strong><span class="desc">Offline coordinate conversion sample for HarmonyOS watches using synchronous and asynchronous WGS84-to-GCJ02 conversion and distance calculations.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-custom-tile-layers/" data-platform="watch" data-search="how to build custom tile layers how-to-build-custom-tile-layers custom map-layer sample for harmonyos watches using map kit tileoverlay, geographic overlays and touch/digital crown navigation with mvvm. arkts arkui codelab deveco-studio digital-crown harmonyos harmonyos-next huawei-watch map-kit map-overlays map-tiles smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-tile-layers/main/screenshots/ss1.png" alt="How To Build Custom Tile Layers screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Custom Tile Layers</strong><span class="desc">Custom map-layer sample for HarmonyOS watches using Map Kit TileOverlay, geographic overlays and touch/digital crown navigation with MVVM.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-heat-map-explorer/" data-platform="watch" data-search="how to build heat map explorer how-to-build-heat-map-explorer map visuals sample for harmonyos watches with heat zones, location-centered overlays, route tracking and point-of-interest markers using map kit. arkts arkui codelab data-visualization deveco-studio geolocation harmonyos harmonyos-next heatmap huawei-watch map-kit smartwatch wearable abilitykit arkui basicserviceskit cryptoarchitecturekit locationkit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-heat-map-explorer/main/screenshots/watch_1.png" alt="How To Build Heat Map Explorer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Heat Map Explorer</strong><span class="desc">Map visuals sample for HarmonyOS watches with heat zones, location-centered overlays, route tracking and point-of-interest markers using Map Kit.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Crypto Architecture Kit, Location Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

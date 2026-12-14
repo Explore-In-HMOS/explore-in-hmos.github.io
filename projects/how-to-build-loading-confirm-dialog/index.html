@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Loading Confirm Dialog: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkUI dialog comparison codelab for HarmonyOS watches, covering confirmation, loading and tips dialogs alongside their DialogV2 equivalents."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-loading-confirm-dialog/"><meta property="og:title" content="How To Build Loading Confirm Dialog: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkUI dialog comparison codelab for HarmonyOS watches, covering confirmation, loading and tips dialogs alongside their DialogV2 equivalents."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-loading-confirm-dialog/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Loading Confirm Dialog", "description": "ArkUI dialog comparison codelab for HarmonyOS watches, covering confirmation, loading and tips dialogs alongside their DialogV2 equivalents.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, dialogs, harmonyos, harmonyos-next, huawei-watch, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/1.png" alt="How To Build Loading Confirm Dialog screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/2.png" alt="How To Build Loading Confirm Dialog screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/3.png" alt="How To Build Loading Confirm Dialog screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/4.png" alt="How To Build Loading Confirm Dialog screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Loading Confirm Dialog</h1>
+      <p class="lead">ArkUI dialog comparison codelab for HarmonyOS watches, covering confirmation, loading and tips dialogs alongside their DialogV2 equivalents.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adialogs&type=repositories">dialogs</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>The <code>how-to-build-loading-confirm-dialog</code> codelab demonstrates standard ArkUI dialog components and their DialogV2 counterparts on HarmonyOS wearables.</p>
+<p>A watch-friendly ArkUI sample that showcases <code>ConfirmDialog</code>, <code>LoadingDialog</code>, and <code>TipsDialog</code> alongside <code>ConfirmDialogV2</code>, <code>LoadingDialogV2</code>, <code>TipsDialogV2</code>, and <code>CustomContentDialogV2</code> through a shared workout-session scenario. The implementation allows developers to compare traditional dialog patterns with DialogV2 implementations while following wearable UI design principles.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/1.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/2.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/3.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/main/screenshots/4.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Standard vs enhanced comparison</strong>: compare traditional ArkUI dialogs and DialogV2 implementations using the same workout-session scenario.</li>
+<li><strong>End-workout confirmation</strong>: confirm ending a workout session before executing the action with <code>ConfirmDialog</code> and <code>ConfirmDialogV2</code>.</li>
+<li><strong>Workout synchronization feedback</strong>: display loading indicators during workout synchronization using <code>LoadingDialog</code> and progress-based <code>LoadingDialogV2</code>.</li>
+<li><strong>Workout guidance tips</strong>: present informational workout guidance with images and actions through <code>TipsDialog</code> and <code>TipsDialogV2</code>.</li>
+<li><strong>Custom workout summary dialogs</strong>: build fully customized workout summary dialogs using <code>CustomContentDialogV2</code> and <code>contentBuilder</code>.</li>
+<li><strong>Shared workout data</strong>: supply identical workout session data to both pages through <code>MockWorkoutProvider</code> for direct feature comparison.</li>
+<li><strong>Dialog presentation management</strong>: demonstrate centralized DialogV2 presentation and dismissal using <code>DialogController</code>.</li>
+<li><strong>Wearable-friendly layouts</strong>: implement dialog interactions optimized for round watch displays and compact scrolling pages.</li>
+<li><strong>Consistent dialog sizing</strong>: apply shared dialog dimensions across DialogV2 implementations while allowing loading dialogs to size automatically.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li>
+<p><strong>Languages</strong>: ArkTS / ArkUI</p>
+</li>
+<li>
+<p><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</p>
+</li>
+<li>
+<p><strong>Tools</strong>: DevEco Studio, Hvigor</p>
+</li>
+<li>
+<p><strong>Libraries</strong>:</p>
+<ul>
+<li>
+<p><code>@kit.ArkUI</code></p>
+<ul>
+<li>ConfirmDialog</li>
+<li>LoadingDialog</li>
+<li>TipsDialog</li>
+<li>ConfirmDialogV2</li>
+<li>LoadingDialogV2</li>
+<li>TipsDialogV2</li>
+<li>CustomContentDialogV2</li>
+<li>CustomDialogController</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── entryability/
+│   │   └── EntryAbility.ets
+│   ├── entrybackupability/
+│   │   └── EntryBackupAbility.ets
+│   ├── theme/
+│   │   └── AppTheme.ets
+│   ├── model/
+│   │   └── WorkoutSession.ets
+│   ├── provider/
+│   │   └── MockWorkoutProvider.ets
+│   ├── components/
+│   │   └── WorkoutSessionCard.ets
+│   ├── controller/
+│   │   └── DialogController.ets
+│   └── pages/
+│       ├── Index.ets
+│       ├── StandardDialogsPage.ets
+│       └── EnhancedDialogsPage.ets
+├── resources/
+│   └── base/
+│       └── profile/
+│           └── main_pages.json
+└── module.json5
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>DialogV2 components require API Version 18 or later.</li>
+</ul>
+<h1>License</h1>
+<p>How to Build Loading Confirm Dialog is distributed under the terms of the MIT License.</p>
+<p>See the <a href="https://github.com/Explore-In-HMOS/how-to-build-loading-confirm-dialog/blob/main/LICENSE">LICENSE</a> file for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

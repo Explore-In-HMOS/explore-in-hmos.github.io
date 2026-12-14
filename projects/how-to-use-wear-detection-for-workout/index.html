@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Use Wear Detection For Workout: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Wear detection codelab for HarmonyOS watches rejecting heart rate samples off the wrist and auto-pausing workouts with the WEAR_DETECTION sensor."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-use-wear-detection-for-workout/"><meta property="og:title" content="How To Use Wear Detection For Workout: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Wear detection codelab for HarmonyOS watches rejecting heart rate samples off the wrist and auto-pausing workouts with the WEAR_DETECTION sensor."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-use-wear-detection-for-workout/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss2.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Use Wear Detection For Workout", "description": "Wear detection codelab for HarmonyOS watches rejecting heart rate samples off the wrist and auto-pausing workouts with the WEAR_DETECTION sensor.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, fitness, harmonyos, harmonyos-next, heart-rate, huawei-watch, sensor-service-kit, smartwatch, vibrator, wear-detection, wearable, workout-tracker", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss2.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss1.gif" alt="How To Use Wear Detection For Workout screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss2.png" alt="How To Use Wear Detection For Workout screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss3.png" alt="How To Use Wear Detection For Workout screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Use Wear Detection For Workout</h1>
+      <p class="lead">Wear detection codelab for HarmonyOS watches rejecting heart rate samples off the wrist and auto-pausing workouts with the WEAR_DETECTION sensor.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/crypto-architecture-kit/">Crypto Architecture Kit</a><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afitness&type=repositories">fitness</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aheart-rate&type=repositories">heart-rate</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Avibrator&type=repositories">vibrator</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awear-detection&type=repositories">wear-detection</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aworkout-tracker&type=repositories">workout-tracker</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to use the <code>WEAR_DETECTION</code> sensor to validate workout data. During a workout, the app monitors if the watch is on the wrist. When the watch is not on the wrist, the app rejects heart rate samples. When the watch stays off the wrist for a set time, the app pauses the workout automatically. When the workout ends, the app removes all sensor subscriptions.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss1.gif" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss2.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/main/screenshots/ss3.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Subscribe to the <code>WEAR_DETECTION</code> sensor with <code>@ohos.sensor</code> when a workout starts</li>
+<li>Reject heart rate samples when the watch is not on the wrist</li>
+<li>Reject heart rate samples for 5 seconds after the user puts the watch back on</li>
+<li>Show a warning and vibrate when the user removes the watch</li>
+<li>Pause the workout automatically after the watch is off the wrist for a set time</li>
+<li>Unsubscribe from all sensors when the workout ends</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.SensorServiceKit</code> (<code>sensor</code>, <code>vibrator</code>)</li>
+<li><code>@kit.AbilityKit</code> (<code>UIAbility</code>, <code>abilityAccessCtrl</code>)</li>
+<li><code>@kit.ArkUI</code></li>
+<li><code>@kit.PerformanceAnalysisKit</code> (<code>hilog</code>)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.READ_HEALTH_DATA</li>
+<li>ohos.permission.VIBRATE</li>
+</ul>
+<h2>Workout States</h2>
+<pre><code>IDLE ──Start──&gt; RUNNING &lt;──Pause / Resume──&gt; PAUSED
+                   │  ^
+   watch off for   │  │ watch back on (auto resume)
+   the set time    v  │ or Resume
+                AUTO_PAUSED
+RUNNING / PAUSED / AUTO_PAUSED ──Finish──&gt; FINISHED ──New workout──&gt; IDLE
+</code></pre>
+<ul>
+<li>The active time increases only in the <code>RUNNING</code> state.</li>
+<li>In <code>PAUSED</code> and <code>AUTO_PAUSED</code>, the app does not record heart rate samples.</li>
+<li>The app records how many times the user removed the watch, and the total time off the wrist.</li>
+</ul>
+<h2>Sample Validation</h2>
+<p><code>SampleFilter</code> examines each heart rate sample in the <code>RUNNING</code> state:</p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The value is 0 or less</td>
+<td>Rejected: invalid value</td>
+</tr>
+<tr>
+<td>The watch is not on the wrist</td>
+<td>Rejected: watch not worn</td>
+</tr>
+<tr>
+<td>Less than 5 seconds after the user put the watch back on</td>
+<td>Rejected: warm-up</td>
+</tr>
+<tr>
+<td>All other samples</td>
+<td>Accepted</td>
+</tr>
+</tbody>
+</table>
+<p>Only accepted samples go into the average and the maximum heart rate.</p>
+<h2>Watch Removal</h2>
+<ol>
+<li>The user removes the watch during a workout.</li>
+<li>The watch vibrates. A yellow banner shows &quot;Watch removed · pausing in N s&quot;.</li>
+<li>If the user puts the watch back on before the countdown ends, the countdown stops.</li>
+<li>If the countdown ends, the state changes to <code>AUTO_PAUSED</code>. The watch vibrates again.</li>
+<li>When the user puts the watch back on:
+<ul>
+<li>If <strong>Auto resume</strong> is on, the workout continues.</li>
+<li>If <strong>Auto resume</strong> is off, a blue banner asks the user to resume. Tap <strong>Resume</strong>.</li>
+</ul>
+</li>
+</ol>
+<h2>Settings</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auto-pause after</td>
+<td>Sets the countdown to 5, 10, or 30 seconds. The default is 10 seconds.</td>
+</tr>
+<tr>
+<td>Auto resume</td>
+<td>Continues the workout automatically when the user puts the watch back on</td>
+</tr>
+<tr>
+<td>Simulated sensors</td>
+<td>Uses simulated wear and heart rate data. You can change it only when no workout runs.</td>
+</tr>
+<tr>
+<td>Active subscriptions</td>
+<td>Shows the number of sensor subscriptions. After <strong>Finish</strong>, it must be 0.</td>
+</tr>
+</tbody>
+</table>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Format.ets
+│   │       Logger.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───model
+│   │       SampleFilter.ets
+│   │       WearState.ets
+│   │       WorkoutSession.ets
+│   │
+│   ├───pages
+│   │       Index.ets
+│   │
+│   └───service
+│           Haptics.ets
+│           HeartRateSource.ets
+│           WearStateMonitor.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The <code>WEAR_DETECTION</code> sensor gives 1 when the watch is on the wrist and 0 when it is not.</li>
+<li>Until the first wear event comes, the app thinks that the watch is on the wrist.</li>
+<li>The sample does not use a continuous task. When the app goes to the background, the system can suspend it. For long workouts, add a continuous task from <code>@kit.BackgroundTasksKit</code>.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Use Wear Detection for Workout Data Validation on HarmonyOS Wearable</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-use-wear-detection-for-workout/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-fused-sensor-inclinometer/" data-platform="watch" data-search="how to build fused sensor inclinometer how-to-build-fused-sensor-inclinometer inclinometer codelab for harmonyos watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles. accelerometer arkts arkui barometer codelab deveco-studio gyroscope harmonyos harmonyos-next huawei-watch inclinometer sensor-fusion sensor-service-kit smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fused Sensor Inclinometer</strong><span class="desc">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

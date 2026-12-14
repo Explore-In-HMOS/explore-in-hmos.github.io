@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Monitor Device Storage: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Device storage codelab for HarmonyOS watches reading total and free space, app bundle stats and sandbox folder sizes on crown-driven cards."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-monitor-device-storage/"><meta property="og:title" content="How To Monitor Device Storage: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Device storage codelab for HarmonyOS watches reading total and free space, app bundle stats and sandbox folder sizes on crown-driven cards."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-monitor-device-storage/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Monitor Device Storage", "description": "Device storage codelab for HarmonyOS watches reading total and free space, app bundle stats and sandbox folder sizes on crown-driven cards.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-monitor-device-storage", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, core-file-kit, deveco-studio, digital-crown, file-system, harmonyos, harmonyos-next, huawei-watch, smartwatch, storage, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss1.png" alt="How To Monitor Device Storage screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss2.png" alt="How To Monitor Device Storage screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss3.png" alt="How To Monitor Device Storage screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Monitor Device Storage</h1>
+      <p class="lead">Device storage codelab for HarmonyOS watches reading total and free space, app bundle stats and sandbox folder sizes on crown-driven cards.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS 6.0.1 (API 21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-monitor-device-storage">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-monitor-device-storage.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-monitor-device-storage.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><span>Performance Analysis Kit</span><a href="../../kits/test-kit/">Test Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acore-file-kit&type=repositories">core-file-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adigital-crown&type=repositories">digital-crown</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afile-system&type=repositories">file-system</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Astorage&type=repositories">storage</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>Device Storage is a codelab project demonstrating key storage management APIs: device total and free space, per-bundle storage statistics, recursive sandbox directory sizing, and human-readable byte formatting on a wearable screen.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-monitor-device-storage/main/screenshots/ss3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Read device total, used and free space with <code>statfs</code>.</li>
+<li>Query the current app's install, data and cache footprint with <code>storageStatistics</code>.</li>
+<li>Walk the application sandbox recursively to size each directory.</li>
+<li>Format raw byte counts and usage percentages for a watch-sized readout.</li>
+<li>Browse the results as paged cards driven by the digital crown.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS 6.0.1 (API 21)</li>
+<li><strong>Tools</strong>: DevEco Studio 6.0.1</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.ArkUI</code></li>
+<li><code>@kit.AbilityKit</code></li>
+<li><code>@kit.CoreFileKit</code></li>
+<li><code>@kit.BasicServicesKit</code></li>
+<li><code>@kit.PerformanceAnalysisKit</code></li>
+<li><code>@ohos.file.statvfs</code></li>
+<li><code>@ohos.file.storageStatistics</code></li>
+<li><code>@ohos.file.fs</code></li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>None. Querying the current bundle's statistics and the app sandbox requires no permission declaration.</li>
+</ul>
+<blockquote>
+<p><code>storageStatistics.getCurrentBundleStats()</code> depends on <code>SystemCapability.FileManagement.StorageService.SpatialStatistics</code>, which is not present on every device. The call is guarded with <code>canIUse</code> and the App card renders <code>--</code> when it is missing.</p>
+</blockquote>
+<blockquote>
+<p>The same rule applies to the Device card: when <code>statfs</code> fails, the ring reads <code>--</code> rather than <code>0 B</code>, and the failure message is shown under it. A root whose walk could not be completed is marked with a trailing <code>*</code> on the Sandbox card.</p>
+</blockquote>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+├── src/main/
+├── src/main/ets/
+│ ├── common/
+│ │ ├── BundleStorage.ets
+│ │ ├── ByteFormatter.ets
+│ │ ├── DeviceStorage.ets
+│ │ ├── DirectorySizer.ets
+│ │ ├── SafeAreaUtil.ets
+│ │ └── WearTheme.ets
+│ │
+│ ├── entryability/
+│ │ └── EntryAbility.ets
+│ │
+│ ├── entrybackupability/
+│ │ └── EntryBackupAbility.ets
+│ │
+│ ├── model/
+│ │ └── StorageModels.ets
+│ │
+│ ├── viewmodel/
+│ │ └── StorageViewModel.ets
+│ │
+│ ├── view/
+│ │ └── MetricRow.ets
+│ │
+│ └── pages/
+│   └── Index.ets
+│
+├── src/test/                 local unit tests (ByteFormatter, host-only)
+└── src/ohosTest/             on-device tests (statfs, storageStatistics, sandbox walk)
+</code></pre>
+<h1>Tests</h1>
+<table>
+<thead>
+<tr>
+<th>Suite</th>
+<th>Runs on</th>
+<th>Covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>entry/src/test</code></td>
+<td>Host</td>
+<td><code>ByteFormatter</code> - unit boundaries, precision clamping, invalid input. Pure, so no device needed.</td>
+</tr>
+<tr>
+<td><code>entry/src/ohosTest</code></td>
+<td>Device</td>
+<td><code>DeviceStorage</code>, <code>BundleStorage</code>, <code>DirectorySizer</code>, <code>StorageViewModel</code> against a real file system.</td>
+</tr>
+</tbody>
+</table>
+<p>The on-device suite writes a fixed-size probe file into <code>filesDir</code> in <code>beforeAll</code> and removes it in
+<code>afterAll</code>, so the walk has a known quantity to find rather than depending on whatever the app left
+behind. Assertions are invariants, not fixed numbers - free space on a watch is whatever it is, but
+<code>used + free == total</code> holds everywhere, and the recursive walk and the flat <code>listFile</code> walk must
+agree with each other.</p>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>Device Storage</strong> is distributed under the terms of the MIT License</p>
+<p>See the <a href="https://github.com/Explore-In-HMOS/how-to-monitor-device-storage/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

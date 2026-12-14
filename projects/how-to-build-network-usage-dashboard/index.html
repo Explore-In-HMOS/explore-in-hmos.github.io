@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Network Usage Dashboard: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Network diagnostics for HarmonyOS watches with metered status, certificate trust checks, mDNS discovery and traffic-counter availability."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-network-usage-dashboard/"><meta property="og:title" content="How To Build Network Usage Dashboard: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Network diagnostics for HarmonyOS watches with metered status, certificate trust checks, mDNS discovery and traffic-counter availability."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-network-usage-dashboard/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Network Usage Dashboard", "description": "Network diagnostics for HarmonyOS watches with metered status, certificate trust checks, mDNS discovery and traffic-counter availability.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-network-usage-dashboard", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, certificates, codelab, deveco-studio, diagnostics, harmonyos, harmonyos-next, huawei-watch, mdns, networking, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/1.png" alt="How To Build Network Usage Dashboard screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/2.png" alt="How To Build Network Usage Dashboard screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/3.png" alt="How To Build Network Usage Dashboard screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/4.png" alt="How To Build Network Usage Dashboard screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Network Usage Dashboard</h1>
+      <p class="lead">Network diagnostics for HarmonyOS watches with metered status, certificate trust checks, mDNS discovery and traffic-counter availability.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-network-usage-dashboard">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-network-usage-dashboard.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-network-usage-dashboard.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/network-kit/">Network Kit</a><a href="../../kits/notification-kit/">Notification Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acertificates&type=repositories">certificates</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adiagnostics&type=repositories">diagnostics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amdns&type=repositories">mdns</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anetworking&type=repositories">networking</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How To Build Network Usage Dashboard</strong> is a HarmonyOS wearable codelab that demonstrates practical network awareness
+on standalone cellular watches. It shows the current connection bearer and metered status, verifies PEM certificate
+trust against the device trust store, discovers nearby local services over mDNS, and gracefully reports whether platform
+traffic counters are available.</p>
+<h1>Preview</h1>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/1.png" loading="lazy" alt="Dashboard preview" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/2.png" loading="lazy" alt="Connection preview" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/3.png" loading="lazy" alt="History preview" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/main/screenshots/4.png" loading="lazy" alt="History preview" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Traffic counter check:</strong> The app attempts to read traffic counters via <code>statistics.getIfaceRxBytes</code> and
+<code>statistics.getIfaceTxBytes</code>. If interface names are unavailable, it tries <code>statistics.getAllRxBytes</code>,
+<code>statistics.getAllTxBytes</code>, <code>statistics.getUidRxBytes</code>, and <code>statistics.getUidTxBytes</code> for the current app UID.
+These counters may be unavailable to normal debug builds, so the UI includes a fallback state.</li>
+<li><strong>Connection awareness:</strong> Show the active bearer, metered status, internet capability, and bandwidth hints using
+<code>connection.isDefaultNetMetered</code>, <code>connection.getDefaultNet</code>, and <code>connection.getNetCapabilities</code>.</li>
+<li><strong>App-level usage threshold:</strong> Set a usage limit in MB; when traffic counters are available, the app fires a local
+notification as the observed traffic reaches the threshold using <code>notificationManager.publish</code>. The limit and
+notification preference are persisted in device storage via <code>@kit.ArkData</code>.</li>
+<li><strong>Certificate trust verification:</strong> Verify a PEM certificate against the device trust store using
+<code>networkSecurity.certVerification</code> and inspect per-host cleartext-traffic permissions with
+<code>networkSecurity.isCleartextPermitted</code>.</li>
+<li><strong>mDNS service discovery:</strong> Browse <code>_http._tcp</code> and <code>_https._tcp</code> services on the local network using
+<code>mdns.createDiscoveryService</code> and <code>mdns.resolveLocalService</code>.</li>
+<li><strong>Saved usage review:</strong> Scroll through recent saved usage snapshots stored in device preferences.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1</li>
+<li><strong>Tools</strong>: DevEco Studio NEXT</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.NetworkKit</code> - statistics, connection, networkSecurity, mdns</li>
+<li><code>@kit.NotificationKit</code> - system alert notifications</li>
+<li><code>@kit.ArkData</code> - preferences-based persistent storage</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>
+<p><code>ohos.permission.GET_NETWORK_INFO</code></p>
+<blockquote>
+<p>Required to query the default network handle and its capabilities (bearer type, metered status, bandwidth).</p>
+</blockquote>
+</li>
+<li>
+<p><code>ohos.permission.INTERNET</code></p>
+<blockquote>
+<p>Required by <code>networkSecurity.isCleartextPermitted</code> and <code>isCleartextPermittedByHostName</code> to inspect
+cleartext-traffic policy.</p>
+</blockquote>
+</li>
+</ul>
+<h2>Scope</h2>
+<p>This codelab does not set system-level cellular quotas or block network access for other apps. HarmonyOS quota APIs are
+not exposed through the public <code>@ohos.net.policy</code> SDK surface used by this project. The sample therefore demonstrates
+network awareness and local alerts, not system quota enforcement.</p>
+<p>This sample uses realtime counter APIs such as <code>getIfaceRxBytes</code>, <code>getIfaceTxBytes</code>, <code>getAllRxBytes</code>, and
+<code>getUidRxBytes</code>. It does not request <code>ohos.permission.GET_NETWORK_STATS</code>, because that system-level permission is for
+restricted traffic statistics APIs such as historical per-interface and per-UID queries. Adding it to a normal debug
+build can prevent the app from running on some simulators. If the simulator or device does not expose the realtime
+counters, the dashboard shows an unavailable state while the connection, certificate, and mDNS features continue to run.</p>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/ets/
+├── components/
+│   ├── AlertBannerComponent.ets     # Full-width limit-exceeded banner
+│   ├── InterfaceRowComponent.ets    # Per-interface RX/TX tile row
+│   ├── MetricTileComponent.ets      # Compact label + value chip
+│   └── UsageRingComponent.ets       # Circular usage progress ring
+├── entryability/
+│   └── EntryAbility.ets
+├── entrybackupability/
+│   └── EntryBackupAbility.ets
+├── models/
+│   ├── NetworkModel.ets             # UsageSnapshot, InterfaceUsageRecord, UsageHistoryRecord
+│   └── SettingsModel.ets            # usageLimitMB, refreshIntervalSec, notificationsEnabled
+├── pages/
+│   ├── Index.ets                    # ArcSwiper entry shell
+│   ├── DashboardScreen.ets          # Usage ring + Wi-Fi / mobile tiles
+│   ├── DetailPage.ets               # Per-interface stats list
+│   ├── HistoryPage.ets              # Recent saved usage bar chart
+│   ├── PolicyPage.ets               # Connection bearer, metered status, bandwidth
+│   ├── SecurityPage.ets             # PEM cert trust verification + cleartext policy
+│   ├── ServicesPage.ets             # mDNS service discovery browser
+│   └── SettingsPage.ets             # Usage limit, notifications, history reset
+├── services/
+│   ├── AlertService.ets             # Usage threshold notification
+│   ├── NetworkMonitorService.ets    # 30-second polling, statistics API wrapper
+│   └── StorageService.ets           # Preferences read/write for history and settings
+└── utils/
+    ├── BasicDataSource.ets          # IDataSource implementation for LazyForEach
+    └── NetworkUtils.ets             # bytesToMB, isWifi, todayDateString, formattedTime
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>DevEco Studio Simulator</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Build Network Usage Dashboard</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-network-usage-dashboard/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-2d-path-engine/" data-platform="watch" data-search="how to build 2d path engine how-to-build-2d-path-engine arkgraphics2d path codelab for harmonyos watches with interactive stroke effects, path inspection and geometric transformations on a round screen. arkgraphics2d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch path-rendering smartwatch vector-graphics wearable abilitykit arkgraphics2d arkui imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 2D Path Engine</strong><span class="desc">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Image Kit</span></span></a><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

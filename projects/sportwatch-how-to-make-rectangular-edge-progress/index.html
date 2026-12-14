@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Make Rectangular Edge Progress: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="Progress indicator for Huawei SportWatch devices that runs along the edge of rectangular screens without canvas, set with the crown."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-make-rectangular-edge-progress/"><meta property="og:title" content="How To Make Rectangular Edge Progress: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="Progress indicator for Huawei SportWatch devices that runs along the edge of rectangular screens without canvas, set with the crown."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-make-rectangular-edge-progress/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress/main/screenshots/rectangular.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Make Rectangular Edge Progress", "description": "Progress indicator for Huawei SportWatch devices that runs along the edge of rectangular screens without canvas, set with the crown.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "codelab, crown, deveco-studio, harmonyos, huawei-watch, javascript, lite-wearable, progress-bar, sportwatch, ui-components, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress/main/screenshots/rectangular.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress/main/screenshots/rectangular.png" alt="How To Make Rectangular Edge Progress screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress/main/screenshots/round.png" alt="How To Make Rectangular Edge Progress screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Make Rectangular Edge Progress</h1>
+      <p class="lead">Progress indicator for Huawei SportWatch devices that runs along the edge of rectangular screens without canvas, set with the crown.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>@system.device</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acrown&type=repositories">crown</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aprogress-bar&type=repositories">progress-bar</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aui-components&type=repositories">ui-components</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A SportWatch sample that shows progress along the edge of a rectangular screen. SportWatch devices have a circular <code>progress</code>, but nothing that follows a rectangle with rounded corners. This sample builds one without a canvas, and the crown changes the percentage.</p>
+<p>The same build also runs on round watches, where a single <code>progress</code> arc is enough.</p>
+<h1>Preview</h1>
+<div>
+  <img src='screenshots/rectangular.png' width='24%' />
+  <img src='screenshots/round.png' width='24%' />
+</div>
+<p>Frames from the DevEco Studio SportWatch previewer, masked to the screen shape. The straight edges were moved by 1 px for the rectangular frame, see Constraints.</p>
+<h1>Use Cases</h1>
+<ul>
+<li>Show the progress of a sync, download or file transfer without covering the content</li>
+<li>Use the same progress UI on rectangular and round watches</li>
+<li>Pick a value from 0 to 100 with the crown</li>
+</ul>
+<h1>How It Works</h1>
+<ul>
+<li>No canvas. A rectangular screen uses four <code>progress type=&quot;arc&quot;</code> components for the corners and <code>div</code> parts for the edges. A round screen uses one arc.</li>
+<li>The screen counts as round when the window is square. <code>screenShape</code> is not used, because the previewer reported <code>rect</code> for a 466x466 circle.</li>
+<li><code>getEdgeProgressValues(percent)</code> returns the size of each part of the rectangular progress. The page writes only the values that changed, so one crown step redraws at most three small components.</li>
+<li>Each corner arc is 4 degrees longer on both sides, so its round ends fall outside the box and get clipped.</li>
+<li>SportWatch devices have no raw crown event. A <code>slider</code> hidden under a black <code>div</code> takes the crown focus with <code>rotation({ focus: true })</code>, and its <code>change</code> event updates the progress.</li>
+</ul>
+<h1>Usage</h1>
+<p>Turn the crown to change the value. To set it from code (0 to 100), which also moves the slider:</p>
+<pre><code class="language-js">this.setPercent(42);
+</code></pre>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li>Language: JavaScript, HML, CSS</li>
+<li>Framework: JS UI, FA model</li>
+<li>API: <code>@system.device</code>, Progress, Slider</li>
+<li>Tools: DevEco Studio</li>
+</ul>
+<h2>Tested Versions</h2>
+<ul>
+<li>HarmonyOS SDK: 6.1.1(24), target and compatible</li>
+<li>DevEco Studio SportWatch previewer: 466x466, 408x480</li>
+<li>Fit 5. GT 7, GT 7 Pro, Fit 5 Pro and D3 have not been tested on a watch</li>
+</ul>
+<h2>Supported Screens</h2>
+<table>
+<thead>
+<tr>
+<th>Screen</th>
+<th>Watches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>408 x 480, rectangular</td>
+<td>Fit 5, Fit 5 Pro, D3</td>
+</tr>
+<tr>
+<td>466 x 466, round</td>
+<td>GT 7, GT 7 Pro</td>
+</tr>
+</tbody>
+</table>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main
+├── config.json
+├── js/MainAbility
+│   ├── app.js
+│   ├── common
+│   │   └── rectangular-edge-progress.js       Size of each part
+│   └── pages/index                            Demo page
+└── resources
+tests
+└── rectangular-edge-progress.test.mjs         Fill tests
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<ul>
+<li>Positions are fixed for the two screens above. Other sizes need their own values in <code>index.css</code> and <code>rectangular-edge-progress.js</code>.</li>
+<li>The corner radius fits a Fit 5. Fit 5 Pro and D3 have the same resolution, but their corners were not measured.</li>
+<li>The previewer draws arcs 1 px lower and further right than a Fit 5. Positions follow the watch, so the previewer shows a 1 px step at the top and left edges.</li>
+<li>The slider changed in steps of 5 in the previewer. A Fit 5 showed values that are not multiples of 5.</li>
+<li>The sample needs a watch whose crown rotates. Elsewhere, call <code>setPercent()</code>.</li>
+<li>Sign the app in DevEco Studio under <strong>File &gt; Project Structure &gt; Signing Configs</strong> before installing it on a watch.</li>
+</ul>
+<h1>Documentation</h1>
+<ul>
+<li><a href="https://github.com/openharmony/docs/blob/master/en/application-dev/reference/apis-arkui/arkui-js-lite/js-lite-components-basic-progress.md">Lite progress</a></li>
+<li><a href="https://github.com/openharmony/docs/blob/master/en/application-dev/reference/apis-arkui/arkui-js-lite/js-lite-components-basic-slider.md">Lite slider</a></li>
+<li><a href="https://github.com/openharmony/docs/blob/master/en/application-dev/reference/apis-basic-services-kit/js-apis-system-device.md">@system.device</a></li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Make Rectangular Edge Progress</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-make-rectangular-edge-progress/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-how-to-blink-flash/" data-platform="sport" data-search="how to blink flash sportwatch-how-to-blink-flash screen flashlight and blinking-light sample for huawei sportwatch devices using display brightness controls. brightness codelab deveco-studio flashlight harmonyos huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-blink-flash/main/screenshots/ss_1.png" alt="How To Blink Flash screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Blink Flash</strong><span class="desc">Screen flashlight and blinking-light sample for Huawei SportWatch devices using display brightness controls.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-build-scrollable-dynamic-text/" data-platform="sport" data-search="how to build scrollable dynamic text sportwatch-how-to-build-scrollable-dynamic-text scrollable dynamic-text codelab for huawei sportwatch devices with word-based wrapping adapted to device width and font size. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable responsive-layout scrolling sportwatch text-layout wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-build-scrollable-dynamic-text/main/screenshots/1.png" alt="How To Build Scrollable Dynamic Text screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Scrollable Dynamic Text</strong><span class="desc">Scrollable dynamic-text codelab for Huawei SportWatch devices with word-based wrapping adapted to device width and font size.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-marquee/" data-platform="sport" data-search="how to create marquee sportwatch-how-to-create-marquee marquee text codelab for huawei sportwatch devices with selectable messages and adjustable scrolling speed. animation codelab deveco-studio harmonyos huawei-watch javascript lite-wearable marquee sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-marquee/main/screenshots/marqueeoutput.png" alt="How To Create Marquee screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Marquee</strong><span class="desc">Marquee text codelab for Huawei SportWatch devices with selectable messages and adjustable scrolling speed.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-selection-button/" data-platform="sport" data-search="how to create selection button sportwatch-how-to-create-selection-button two-option selection button component sample for huawei sportwatch devices using hml and javascript. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable segmented-control sportwatch ui-components wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-selection-button/main/screenshots/1.png" alt="How To Create Selection Button screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Selection Button</strong><span class="desc">Two-option selection button component sample for Huawei SportWatch devices using HML and JavaScript.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

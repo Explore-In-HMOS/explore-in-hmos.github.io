@@ -1,0 +1,181 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Ad Beacon: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="BLE beacon promotion demo for HarmonyOS watches that detects nearby store beacons, shows promotional notifications and keeps an ad history."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/smart-ad-beacon/"><meta property="og:title" content="Smart Ad Beacon: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="BLE beacon promotion demo for HarmonyOS watches that detects nearby store beacons, shows promotional notifications and keeps an ad history."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/smart-ad-beacon/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/ad.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Smart Ad Beacon", "description": "BLE beacon promotion demo for HarmonyOS watches that detects nearby store beacons, shows promotional notifications and keeps an ad history.", "codeRepository": "https://github.com/Explore-In-HMOS/smart-ad-beacon", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, beacon, bluetooth-low-energy, deveco-studio, harmonyos, harmonyos-next, huawei-watch, notifications, proximity, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/ad.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-apps/">Watch sample apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/ad.png" alt="Smart Ad Beacon screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/detail.png" alt="Smart Ad Beacon screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/history.png" alt="Smart Ad Beacon screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/settings.png" alt="Smart Ad Beacon screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Smart Ad Beacon</h1>
+      <p class="lead">BLE beacon promotion demo for HarmonyOS watches that detects nearby store beacons, shows promotional notifications and keeps an ad history.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>ArkUI, HarmonyOS 5.1.0(18)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/smart-ad-beacon">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/smart-ad-beacon.git"><code>git clone https://github.com/Explore-In-HMOS/smart-ad-beacon.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/background-tasks-kit/">Background Tasks Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/connectivity-kit/">Connectivity Kit</a><a href="../../kits/notification-kit/">Notification Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abeacon&type=repositories">beacon</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abluetooth-low-energy&type=repositories">bluetooth-low-energy</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anotifications&type=repositories">notifications</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aproximity&type=repositories">proximity</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>Turn your smartwatch into a smart advertising companion. With Smart Ad Beacon, users receive personalized promotions directly on their Huawei Watch 5 when passing by beacon-enabled stores in shopping malls.</p>
+<p>No intrusive flyers or promoters waving hands — just timely, relevant, and digital notifications on the wrist.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/ad.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/detail.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/history.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/smart-ad-beacon/main/screenshots/settings.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<p>A beacon device is placed at the store entrance.</p>
+<p>When the user with a smartwatch passes nearby, the watch detects the beacon signal.</p>
+<p>The watch instantly shows a promotional notification (e.g., “50% off coffee today”).</p>
+<p>The user can tap the notification to open the Ad Detail Page for full campaign info.</p>
+<p>All received ads are stored in the Ad History Page, so users can revisit them later.</p>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: ArkUI, HarmonyOS 5.1.0(18)</li>
+<li><strong>Kits Used</strong>:
+<ul>
+<li>@kit.ConnectivityKit (BLE scanning)</li>
+<li>@kit.AbilityKit (permissions, background task)</li>
+<li>@kit.PerformanceAnalysisKit (logging)</li>
+<li>@kit.NotificationKit (ads as smartwatch notifications)</li>
+<li>@kit.CoreFileKit (storage for ad history)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.DISCOVER_BLUETOOTH
+Required to scan nearby beacon devices.</li>
+<li>ohos.permission.USE_BLUETOOTH
+Required to enable Bluetooth communication.</li>
+<li>ohos.permission.NOTIFICATION_CONTROLLER
+Required to display promotional notifications.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>├── core
+│   ├── background
+│   │     └── BackgroundManager
+│   ├── base
+│   │     └── BaseModel
+│   │     └── DurationModel
+│   ├── bluetooth
+│   │     └── BleManager
+│   ├── logger
+│   │     └── LogManager
+│   ├── navigation
+│   │     └── NavigationManager
+│   ├── notification
+│   │     └── NotificationManager
+│   ├── permission
+│   │     └── PermissionManager
+│   ├── storage
+│   │     └── StorageManager
+├── feature
+│   ├── adDetail
+│   │     └── model
+│   │     │     └── AdListModel
+│   │     │     └── AdModel
+│   │     └── state
+│   │     │     └── AdDetailState
+│   │     │     └── IAdDetailState
+│   │     └── utils
+│   │     │     └── constants
+│   │     │     │      └── CacheConstants
+│   │     │     │      └── NavigationConstants
+│   │     │     └── helper
+│   │     │     │      └── AdDetailHelper
+│   │     │     └── params
+│   │     │            └── AdDetailParams
+│   │     └── view
+│   │     │     └── AdDetailView
+│   │     └── viewModel
+│   │           └── AdDetailViewModel
+│   ├── adHistory
+│   │     └── model
+│   │     │     └── AdListModel
+│   │     │     └── AdModel
+│   │     └── state
+│   │     │     └── AdHistoryState
+│   │     │     └── IAdHistoryState
+│   │     └── utils
+│   │     │     └── constants
+│   │     │     │      └── CacheConstants
+│   │     │     │      └── NavigationConstants
+│   │     │     └── helper
+│   │     │     │      └── AdHistoryHelper
+│   │     │     └── params
+│   │     │            └── AdDetailParams
+│   │     └── view
+│   │     │     └── AdHistoryView
+│   │     └── viewModel
+│   │           └── AdHistoryViewModel
+│   ├── dashboard
+│   │     └── model
+│   │     │     └── AdListModel
+│   │     │     └── AdModel
+│   │     └── state
+│   │     │     └── DashboardState
+│   │     │     └── IDashboardState
+│   │     └── utils
+│   │     │     └── constants
+│   │     │     │      └── CacheConstants
+│   │     │     │      └── NavigationConstants
+│   │     │     └── helper
+│   │     │     │      └── DashboardHelper
+│   │     │     └── params
+│   │     │            └── AdDetailParams
+│   │     └── view
+│   │     │     └── DashboardView
+│   │     └── viewModel
+│   │           └── DashboardViewModel
+│   ├── menu
+│   │     └── constants
+│   │     │     └── NavigationConstants
+│   │     └── state
+│   │     │     └── MenuState
+│   │     │     └── IMenuState
+│   │     └── view
+│   │     │     └── MenuView
+│   │     └── viewModel
+│   │           └── MenuViewModel
+│   ├── settings
+│   │     └── model
+│   │     │     └── AdListModel
+│   │     │     └── AdModel
+│   │     └── state
+│   │     │     └── SettingsState
+│   │     │     └── ISettingsState
+│   │     └── utils
+│   │     │     └── constants
+│   │     │     │      └── CacheConstants
+│   │     │     │      └── NavigationConstants
+│   │     │     └── helper
+│   │     │           └── SettingsHelper
+│   │     └── view
+│   │     │     └── SettingsView
+│   │     └── viewModel
+│   │           └── SettingsViewModel
+│   ├── splash
+│   │     └── constants
+│   │     │     └── NavigationConstants
+│   │     └── state
+│   │     │     └── SplashState
+│   │     │     └── ISplashState
+│   │     └── view
+│   │     │     └── SplashView
+│   │     └── viewModel
+│   │           └── SplashViewModel
+│   ├─── pages
+│   │   └─── Index.ets
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<p>Huawei Watch 5</p>
+<p>HarmonyOS wearable devices with BLE support</p>
+<h1>License</h1>
+<p>Smart Ad Beacon is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/smart-ad-beacon/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/allergy-care/" data-platform="watch" data-search="allergy care allergy-care allergy diary sample for harmonyos watches with symptom tracking, pollen alerts, medication reminders and guided breathing. allergy arkdata arkts arkui deveco-studio harmonyos harmonyos-next health-tracking huawei-watch notifications smartwatch wearable abilitykit arkdata arkui backgroundtaskskit basicserviceskit notificationkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/allergy-care/main/screenshots/output.png" alt="Allergy Care screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Allergy Care</strong><span class="desc">Allergy diary sample for HarmonyOS watches with symptom tracking, pollen alerts, medication reminders and guided breathing.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/daily-dose/" data-platform="watch" data-search="daily dose daily-dose medication reminder sample for harmonyos watches with recurring schedules, local notifications and vibration alerts using notification kit. arkts arkui deveco-studio haptics harmonyos harmonyos-next huawei-watch medication-reminder notifications smartwatch wearable abilitykit arkui backgroundtaskskit basicserviceskit notificationkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/daily-dose/main/screenshots/1.png" alt="Daily Dose screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Daily Dose</strong><span class="desc">Medication reminder sample for HarmonyOS watches with recurring schedules, local notifications and vibration alerts using Notification Kit.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Background Tasks Kit, Basic Services Kit, Notification Kit</span></span></a><a class="card" href="../../projects/daily-horoscope/" data-platform="watch" data-search="daily horoscope daily-horoscope horoscope app sample for harmonyos watches with zodiac selection, moon phases, favorites and daily reminders in a circular-screen interface. arkts arkui deveco-studio harmonyos harmonyos-next horoscope huawei-watch moon-phase notifications smartwatch wearable abilitykit arkdata arkui backgroundtaskskit basicserviceskit notificationkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/daily-horoscope/main/screenshots/output1.png" alt="Daily Horoscope screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Daily Horoscope</strong><span class="desc">Horoscope app sample for HarmonyOS watches with zodiac selection, moon phases, favorites and daily reminders in a circular-screen interface.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/diabetes-tracker/" data-platform="watch" data-search="diabetes tracker diabetes-tracker diabetes diary sample for harmonyos watches with in-app registration, dated measurement history in local storage and reminder notifications. arkts arkui deveco-studio diabetes harmonyos harmonyos-next health-tracking huawei-watch notifications relational-database smartwatch wearable abilitykit arkui backgroundtaskskit basicserviceskit notificationkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/diabetes-tracker/main/screenshots/ss1.png" alt="Diabetes Tracker screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Diabetes Tracker</strong><span class="desc">Diabetes diary sample for HarmonyOS watches with in-app registration, dated measurement history in local storage and reminder notifications.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Background Tasks Kit, Basic Services Kit, Notification Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

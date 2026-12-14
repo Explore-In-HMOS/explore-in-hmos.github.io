@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Web Status Handler: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkWeb status handling sample for HarmonyOS watches covering TLS errors, HTTP authentication, client certificates and web resource failures."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-web-status-handler/"><meta property="og:title" content="How To Build Web Status Handler: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkWeb status handling sample for HarmonyOS watches covering TLS errors, HTTP authentication, client certificates and web resource failures."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-web-status-handler/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Web Status Handler", "description": "ArkWeb status handling sample for HarmonyOS watches covering TLS errors, HTTP authentication, client certificates and web resource failures.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-web-status-handler", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, arkweb, codelab, deveco-studio, error-handling, harmonyos, harmonyos-next, http-authentication, huawei-watch, smartwatch, tls, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot1.png" alt="How To Build Web Status Handler screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot2.png" alt="How To Build Web Status Handler screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot3.png" alt="How To Build Web Status Handler screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot4.png" alt="How To Build Web Status Handler screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Web Status Handler</h1>
+      <p class="lead">ArkWeb status handling sample for HarmonyOS watches covering TLS errors, HTTP authentication, client certificates and web resource failures.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 5.1.0(18)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-web-status-handler">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-web-status-handler.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-web-status-handler.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/arkweb/">ArkWeb</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkweb&type=repositories">arkweb</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aerror-handling&type=repositories">error-handling</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahttp-authentication&type=repositories">http-authentication</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Atls&type=repositories">tls</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A wearable web content security layer that uses SslErrorHandler for intercepting SSL certificate errors and prompting the user with trust decisions, HttpAuthHandler for handling HTTP Basic/Digest authentication challenges with credential input, ClientAuthenticationHandler for managing client certificate selection during mutual TLS, WebResourceError for capturing and classifying web resource loading failures, WebResourceRequest for inspecting failed request details (URL, headers, method), and WebResourceHandler for custom handling of resource loading (retry, fallback, cache). The codelab builds a secure web dashboard for enterprise IoT monitoring that handles certificate pinning, authentication, and graceful error recovery.</p>
+<h1>Preview</h1>
+<div>
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot1.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot2.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot3.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-status-handler/main/screenshots/ScreenShot4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<h2>Test a predefined WebView scenario</h2>
+<ol>
+<li>The user opens the Scenario Test page.</li>
+<li>The user selects one of the predefined scenarios.</li>
+<li>The user chooses Simulated or Live mode.</li>
+<li>The user taps Run.</li>
+<li>The application executes the  selected scenario.</li>
+<li>The detected WebView callback and corresponding result are displayed on the screen.</li>
+</ol>
+<h2>Test a custom URL</h2>
+<ol>
+<li>The user opens the Custom URL Test page.</li>
+<li>The user enters a URL.</li>
+<li>The user taps Run.</li>
+<li>The application loads the URL using the hidden Web component.</li>
+<li>The application listens for WebView callbacks.</li>
+<li>The detected callback and its handling result are displayed.</li>
+</ol>
+<h2>Handle an SSL certificate error</h2>
+<ol>
+<li>The application detects an SSL certificate error.</li>
+<li>The SSL prompt is displayed.</li>
+<li>The user chooses Confirm or Cancel.</li>
+<li>The selected action is applied through the SslErrorHandler.</li>
+<li>The final callback result is displayed.</li>
+</ol>
+<h2>Handle HTTP authentication</h2>
+<ol>
+<li>The application receives an HTTP authentication request.</li>
+<li>The authentication prompt is displayed.</li>
+<li>The user enters credentials or cancels the request.</li>
+<li>The application processes the selected action.</li>
+<li>The callback result is displayed.</li>
+</ol>
+<h2>Handle client certificate authentication</h2>
+<ol>
+<li>The application receives a client authentication request.</li>
+<li>The certificate prompt is displayed.</li>
+<li>The user confirms, cancels, or ignores the request.</li>
+<li>The application executes the selected action.</li>
+<li>The callback result is displayed.</li>
+</ol>
+<h2>Review callback details</h2>
+<ol>
+<li>The user executes a scenario or custom URL test.</li>
+<li>The application records the detected callback.</li>
+<li>The latest callback information is displayed on the result cards.</li>
+<li>The user opens the event history.</li>
+<li>The user selects an event to view its detailed information.</li>
+</ol>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 5.1.0(18)</li>
+<li><strong>Tools</strong>: DevEco Studio Version 6.1.1</li>
+<li><strong>Libraries</strong>: @kit.PerformanceAnalysisKit, @kit.BasicServicesKit, @kit.ArkWeb, @kit.ArkUI</li>
+</ul>
+<h2>Required Permissions</h2>
+<p>&quot;ohos.permission.INTERNET&quot;,</p>
+<h1>Directory Structure</h1>
+<pre><code>├───main
+  │   module.json5
+  │
+  ├───ets
+  │   ├───components
+  │       CallbackTraceCard.ets
+  │       CustomUrlInputPanel.ets
+  │       EventLogItem.ets
+  │       LatestEventCard.ets
+  │       PromptPanel.ets
+  │       ResultCard.ets
+  │       ScenarioListItem.ets
+  │       WebCallbackBridge.ets
+  │
+  ├───constants
+  ├───entryability
+  │       EntryAbility.ets
+  │
+  ├───entrybackupability
+  │       EntryBackupAbility.ets
+  │
+  ├───model
+  │       ErrorHandlerEvent.ets
+  │       ErrorHandlerPrompt.ets
+  │       ErrorHandlerScenario.ets
+  │       ErrorHandlerUiState.ets
+  │
+  ├───pages
+  │       Index.ets
+  │
+  ├───service
+  │       ErrorHandlerAuthManager.ets
+  │       ErrorHandlerCustomUrlService.ets
+  │       ErrorHandlerHistoryService.ets
+  │       ErrorHandlerLogger.ets
+  │       ErrorHandlerNavigationService.ets
+  │       ErrorHandlerSchemeManager.ets
+  │       ErrorHandlerSchemeResponseFactory.ets
+  │       ErrorHandlerWebControllerManager.ets
+  │       ErrorHandlerWebManager.ets
+  │
+  ├───view
+  │       CustomUrlTestPage.ets
+  │       EventDetailPage.ets
+  │       EventHistoryPage.ets
+  │       MainMenuPage.ets
+  │       ScenarioPickerPage.ets
+  │       ScenarioTestPage.ets
+  │
+  └───viewmodel
+          ErrorHandlerNavigationHistoryViewModel.ets
+          ErrorHandlerRunViewModel.ets
+          ErrorHandlerViewModel.ets 
+          ErrorHandlerWebEventViewModel.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>DevEco Studio Simulator</li>
+</ul>
+<h1>License</h1>
+<p>How to Build Web Status Handler distributed under the terms of the MIT License
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-web-status-handler/blob/main/LICENSE">[license]</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-2d-path-engine/" data-platform="watch" data-search="how to build 2d path engine how-to-build-2d-path-engine arkgraphics2d path codelab for harmonyos watches with interactive stroke effects, path inspection and geometric transformations on a round screen. arkgraphics2d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch path-rendering smartwatch vector-graphics wearable abilitykit arkgraphics2d arkui imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 2D Path Engine</strong><span class="desc">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Image Kit</span></span></a><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

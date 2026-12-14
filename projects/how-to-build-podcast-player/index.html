@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Podcast Player: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Podcast player for HarmonyOS watches with local/URL audio, AVPlayer, metadata extraction, SoundPool feedback and system-event handling."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-podcast-player/"><meta property="og:title" content="How To Build Podcast Player: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Podcast player for HarmonyOS watches with local/URL audio, AVPlayer, metadata extraction, SoundPool feedback and system-event handling."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-podcast-player/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Podcast Player", "description": "Podcast player for HarmonyOS watches with local/URL audio, AVPlayer, metadata extraction, SoundPool feedback and system-event handling.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-podcast-player", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-player, codelab, deveco-studio, event-driven, harmonyos, harmonyos-next, huawei-watch, media-kit, podcast, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/1.png" alt="How To Build Podcast Player screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/2.png" alt="How To Build Podcast Player screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/3.png" alt="How To Build Podcast Player screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Podcast Player</h1>
+      <p class="lead">Podcast player for HarmonyOS watches with local/URL audio, AVPlayer, metadata extraction, SoundPool feedback and system-event handling.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.0(20)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-podcast-player">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-podcast-player.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-podcast-player.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/image-kit/">Image Kit</a><a href="../../kits/localization-kit/">Localization Kit</a><a href="../../kits/media-kit/">Media Kit</a><a href="../../kits/network-kit/">Network Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-player&type=repositories">audio-player</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aevent-driven&type=repositories">event-driven</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amedia-kit&type=repositories">media-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Apodcast&type=repositories">podcast</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How To Build Podcast Player</strong> (<code>how-to-build-podcast-player</code>) is a HarmonyOS wearable codelab that demonstrates how to build a compact podcast player for watches with <code>media.AVPlayer</code>, <code>media.AVMetadataExtractor</code>, <code>media.SoundPool</code>, and BasicServicesKit <code>commonEventManager</code>.</p>
+<p>The app plays bundled rawfile episodes and URL-streamed episodes, extracts runtime metadata and album artwork, gives low-latency sound feedback for player actions, and reacts to battery and connectivity events through a focused pub/sub backbone.</p>
+<h1>Preview</h1>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/1.png" loading="lazy" alt="Podcast player preview 1" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/2.png" loading="lazy" alt="Podcast player preview 2" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-podcast-player/main/screenshots/3.png" loading="lazy" alt="Podcast player preview 3" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Rawfile playback</strong>: Play bundled podcast episodes with <code>resourceManager.getRawFd</code> and <code>AVFileDescriptor</code>.</li>
+<li><strong>URL streaming</strong>: Stream remote audio with <code>createMediaSourceWithUrl</code> and <code>setMediaSource</code>.</li>
+<li><strong>Runtime metadata</strong>: Read title, artist, duration, and album cover with <code>media.AVMetadataExtractor</code>.</li>
+<li><strong>Sound feedback</strong>: Trigger tap, skip, and completion sounds with <code>media.SoundPool</code>.</li>
+<li><strong>System event subscription</strong>: Subscribe to battery and connectivity events with <code>commonEventManager</code>.</li>
+<li><strong>App event publishing</strong>: Publish an <code>EPISODE_COMPLETED</code> event with <code>CommonEventPublishData</code> when playback ends.</li>
+<li><strong>Background playback</strong>: Keep audio running when the watch screen sleeps with <code>backgroundModes: [&quot;audioPlayback&quot;]</code>.</li>
+<li><strong>Adaptive buffering</strong>: Adjust the preferred buffer duration for Wi-Fi and cellular connections with NetworkKit.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS / ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.0(20)</li>
+<li><strong>Tools</strong>: DevEco Studio 5.1.0.260+</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.MediaKit</code></li>
+<li><code>@kit.AudioKit</code></li>
+<li><code>@kit.BasicServicesKit</code></li>
+<li><code>@kit.NetworkKit</code></li>
+<li><code>@kit.ImageKit</code></li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ohos.permission.INTERNET</code></td>
+<td>Streams URL-based podcast episodes.</td>
+</tr>
+<tr>
+<td><code>ohos.permission.GET_NETWORK_INFO</code></td>
+<td>Reads the active bearer and network capabilities.</td>
+</tr>
+<tr>
+<td><code>ohos.permission.KEEP_BACKGROUND_RUNNING</code></td>
+<td>Keeps audio playback alive while the app is backgrounded.</td>
+</tr>
+</tbody>
+</table>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/ets/
+|--- components/
+|    |--- EpisodeHeader.ets
+|    |--- MainPlayerView.ets
+|    |--- PlayerControls.ets
+|--- constants/
+|    |--- AppConstants.ets
+|--- entryability/
+|    |--- EntryAbility.ets
+|--- entrybackupability/
+|    |--- EntryBackupAbility.ets
+|--- model/
+|    |--- Episode.ets
+|    |--- EpisodeMetadata.ets
+|--- pages/
+|    |--- Index.ets
+|--- services/
+|    |--- AudioPlayerService.ets
+|    |--- CommonEventService.ets
+|    |--- ConnectivityService.ets
+|    |--- MetadataService.ets
+|    |--- SoundEffectService.ets
+|--- utils/
+|    |--- TimeFormatter.ets
+</code></pre>
+<p>Bundled audio assets live in <code>entry/src/main/resources/rawfile/</code>.</p>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>DevEco Studio wearable simulator</li>
+</ul>
+<h2>Project Constraints</h2>
+<ul>
+<li>Single <code>EntryAbility</code></li>
+<li>Empty Ability template</li>
+<li>Wearable device family only</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Build Podcast Player</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-podcast-player/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

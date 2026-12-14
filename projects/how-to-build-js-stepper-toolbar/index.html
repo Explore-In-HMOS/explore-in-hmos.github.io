@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build JS Stepper Toolbar: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Watch-face setup wizard for HarmonyOS wearables using a stepper, live preview, responsive layout and persistent dial, complication and color settings."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-js-stepper-toolbar/"><meta property="og:title" content="How To Build JS Stepper Toolbar: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Watch-face setup wizard for HarmonyOS wearables using a stepper, live preview, responsive layout and persistent dial, complication and color settings."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-js-stepper-toolbar/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build JS Stepper Toolbar", "description": "Watch-face setup wizard for HarmonyOS wearables using a stepper, live preview, responsive layout and persistent dial, complication and color settings.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, smartwatch, state-persistence, stepper, watch-face, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss1.png" alt="How To Build JS Stepper Toolbar screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss2.png" alt="How To Build JS Stepper Toolbar screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss3.png" alt="How To Build JS Stepper Toolbar screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss4.png" alt="How To Build JS Stepper Toolbar screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build JS Stepper Toolbar</h1>
+      <p class="lead">Watch-face setup wizard for HarmonyOS wearables using a stepper, live preview, responsive layout and persistent dial, complication and color settings.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.1.1(24)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><span>Performance Analysis Kit</span><span>@system.storage</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Astate-persistence&type=repositories">state-persistence</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Astepper&type=repositories">stepper</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awatch-face&type=repositories">watch-face</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>The <strong>Watch-Face Setup Wizard</strong> application is a HarmonyOS wearable application that demonstrates how to build a guided, multi-step configuration flow that lets a wearer assemble a custom watch face — dial, complications, and color — and persist it so it survives an app restart. It combines a Stepper-driven wizard, a real-time preview using content projection, and display-aware responsive layout to solve first-run watch-face setup on small circular and rectangular screens.</p>
+<h1>Preview</h1>
+<div>
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss1.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss2.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss3.png" loading="lazy">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/main/screenshots/ss4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>The wearer walks through three steps — <strong>Choose Dial → Complications → Color</strong> — using the Stepper's built-in <strong>Back / Next / Done</strong> navigation.</li>
+<li>Selecting a dial, toggling a complication, or picking a color updates the in-app <strong>live preview</strong> immediately, with no explicit apply step.</li>
+<li>The layout reads the real screen via <code>@ohos.display</code> (size + shape) and insets content into the circle's inscribed-square safe area, so nothing clips on a round face; rectangular faces use full width.</li>
+<li>The multi-stage flow is driven by <code>&lt;Stepper&gt;</code> / <code>&lt;StepperItem&gt;</code>, while the live color swatch is projected into the preview component through a <code>@BuilderParam</code> slot.</li>
+<li>If the preferences store cannot be opened or a stored value is corrupt, the wizard silently falls back to sensible defaults instead of crashing.</li>
+<li>Every change is auto-saved to <code>@ohos.data.preferences</code> and re-hydrated on launch, so the configured face is tracked locally and survives an app restart.</li>
+<li>Tapping <strong>Done</strong> commits the configuration and confirms with a toast; the subtle <strong>Reset to defaults</strong> action restores the starting configuration and returns to step one.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS / ArkUI (Stage model)</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.1.1(24)</li>
+<li><strong>Tools</strong>: DevEco Studio Vers 6.1.1</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.AbilityKit</code> (<code>common</code> — <code>UIAbilityContext</code> / <code>Context</code>)</li>
+<li><code>@kit.ArkUI</code> (<code>@ohos.display</code> for screen size + shape; <code>UIContext</code>)</li>
+<li><code>@kit.ArkData</code> (<code>@ohos.data.preferences</code> for local persistence)</li>
+<li><code>@kit.PerformanceAnalysisKit</code> (<code>@ohos.hilog</code> logging)</li>
+<li><code>@kit.CoreFileKit</code> (backup extension ability)</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>HowToBuildJsStepperToolbar/
+├── AppScope/
+│   ├── app.json5
+│   └── resources/
+├── entry/
+│   └── src/main/
+│       ├── ets/
+│       │   ├── entryability/
+│       │   │   └── EntryAbility.ets          # UIAbility; loads pages/Index
+│       │   ├── entrybackupability/
+│       │   │   └── EntryBackupAbility.ets     # backup/restore extension
+│       │   ├── pages/
+│       │   │   └── Index.ets                  # 3-step wizard (Stepper/StepperItem, Select, Divider)
+│       │   ├── components/
+│       │   │   └── PreviewCard.ets            # live preview; color swatch injected via @BuilderParam (slot)
+│       │   └── common/
+│       │       ├── WatchFaceStore.ets         # persistence manager (@ohos.data.preferences)
+│       │       └── ScreenMetrics.ets          # display-aware round-safe layout metrics (@ohos.display)
+│       ├── module.json5
+│       └── resources/
+├── build-profile.json5
+├── hvigorfile.ts
+└── oh-package.json5
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>This demo is supported on <strong>HarmonyOS Wearables</strong> (deviceTypes: <code>wearable</code>).</li>
+<li>HarmonyOS wearable emulators and physical devices are supported for development and testing.</li>
+<li>Running on a device or emulator requires a valid <strong>signing configuration</strong> in DevEco Studio; the built-in Previewer runs without signing.</li>
+</ul>
+<h2>App Limits</h2>
+<ul>
+<li>Configuration is stored in the app sandbox via <code>@ohos.data.preferences</code>; the data is private to the app and is removed when the app is uninstalled.</li>
+<li>Round-safe layout relies on <code>@ohos.display</code> reporting <code>screenShape</code> (available since API 18); on devices that do not report it, the shape is inferred from square screen bounds.</li>
+<li><code>Stepper</code> / <code>StepperItem</code> are deprecated since API 22 (in favor of <code>Swiper</code>); they still compile and run on API 24 but emit deprecation warnings during the build.</li>
+<li>Some runtime behavior — real display metrics, the confirmation toast, and preference flushing — may not fully reflect in the DevEco Previewer; verify on a wearable emulator or physical device.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to build JS Stepper Toolbar</strong> is distributed under the terms of the MIT License.<br />
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-js-stepper-toolbar/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

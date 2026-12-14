@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Fused Sensor Inclinometer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-fused-sensor-inclinometer/"><meta property="og:title" content="How To Build Fused Sensor Inclinometer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-fused-sensor-inclinometer/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Fused Sensor Inclinometer", "description": "Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "accelerometer, arkts, arkui, barometer, codelab, deveco-studio, gyroscope, harmonyos, harmonyos-next, huawei-watch, inclinometer, sensor-fusion, sensor-service-kit, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/2.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/3.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Fused Sensor Inclinometer</h1>
+      <p class="lead">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaccelerometer&type=repositories">accelerometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abarometer&type=repositories">barometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Agyroscope&type=repositories">gyroscope</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ainclinometer&type=repositories">inclinometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-fusion&type=repositories">sensor-fusion</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A real-time inclinometer for HarmonyOS smart wearables. The app fuses accelerometer and gyroscope data with a complementary filter to measure pitch, roll and total tilt. It uses the barometer to compensate for altitude and vertical motion. The codelab also covers sampling profiles for smooth feedback, battery-aware sensor usage, and an on-watch benchmark that compares performance across watch models.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Accelerometer + Gyroscope Fusion</strong>: Combines the gyroscope's smooth short-term response with the accelerometer's absolute gravity reference. The filter weight is derived from the sample interval (<code>alpha = tau / (tau + dt)</code>, <code>tau = 0.5 s</code>), so the filter behaves the same at every sampling rate.</li>
+<li><strong>Sampling Rate Profiles</strong>: Switch between Precision, Balanced and Eco from the watch screen. Each profile sets the sensor interval, the barometer interval and the UI refresh limit.</li>
+<li><strong>Barometer Altitude Compensation</strong>: Converts smoothed pressure to altitude with <code>sensor.getDeviceAltitude</code>, computes the expected gravity at that altitude, and lowers the accelerometer weight when <code>|a|</code> differs from it or when vertical motion (stairs, lifts) is detected. Shows relative altitude and vertical speed; tap the altitude row to re-zero it.</li>
+<li><strong>Battery Aware Measurement</strong>: Turns off the gyroscope in Eco, switches to Eco automatically at ≤ 20 % battery while not charging, shows the estimated sensor current from <code>Sensor.power</code>, and releases every subscription when the page is hidden or the app goes to the background.</li>
+<li><strong>Performance Benchmarks</strong>: Runs every profile for 10 s on the same pipeline and reports delivered sensor rates, sample interval jitter, angle noise, estimated current and the CPU cost of one filter update. Results are also written to HiLog as <code>BENCH,</code> CSV lines so results from different watch models can be compared.</li>
+</ul>
+<p><strong>Sampling Profiles</strong></p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Accel / Gyro interval</th>
+<th>Gyroscope</th>
+<th>Barometer interval</th>
+<th>UI refresh</th>
+<th>When to use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Precision</td>
+<td>20 ms (<code>'game'</code>, 50 Hz)</td>
+<td>On</td>
+<td>200 ms</td>
+<td>~30 Hz</td>
+<td>Short, precise measurements</td>
+</tr>
+<tr>
+<td>Balanced (default)</td>
+<td>40 ms (25 Hz)</td>
+<td>On</td>
+<td>200 ms</td>
+<td>~15 Hz</td>
+<td>Continuous use; 25 Hz is well above the ~5 Hz bandwidth of wrist tilt</td>
+</tr>
+<tr>
+<td>Eco</td>
+<td>200 ms (<code>'normal'</code>, 5 Hz)</td>
+<td>Off</td>
+<td>1000 ms</td>
+<td>5 Hz</td>
+<td>Low battery or long sessions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method / Field</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.getSensorListSync</code></td>
+<td>Checks sensor availability and reads <code>power</code> (mA) and sample period ranges</td>
+</tr>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.on</code> / <code>sensor.off</code></td>
+<td>Subscribes to <code>ACCELEROMETER</code>, <code>GYROSCOPE</code> and <code>BAROMETER</code> with a per-profile <code>interval</code> (ns)</td>
+</tr>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.getDeviceAltitude</code></td>
+<td>Converts sea-level and current pressure (hPa) to altitude (m)</td>
+</tr>
+<tr>
+<td>AccelerometerResponse / GyroscopeResponse</td>
+<td><code>x</code> / <code>y</code> / <code>z</code> / <code>timestamp</code></td>
+<td>Gravity vector (m/s²), angular velocity (rad/s) and nanosecond timestamps</td>
+</tr>
+<tr>
+<td>BarometerResponse</td>
+<td><code>pressure</code></td>
+<td>Atmospheric pressure in hPa</td>
+</tr>
+<tr>
+<td>Basic Services Kit</td>
+<td><code>batteryInfo.batterySOC</code> / <code>chargingStatus</code></td>
+<td>Battery level and charging state for the Eco rule</td>
+</tr>
+<tr>
+<td>Basic Services Kit</td>
+<td><code>deviceInfo.marketName</code> / <code>productModel</code></td>
+<td>Labels benchmark results by watch model</td>
+</tr>
+<tr>
+<td>UIAbility / ArkUI lifecycle</td>
+<td><code>onForeground</code> / <code>onBackground</code> / <code>onPageShow</code> / <code>onPageHide</code></td>
+<td>Starts sensors only while visible and releases them otherwise</td>
+</tr>
+</tbody>
+</table>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.SensorServiceKit</code> — Accelerometer, gyroscope and barometer subscriptions, sensor list and altitude conversion</li>
+<li><code>@kit.BasicServicesKit</code> — Battery information, device information and error types</li>
+<li><code>@kit.ArkUI</code> — Wearable interface, level indicator, navigation and page lifecycle</li>
+<li><code>@kit.AbilityKit</code> — UIAbility lifecycle and application entry point</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — HiLog diagnostics and benchmark CSV output</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── benchmark/
+│   │   ├── BenchmarkRunner.ets             // Runs each profile, filter cost test, BENCH log output
+│   │   └── StatsCollector.ets              // Delivered rate, jitter and angle noise statistics
+│   ├── common/
+│   │   └── Constants.ets                   // Fusion, altitude, power and benchmark constants
+│   ├── entryability/
+│   │   └── EntryAbility.ets                // UIAbility, foreground/background sensor handling
+│   ├── model/
+│   │   ├── BenchmarkResult.ets             // Benchmark state, result and report models
+│   │   ├── InclinometerReading.ets         // Reading and measurement status model
+│   │   └── SamplingProfile.ets             // Precision / Balanced / Eco sampling profiles
+│   ├── pages/
+│   │   ├── BenchmarkPage.ets               // Benchmark start, progress and results
+│   │   └── InclinometerPage.ets            // Level, angles, altitude, profile and power info
+│   └── sensor/
+│       ├── AltitudeCompensator.ets         // Pressure → altitude, g(h), vertical motion, accel trust
+│       ├── ComplementaryFilter.ets         // Rate-independent accelerometer + gyroscope fusion
+│       ├── FusedInclinometerController.ets // Subscriptions, fusion pipeline, auto Eco, UI throttling
+│       ├── PowerAdvisor.ets                // Battery snapshot, Eco rule, sensor current estimate
+│       ├── SensorCatalog.ets               // Sensor availability and Sensor.power lookup
+│       └── SensorLifecycle.ets             // Releases sensors when the app leaves the foreground
+└── resources/base/
+    ├── element/
+    │   ├── color.json                      // UI colors
+    │   └── string.json                     // Labels, values and status texts
+    └── profile/
+        └── main_pages.json                 // InclinometerPage and BenchmarkPage registration
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Requirements</h2>
+<ol>
+<li>Configure signing in <strong>File → Project Structure → Signing Configs</strong>.</li>
+<li>Change <code>bundleName</code> in <code>AppScope/app.json5</code> to your own bundle name.</li>
+<li>Use a physical watch. The Previewer and emulator cannot provide accelerometer, gyroscope or barometer data.</li>
+<li>Keep the watch still on a flat surface while the benchmark runs; noise values are only meaningful at rest.</li>
+<li>Altitude uses the standard sea-level pressure (1013.25 hPa). The absolute value changes with the weather, so the app shows altitude relative to the start (or the last re-zero).</li>
+<li>Measurement runs only while a page is visible. Background measurement is not supported.</li>
+</ol>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li><code>ohos.permission.ACCELEROMETER</code> — Reads acceleration, including the gravity component.</li>
+<li><code>ohos.permission.GYROSCOPE</code> — Reads angular velocity around the device axes.</li>
+<li>The barometer, <code>batteryInfo</code> and <code>deviceInfo</code> need no permission.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Build Fused Sensor Inclinometer</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-urpc-health-reporter/" data-platform="watch" data-search="how to build urpc health reporter how-to-build-urpc-health-reporter urpc health reporting sample for harmonyos watches combining live heart-rate and step readings into snapshots for remote communication kit transfer. arkts arkui codelab deveco-studio harmonyos harmonyos-next health-data heart-rate huawei-watch remote-communication-kit smartwatch urpc wearable abilitykit arkui basicserviceskit performanceanalysiskit remotecommunicationkit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-urpc-health-reporter/main/screenshots/SS1.png" alt="How To Build URPC Health Reporter screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build URPC Health Reporter</strong><span class="desc">URPC health reporting sample for HarmonyOS watches combining live heart-rate and step readings into snapshots for Remote Communication Kit transfer.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Remote Communication Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

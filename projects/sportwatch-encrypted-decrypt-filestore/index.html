@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Encrypted Decrypt Filestore: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="Encrypted file storage demo for Huawei SportWatch devices using RSA, HUKS key management and file read/write callbacks."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-encrypted-decrypt-filestore/"><meta property="og:title" content="Encrypted Decrypt Filestore: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="Encrypted file storage demo for Huawei SportWatch devices using RSA, HUKS key management and file read/write callbacks."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-encrypted-decrypt-filestore/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_01.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Encrypted Decrypt Filestore", "description": "Encrypted file storage demo for Huawei SportWatch devices using RSA, HUKS key management and file read/write callbacks.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "deveco-studio, encryption, file-io, harmonyos, huawei-watch, huks, javascript, lite-wearable, rsa, sportwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_01.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-apps/">SportWatch apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_01.png" alt="Encrypted Decrypt Filestore screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_02.png" alt="Encrypted Decrypt Filestore screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_03.png" alt="Encrypted Decrypt Filestore screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Encrypted Decrypt Filestore</h1>
+      <p class="lead">Encrypted file storage demo for Huawei SportWatch devices using RSA, HUKS key management and file read/write callbacks.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>@ohos.security.huks</span><span>@system.app</span><span>@system.file</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aencryption&type=repositories">encryption</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afile-io&type=repositories">file-io</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuks&type=repositories">huks</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arsa&type=repositories">rsa</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This app is a demonstration of RSA encryption and decryption on HarmonyOS. It includes key generation, encryption of data, saving encrypted data to a file, and reading and decrypting the data from the file.</p>
+<h1>Preview</h1>
+<div>
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_01.png" loading="lazy"/>
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_02.png" loading="lazy"/>
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/main/screenshots/preview_03.png" loading="lazy"/>
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Encrypt data and save it to the file system</li>
+<li>Read encrypted data from a file and decrypt it</li>
+<li>Use HUKS API for key generation and management</li>
+<li>Demonstrate asynchronous callback handling in HarmonyOS</li>
+<li>Modular and maintainable code structure</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Language</strong>: JavaScript (Huawei SportWatch)</li>
+<li><strong>Tools</strong>: Huawei DevEco Studio IDE 5.1.1.840</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><a href="https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-storage"><code>@system.file</code></a></li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-huks"><code>@ohos.security.huks</code></a></li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-app"><code>@system.app</code></a></li>
+</ul>
+</li>
+</ul>
+<h2>Diagrams - Process</h2>
+<ol>
+<li>User clicks &quot;Generate Encrypted Data and Save to File&quot;</li>
+<li>App checks if the RSA key exists</li>
+<li>If not, generates a new RSA key</li>
+<li>Encrypts the data using the key</li>
+<li>Saves the encrypted data to a file</li>
+<li>User clicks &quot;Read from file and decrypt&quot;</li>
+<li>Reads the encrypted data from the file</li>
+<li>Decrypts the data and displays it</li>
+</ol>
+<h1>Directory Structure</h1>
+<pre><code>└───MainAbility
+    │   app.js
+    │
+    ├───crypto
+    │       rsa.js
+    │
+    ├───i18n
+    │       en-US.json
+    │       zh-CN.json
+    │
+    ├───pages
+    │   └───index
+    │           index.css
+    │           index.hml
+    │           index.js
+    │
+    └───store
+            store.js
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Sport (Lite) Watch GT 4/5/6</li>
+<li>Huawei Sport (Lite) GT4/5 Pro</li>
+<li>Huawei Sport (Lite) Fit 3/4</li>
+<li>Huawei Sport (Lite) D2</li>
+<li>Huawei Sport (Lite) Ultimate</li>
+</ul>
+<h1>License</h1>
+<p><strong>Encrypted File Store</strong> is released under the MIT License.<br />
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-encrypted-decrypt-filestore/blob/main/LICENSE">LICENSE</a> file for details.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-lynk-puzzle/" data-platform="sport" data-search="lynk puzzle sportwatch-lynk-puzzle dot-connecting puzzle game for huawei sportwatch devices with level navigation, restart controls and optional vibration feedback. deveco-studio haptics harmonyos huawei-watch javascript lite-wearable path-drawing puzzle-game sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-lynk-puzzle/main/screenshots/1.png" alt="Lynk Puzzle screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Lynk Puzzle</strong><span class="desc">Dot-connecting puzzle game for Huawei SportWatch devices with level navigation, restart controls and optional vibration feedback.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

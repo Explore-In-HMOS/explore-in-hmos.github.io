@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Web Permission Console: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkWeb permissions/debugging sample for HarmonyOS watches covering geolocation, media requests, JavaScript dialogs, console logs and load errors."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-web-permission-console/"><meta property="og:title" content="How To Build Web Permission Console: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkWeb permissions/debugging sample for HarmonyOS watches covering geolocation, media requests, JavaScript dialogs, console logs and load errors."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-web-permission-console/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Web Permission Console", "description": "ArkWeb permissions/debugging sample for HarmonyOS watches covering geolocation, media requests, JavaScript dialogs, console logs and load errors.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-web-permission-console", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, arkweb, codelab, debugging, deveco-studio, harmonyos, harmonyos-next, huawei-watch, permissions, smartwatch, wearable, webview", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss1.png" alt="How To Build Web Permission Console screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss2.png" alt="How To Build Web Permission Console screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss3.png" alt="How To Build Web Permission Console screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss4.png" alt="How To Build Web Permission Console screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Web Permission Console</h1>
+      <p class="lead">ArkWeb permissions/debugging sample for HarmonyOS watches covering geolocation, media requests, JavaScript dialogs, console logs and load errors.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-web-permission-console">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-web-permission-console.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-web-permission-console.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/arkweb/">ArkWeb</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkweb&type=repositories">arkweb</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adebugging&type=repositories">debugging</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Apermissions&type=repositories">permissions</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awebview&type=repositories">webview</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A wearable web-content permission and debugging framework for HarmonyOS smart wearables. The app hosts a local weather widget inside an ArkWeb <code>Web</code> component and demonstrates how to grant per-origin location permission, answer web permission requests, intercept <code>console.*</code> output for debugging, resolve JavaScript dialogs, and classify network errors. The codelab teaches how to safely host interactive web content on a watch and react to everything the page asks for.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-web-permission-console/main/screenshots/ss4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Web Permission Hosting</strong>: Demonstrates how to answer a page's geolocation request with <code>JsGeolocation</code> and manage the per-origin permission store with <code>GeolocationPermissions</code>, plus grant/deny media requests via <code>PermissionRequest</code>.</li>
+<li><strong>In-App Web Debugging</strong>: Shows how to intercept <code>console.log/info/warn/error/debug</code> output from web content with <code>ConsoleMessage</code> and surface it in a native console panel.</li>
+<li><strong>Interactive Content &amp; Error Handling</strong>: Illustrates resolving JavaScript <code>alert/confirm/prompt</code> dialogs with <code>JsResult</code> and classifying <code>onErrorReceive</code> failures with the <code>WebNetErrorList</code> / <code>netErrorList</code> codes.</li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GeolocationPermissions</td>
+<td><code>allowGeolocation</code> / <code>deleteGeolocation</code> / <code>deleteAllGeolocation</code> / <code>getAccessibleGeolocation</code> / <code>getStoredGeolocation</code></td>
+<td>Manage the per-origin geolocation permission store</td>
+</tr>
+<tr>
+<td>JsGeolocation</td>
+<td><code>invoke</code></td>
+<td>Answer a page's <code>onGeolocationShow</code> request (allow/deny/retain)</td>
+</tr>
+<tr>
+<td>PermissionRequest</td>
+<td><code>getAccessibleResource</code> / <code>grant</code> / <code>deny</code></td>
+<td>Handle web permission (microphone) requests</td>
+</tr>
+<tr>
+<td>ConsoleMessage</td>
+<td><code>getMessage</code> / <code>getMessageLevel</code> / <code>getSourceId</code> / <code>getLineNumber</code></td>
+<td>Intercept <code>console.*</code> output for debugging</td>
+</tr>
+<tr>
+<td>JsResult</td>
+<td><code>handleConfirm</code> / <code>handleCancel</code> / <code>handlePromptConfirm</code></td>
+<td>Resolve JavaScript alert/confirm/prompt dialogs</td>
+</tr>
+<tr>
+<td>WebResourceError</td>
+<td><code>getErrorCode</code> / <code>getErrorInfo</code></td>
+<td>Report a failed request in <code>onErrorReceive</code></td>
+</tr>
+<tr>
+<td>WebNetErrorList / netErrorList</td>
+<td>error code enum</td>
+<td>Classify network error codes into human-readable categories</td>
+</tr>
+</tbody>
+</table>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio Version 6.0.1.251</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.ArkWeb</code> — <code>Web</code> component, <code>webview.WebviewController</code>, <code>GeolocationPermissions</code></li>
+<li><code>@ohos.web.netErrorList</code> — <code>WebNetErrorList</code> network error code enumeration</li>
+<li><code>@kit.AbilityKit</code> — <code>abilityAccessCtrl</code> for runtime permission requests</li>
+<li><code>@kit.BasicServicesKit</code> — <code>BusinessError</code> handling</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — hilog for logging</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.INTERNET</li>
+<li>ohos.permission.APPROXIMATELY_LOCATION</li>
+<li>ohos.permission.LOCATION</li>
+<li>ohos.permission.MICROPHONE</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/ets/
+├── entryability/
+│   └── EntryAbility.ets            // Main entry point, loads WebHost and requests runtime permissions
+├── pages/
+│   ├── WebHost.ets                 // Host page: owns WebviewController, wires all Web callbacks and overlays
+├── components/
+│   ├── ConsolePanel.ets            // Console message stream (ConsoleMessage)
+│   ├── GeolocationPanel.ets        // Geolocation request + permission store (GeolocationPermissions / JsGeolocation)
+│   ├── PermissionDialogPanel.ets   // Permission request &amp; JS dialog history (PermissionRequest / JsResult)
+│   └── NetErrorBanner.ets          // Classified network error (WebNetErrorList / netErrorList)
+└── model/
+    ├── WebHostState.ets            // Observable state shared across panels
+    ├── WebConsoleStore.ets         // Captured console log buffer
+    ├── NetErrorClassifier.ets      // Maps WebNetErrorList codes to categories
+    └── PermissionsHelper.ets       // Runtime permission requests
+
+entry/src/main/resources/rawfile/demo/
+├── index.html                      // Weather widget that triggers each Web capability
+└── demo.js                         // Triggers geolocation, console, dialogs, getUserMedia and a net error
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>HarmonyOS API level 20 or higher</li>
+<li>Network connectivity is optional — the network-error demo still yields a deterministic error code offline</li>
+<li>The ArkWeb <code>Web</code> component is generally unavailable on the <code>wearable</code> device type at runtime; the app guards it with <code>canIUse</code> and shows a fallback screen. Run the sample on a phone/tablet target to exercise the live Web callbacks.</li>
+</ul>
+<h1>License</h1>
+<p>How to Build Web Content Permission &amp; Console for HarmonyOS is distributed under the terms of the <a href="https://github.com/Explore-In-HMOS/how-to-build-web-permission-console/blob/main/LICENSE">LICENSE</a>.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-2d-path-engine/" data-platform="watch" data-search="how to build 2d path engine how-to-build-2d-path-engine arkgraphics2d path codelab for harmonyos watches with interactive stroke effects, path inspection and geometric transformations on a round screen. arkgraphics2d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch path-rendering smartwatch vector-graphics wearable abilitykit arkgraphics2d arkui imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-2d-path-engine/main/screenshots/preview_1.png" alt="How To Build 2D Path Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 2D Path Engine</strong><span class="desc">ArkGraphics2D path codelab for HarmonyOS watches with interactive stroke effects, path inspection and geometric transformations on a round screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Image Kit</span></span></a><a class="card" href="../../projects/how-to-build-arkweb-native-bridge/" data-platform="watch" data-search="how to build arkweb native bridge how-to-build-arkweb-native-bridge arkweb bridge sample for harmonyos watches with two-way javascript/arkts messaging, custom url schemes and simulated health-data tests. arkts arkui arkweb codelab deveco-studio harmonyos harmonyos-next huawei-watch interop javascript-bridge smartwatch wearable webview abilitykit arkts arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-arkweb-native-bridge/main/screenshots/1.png" alt="How To Build ArkWeb Native Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build ArkWeb Native Bridge</strong><span class="desc">ArkWeb bridge sample for HarmonyOS watches with two-way JavaScript/ArkTS messaging, custom URL schemes and simulated health-data tests.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, ArkWeb, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-bluetooth-device-dashboard/" data-platform="watch" data-search="how to build bluetooth device dashboard how-to-build-bluetooth-device-dashboard bluetooth dashboard codelab for harmonyos watches: scan nearby devices, list paired ones and view a2dp, hfp, hid and pan profile states. a2dp arkts arkui bluetooth codelab connectivity-kit deveco-studio device-discovery harmonyos harmonyos-next hfp huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bluetooth-device-dashboard/main/screenshots/outputo1.png" alt="How To Build Bluetooth Device Dashboard screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Bluetooth Device Dashboard</strong><span class="desc">Bluetooth dashboard codelab for HarmonyOS watches: scan nearby devices, list paired ones and view A2DP, HFP, HID and PAN profile states.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/how-to-build-bt-message-phonebook-bridge/" data-platform="watch" data-search="how to build bt message phonebook bridge how-to-build-bt-message-phonebook-bridge bluetooth phonebook/message bridge for harmonyos watches using spp/rfcomm, companion-phone communication and offline demo data. arkts arkui bluetooth codelab contacts deveco-studio harmonyos harmonyos-next huawei-watch messaging rfcomm smartwatch wearable abilitykit arkts arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-bt-message-phonebook-bridge/main/screenshots/1.png" alt="How To Build BT Message Phonebook Bridge screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build BT Message Phonebook Bridge</strong><span class="desc">Bluetooth phonebook/message bridge for HarmonyOS watches using SPP/RFCOMM, companion-phone communication and offline demo data.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Basic Services Kit, Connectivity Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

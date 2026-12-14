@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement Adaptive Haptics: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Adaptive haptics codelab for HarmonyOS watches that checks preset vibration support and falls back to timed vibrations and composite patterns."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-adaptive-haptics/"><meta property="og:title" content="How To Implement Adaptive Haptics: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Adaptive haptics codelab for HarmonyOS watches that checks preset vibration support and falls back to timed vibrations and composite patterns."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-adaptive-haptics/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement Adaptive Haptics", "description": "Adaptive haptics codelab for HarmonyOS watches that checks preset vibration support and falls back to timed vibrations and composite patterns.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-adaptive-haptics", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, haptic-feedback, haptics, harmonyos, harmonyos-next, huawei-watch, sensor-service-kit, smartwatch, vibrator, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss1.png" alt="How To Implement Adaptive Haptics screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss2.png" alt="How To Implement Adaptive Haptics screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss3.png" alt="How To Implement Adaptive Haptics screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement Adaptive Haptics</h1>
+      <p class="lead">Adaptive haptics codelab for HarmonyOS watches that checks preset vibration support and falls back to timed vibrations and composite patterns.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-adaptive-haptics">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-adaptive-haptics.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-adaptive-haptics.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahaptic-feedback&type=repositories">haptic-feedback</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahaptics&type=repositories">haptics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Avibrator&type=repositories">vibrator</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to give haptic feedback that adapts to the device. The app asks the device which preset vibration effects it supports. For each type of feedback, the app plays a supported preset. If no preset is supported, the app uses a time-based vibration. The app also plays composite patterns, for example a heartbeat or SOS, with a chain of <code>setTimeout</code> calls.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss1.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss2.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/main/screenshots/ss3.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Query preset support with <code>vibrator.isSupportEffect</code></li>
+<li>Select the best supported preset for each type of feedback</li>
+<li>Use a time-based vibration when a preset is not supported</li>
+<li>Make composite haptic patterns with chained <code>setTimeout</code> calls</li>
+<li>Stop a running pattern at once when a new pattern starts</li>
+<li>Stop all vibration when the page closes or goes to the background</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, Hypium</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.SensorServiceKit</code> (<code>vibrator</code>)</li>
+<li><code>@kit.ArkUI</code></li>
+<li><code>@kit.AbilityKit</code> (<code>UIAbility</code>)</li>
+<li><code>@ohos/hypium</code> (unit tests)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>ohos.permission.VIBRATE</li>
+</ul>
+<h2>Preset Support</h2>
+<p>When the app starts, <code>PresetCatalog</code> calls <code>vibrator.isSupportEffect</code> one time for each of these effects:</p>
+<pre><code>haptic.clock.timer
+haptic.effect.soft
+haptic.effect.hard
+haptic.effect.sharp
+haptic.notice.success
+haptic.notice.warning
+haptic.notice.fail
+</code></pre>
+<p>The app keeps the results. If the call gives an error, the effect counts as not supported. The <strong>Preset support</strong> table shows ✓ or ✗ for each effect.</p>
+<h2>Feedback With Fallback</h2>
+<p><code>HapticPlayer</code> plays four types of feedback. For each type, it tries the presets in order. If no preset is supported, it uses the time-based fallback:</p>
+<table>
+<thead>
+<tr>
+<th>Feedback</th>
+<th>Presets (first supported is used)</th>
+<th>Time-based fallback</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TAP</td>
+<td><code>haptic.effect.soft</code>, <code>haptic.clock.timer</code></td>
+<td>20 ms</td>
+</tr>
+<tr>
+<td>SUCCESS</td>
+<td><code>haptic.notice.success</code>, <code>haptic.effect.sharp</code></td>
+<td>40 ms</td>
+</tr>
+<tr>
+<td>WARNING</td>
+<td><code>haptic.notice.warning</code>, <code>haptic.effect.hard</code></td>
+<td>120 ms</td>
+</tr>
+<tr>
+<td>ERROR</td>
+<td><code>haptic.notice.fail</code>, <code>haptic.effect.hard</code></td>
+<td>2 × 80 ms, 60 ms gap</td>
+</tr>
+</tbody>
+</table>
+<p>The line under the buttons shows what the app used, for example &quot;Used: preset haptic.effect.soft&quot; or &quot;Used: time 2 × 80 ms&quot;. The event log also shows it.</p>
+<p>Set <strong>Force fallback</strong> to on to use only time-based vibrations. Use this to test the fallback on a device that supports the presets.</p>
+<h2>Composite Patterns</h2>
+<p>A pattern is a list of steps in a small JSON format:</p>
+<pre><code class="language-json">[{&quot;vib&quot;:40},{&quot;gap&quot;:80},{&quot;vib&quot;:200}]
+</code></pre>
+<p><code>vib</code> vibrates for the given time in milliseconds. <code>gap</code> waits without vibration.</p>
+<p><code>PatternSequencer</code> plays the steps with chained <code>setTimeout</code> calls:</p>
+<ol>
+<li>Each step stops the vibrator.</li>
+<li>A <code>vib</code> step then starts a time-based vibration.</li>
+<li>A timer starts the next step after the duration of the current step.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heartbeat</td>
+<td>Two double beats: 30 ms, 100 ms gap, 50 ms, 700 ms gap, then again</td>
+</tr>
+<tr>
+<td>Notification</td>
+<td>40 ms, 80 ms gap, 40 ms</td>
+</tr>
+<tr>
+<td>Countdown</td>
+<td>3-2-1: 60 ms each second, then a long 300 ms vibration</td>
+</tr>
+<tr>
+<td>SOS</td>
+<td>· · · — — — · · · (80 ms and 240 ms marks)</td>
+</tr>
+</tbody>
+</table>
+<p>The strip under the pattern buttons shows the steps. The width of each step shows its duration. The step that plays now is orange.</p>
+<h2>No Overlap</h2>
+<ul>
+<li>When a new pattern starts, the sequencer clears the timer of the old pattern and stops the vibrator. The old pattern does not continue.</li>
+<li>A preset feedback also stops a running pattern before it starts.</li>
+<li><strong>Stop</strong> stops the pattern and the vibrator.</li>
+<li>In <code>onPageHide</code> and <code>aboutToDisappear</code>, the app cancels all timers and stops the vibrator.</li>
+</ul>
+<h2>Errors</h2>
+<p>If <code>startVibration</code> or <code>stopVibration</code> gives an error, for example no permission or a device failure, a yellow banner shows. The event log shows the error code.</p>
+<h2>Unit Tests</h2>
+<p>The <code>entry/src/test</code> folder has 12 local unit tests. A fake clock runs the timers, so the tests check the order and the time of each vibrator call. For example, <code>[{&quot;vib&quot;:40},{&quot;gap&quot;:80},{&quot;vib&quot;:200}]</code> must give:</p>
+<pre><code>0 ms: stop, vibrate 40 ms   40 ms: stop   120 ms: stop, vibrate 200 ms
+</code></pre>
+<p>To run the tests from the command line, use this command in the project folder:</p>
+<pre><code class="language-bash">hvigorw --mode module -p module=entry@default -p product=default -p buildMode=test test
+</code></pre>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Logger.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───haptics
+│   │       HapticPlayer.ets
+│   │       PatternSequencer.ets
+│   │       PatternStep.ets
+│   │       Patterns.ets
+│   │       PresetCatalog.ets
+│   │       SystemVibrator.ets
+│   │
+│   └───pages
+│           Index.ets
+│
+|       test/
+│           Haptics.test.ets
+│           List.test.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The app requires HarmonyOS 6.0.1 (API 21) or later.</li>
+<li>The supported presets are different on each device. The emulator can show ✗ for all presets.</li>
+<li><code>setTimeout</code> is not exact. A pattern can be some milliseconds late on a busy device. For exact timing, use a custom vibration file (<code>vibrator.startVibration</code> with <code>type: 'file'</code>) where the device supports it.</li>
+<li>If vibration is off in the watch settings, the watch does not vibrate. The app cannot always detect this.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Implement Adaptive Haptics with Fallback on HarmonyOS Wearables</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-implement-adaptive-haptics/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-fused-sensor-inclinometer/" data-platform="watch" data-search="how to build fused sensor inclinometer how-to-build-fused-sensor-inclinometer inclinometer codelab for harmonyos watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles. accelerometer arkts arkui barometer codelab deveco-studio gyroscope harmonyos harmonyos-next huawei-watch inclinometer sensor-fusion sensor-service-kit smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fused Sensor Inclinometer</strong><span class="desc">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

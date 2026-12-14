@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Haptic Coach: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-haptic-coach/"><meta property="og:title" content="How To Build Haptic Coach: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-haptic-coach/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Haptic Coach", "description": "Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-haptic-coach", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-kit, codelab, deveco-studio, haptics, harmonyos, harmonyos-next, huawei-watch, rhythm, smartwatch, spatial-audio, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Haptic Coach</h1>
+      <p class="lead">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-haptic-coach">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-haptic-coach.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-haptic-coach.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-kit&type=repositories">audio-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahaptics&type=repositories">haptics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arhythm&type=repositories">rhythm</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aspatial-audio&type=repositories">spatial-audio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This project demonstrates how to build a compact rhythm-coaching experience for HarmonyOS wearable devices. The sample combines audio and haptic playback, output-device routing, spatial-audio status checks, and a watch-native ArkUI interface to guide a 160 SPM cadence session.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" loading="lazy"/>
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>RhythmCoachAudioService</strong>: A service class that owns cadence cue registration, playback, routing status, spatial-audio status, and cleanup.
+<ul>
+<li><strong>Audio-haptic source registration</strong>: Loads <code>cadence_beat.wav</code> and <code>cadence_beat.json</code> from rawfile resources and registers them as a synchronized audio-haptic cue.</li>
+<li><strong>Fast-latency cadence playback</strong>: Configures music stream usage and fast audio latency mode before creating an <code>AudioHapticPlayer</code>.</li>
+<li><strong>Haptic-only fallback</strong>: Retries playback with muted audio if full audio-haptic playback cannot start, keeping the watch vibration cue available.</li>
+<li><strong>Output routing awareness</strong>: Reads the preferred renderer output to distinguish watch speaker, Bluetooth earbuds, wired audio, USB audio, and unavailable output states.</li>
+<li><strong>Spatial-audio awareness</strong>: Queries whether spatialization is supported and enabled for the current output device.</li>
+<li><strong>Live status monitoring</strong>: Subscribes to output-device, preferred-output, renderer, spatialization, and cue end events so the UI can refresh automatically.</li>
+</ul>
+</li>
+<li><strong>Index</strong>: Entry page that presents the rhythm coach in a round-watch-friendly layout.
+<ul>
+<li><strong>Setup state</strong>: Shows the fixed 160 SPM target, current coach mode, preferred output, spatial state, and active renderer count.</li>
+<li><strong>Running state</strong>: Shows a live beat counter, cue status, coach mode, and audio/haptic mute state.</li>
+<li><strong>ArcButton controls</strong>: Uses a bottom-edge <code>ArcButton</code> for Start and Stop actions that match wearable interaction patterns.</li>
+<li><strong>Lifecycle cleanup</strong>: Stops timers, unsubscribes listeners, releases the player, and unregisters the source when the page disappears.</li>
+</ul>
+</li>
+</ul>
+<p>@kit.AudioKit
+@kit.ArkUI
+@kit.AbilityKit
+@kit.PerformanceAnalysisKit</p>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor</li>
+<li><strong>Libraries</strong>: @kit.AudioKit, @kit.ArkUI, @kit.AbilityKit, @kit.BasicServicesKit, @kit.PerformanceAnalysisKit</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+|---ets
+|---|---pages
+|---|---|---Index
+|---|---services
+|---|---|---RhythmCoachAudioService
+|---|---entryability
+|---|---|---EntryAbility
+|---|---entrybackupability
+|---|---|---EntryBackupAbility
+|---resources
+|---|---rawfile
+|---|---|---cadence_beat.wav
+|---|---|---cadence_beat.json
+|---|---base
+|---|---|---element
+|---|---|---media
+|---|---|---profile
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>Wearable devices that support HarmonyOS SDK 6.0.1(21), audio-haptic playback, and the <code>ohos.permission.VIBRATE</code> permission</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Build Haptic Coach</strong> is distributed under the terms of the MIT License
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-haptic-coach/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-media-creation-studio/" data-platform="watch" data-search="how to build media creation studio how-to-build-media-creation-studio media kit codelab for harmonyos watches covering m4a voice recording, avplayer replay, video-frame extraction and custom-source playback. arkts arkui audio-player audio-recording codelab deveco-studio harmonyos harmonyos-next huawei-watch media-kit smartwatch video-processing wearable abilitykit arkui audiokit basicserviceskit corefilekit cryptoarchitecturekit imagekit localizationkit mediakit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-media-creation-studio/main/screenshots/media1.png" alt="How To Build Media Creation Studio screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Media Creation Studio</strong><span class="desc">Media Kit codelab for HarmonyOS watches covering M4A voice recording, AVPlayer replay, video-frame extraction and custom-source playback.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

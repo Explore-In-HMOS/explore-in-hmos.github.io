@@ -1,0 +1,217 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Handle Rapid Input: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Rapid input codelab for HarmonyOS watches that prevents crashes from repeated taps and crown events with debounce, throttle and re-entrancy guards."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-handle-rapid-input/"><meta property="og:title" content="How To Handle Rapid Input: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Rapid input codelab for HarmonyOS watches that prevents crashes from repeated taps and crown events with debounce, throttle and re-entrancy guards."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-handle-rapid-input/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss2.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Handle Rapid Input", "description": "Rapid input codelab for HarmonyOS watches that prevents crashes from repeated taps and crown events with debounce, throttle and re-entrancy guards.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-handle-rapid-input", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, crash-prevention, debounce, deveco-studio, digital-crown, error-manager, harmonyos, harmonyos-next, huawei-watch, input-handling, smartwatch, throttle, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss2.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss1.gif" alt="How To Handle Rapid Input screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss2.png" alt="How To Handle Rapid Input screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss3.png" alt="How To Handle Rapid Input screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Handle Rapid Input</h1>
+      <p class="lead">Rapid input codelab for HarmonyOS watches that prevents crashes from repeated taps and crown events with debounce, throttle and re-entrancy guards.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-handle-rapid-input">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-handle-rapid-input.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-handle-rapid-input.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acrash-prevention&type=repositories">crash-prevention</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adebounce&type=repositories">debounce</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adigital-crown&type=repositories">digital-crown</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aerror-manager&type=repositories">error-manager</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ainput-handling&type=repositories">input-handling</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Athrottle&type=repositories">throttle</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This HarmonyOS wearable sample shows how to process rapid input safely. Rapid input includes taps, digital crown rotation, and key presses. If rapid input starts the same async job many times, the jobs run at the same time. This can cause lost updates, null-reference errors, and an app restart.</p>
+<p>The sample has one page with a <strong>Protection</strong> switch. When the switch is off, the page shows the problem. When the switch is on, a debouncer, a throttle, and a re-entrancy guard process the input. Then, only one save job runs at a time. Counters and an event log show the result of each input.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss1.gif" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss2.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-handle-rapid-input/main/screenshots/ss3.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Reproduce a rapid-input crash on a watch with one stress test (30 inputs in 1 second)</li>
+<li>Debounce digital crown events to process only the last rotation</li>
+<li>Throttle repeated taps and reject parallel async jobs with a re-entrancy guard</li>
+<li>Disable a button while its job runs</li>
+<li>Prevent late async results from changing a closed page</li>
+<li>Record uncaught errors with <code>errorManager</code> and show them on the next start</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.ArkUI</code></li>
+<li><code>@kit.AbilityKit</code> (<code>UIAbility</code>, <code>errorManager</code>)</li>
+<li><code>@kit.ArkData</code> (<code>preferences</code>)</li>
+<li><code>@kit.PerformanceAnalysisKit</code> (<code>hilog</code>)</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>None</li>
+</ul>
+<h2>Counters</h2>
+<table>
+<thead>
+<tr>
+<th>Counter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inputs</td>
+<td>The number of taps, crown events, key presses, and stress inputs that the app received.</td>
+</tr>
+<tr>
+<td>Running jobs <code>a / b</code></td>
+<td><code>a</code> is the number of save jobs that run now. <code>b</code> is the highest number of jobs that ran at the same time. <code>b</code> must not be more than 1.</td>
+</tr>
+<tr>
+<td>Ignored</td>
+<td>The number of inputs that the throttle, the debouncer, or the re-entrancy guard rejected.</td>
+</tr>
+<tr>
+<td>Lost updates</td>
+<td>The number of increments that a parallel job wrote over.</td>
+</tr>
+<tr>
+<td>Errors</td>
+<td>The number of errors that the app caught. Without protection, each of these errors causes a crash and a restart in a real app.</td>
+</tr>
+</tbody>
+</table>
+<h2>Reproduce the Problem</h2>
+<ol>
+<li>Set the <strong>Protection</strong> switch to off.</li>
+<li>Tap <strong>Stress</strong>.
+<ul>
+<li>As an alternative, tap <strong>SAVE</strong> quickly.</li>
+<li>As an alternative, tap the crown area and turn the crown quickly.</li>
+</ul>
+</li>
+<li>Examine the counters:
+<ul>
+<li><strong>Running jobs</strong> increases to more than 1.</li>
+<li><strong>Lost updates</strong> increases. Parallel jobs read the same value and write over the result of each other.</li>
+<li><strong>Errors</strong> increases. The log shows <code>TypeError</code> entries. A job uses the shared <code>activeSession</code> field after a different job cleared it.</li>
+</ul>
+</li>
+<li>For a debug build only, tap <strong>Really crash (debug)</strong>.
+<ul>
+<li>The app throws an uncaught error.</li>
+<li><code>CrashObserver</code> records the error.</li>
+<li>When you start the app again, an orange banner shows &quot;The previous session crashed&quot;.</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>NOTE:</strong> The sample catches the <code>TypeError</code> to count it. A real app does not catch this error, and the app crashes.</p>
+</blockquote>
+<p>The unsafe code is in <code>SaveService.save()</code>. This method reads a value, waits, and writes the value back. It also uses a shared session field. The sample keeps this unsafe code to show the effect of the fix.</p>
+<h2>Fix the Problem</h2>
+<ol>
+<li>Set the <strong>Protection</strong> switch to on.</li>
+<li>Tap <strong>Stress</strong>.</li>
+<li>Make sure that:
+<ul>
+<li><strong>Running jobs</strong> stays at 1.</li>
+<li><strong>Errors</strong> stays at 0.</li>
+<li><strong>Lost updates</strong> stays at 0.</li>
+<li><strong>Ignored</strong> increases.</li>
+</ul>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Location</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Throttle (leading, 500 ms)</td>
+<td><code>common/Throttler.ets</code></td>
+<td>Rejects a tap, key press, or stress input that comes less than 500 ms after the last accepted input.</td>
+</tr>
+<tr>
+<td>Debounce (trailing, 300 ms)</td>
+<td><code>common/Debouncer.ets</code></td>
+<td>Changes a stream of crown events into one input. Only the last event in a 300 ms window starts a save.</td>
+</tr>
+<tr>
+<td>Re-entrancy guard</td>
+<td><code>common/ReentrancyGuard.ets</code></td>
+<td>Lets only one save job run at a time. The guard sets its lock immediately. Thus, it also rejects a second call in the same frame.</td>
+</tr>
+<tr>
+<td>UI lock</td>
+<td><code>Button.enabled(...)</code></td>
+<td>Disables <strong>SAVE</strong> while a save job runs.</td>
+</tr>
+<tr>
+<td><code>isAlive</code> flag</td>
+<td><code>pages/Index.ets</code></td>
+<td>Prevents async jobs that end after the page closes from changing <code>@State</code>.</td>
+</tr>
+<tr>
+<td>Timer cleanup</td>
+<td><code>aboutToDisappear</code>, <code>SaveService.dispose()</code></td>
+<td>Cancels all pending <code>setTimeout</code> and <code>setInterval</code> timers when the page closes.</td>
+</tr>
+<tr>
+<td>Crash observer</td>
+<td><code>service/CrashObserver.ets</code></td>
+<td>Records uncaught errors. Shows the error on the next start.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>NOTE:</strong> In a production app, also correct <code>SaveService.save()</code>. Use a local session reference. Update the counter in one atomic operation. This sample keeps these defects to show the effect of input protection alone.</p>
+</blockquote>
+<h1>Directory Structure</h1>
+<pre><code>entry/
+|   src/
+|       main/
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Constants.ets
+│   │       Debouncer.ets
+│   │       Logger.ets
+│   │       ReentrancyGuard.ets
+│   │       Throttler.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───model
+│   │       TapStats.ets
+│   │
+│   ├───pages
+│   │       Index.ets
+│   │
+│   └───service
+│           CrashObserver.ets
+│           SaveService.ets
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS smart wearables</li>
+<li>Round-screen wearable layouts are the primary target</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The digital crown API (<code>onDigitalCrown</code>) requires API 18 or later.</li>
+<li>The page receives crown events only when the crown area has the focus. Tap the crown area before you turn the crown.</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Handle Rapid Input and Prevent App Crashes on Wearables</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-handle-rapid-input/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

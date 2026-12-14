@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Audio Recorder For Smart Wearables: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Record PCM/WAV microphone audio and play it with AVPlayer on HarmonyOS watches using AudioCapturer, file I/O and lifecycle handling."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/audio-recorder/"><meta property="og:title" content="Audio Recorder For Smart Wearables: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Record PCM/WAV microphone audio and play it with AVPlayer on HarmonyOS watches using AudioCapturer, file I/O and lifecycle handling."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/audio-recorder/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss1o.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Audio Recorder For Smart Wearables", "description": "Record PCM/WAV microphone audio and play it with AVPlayer on HarmonyOS watches using AudioCapturer, file I/O and lifecycle handling.", "codeRepository": "https://github.com/Explore-In-HMOS/audio-recorder", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-kit, audio-recording, deveco-studio, harmonyos, harmonyos-next, huawei-watch, media-kit, smartwatch, wav, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss1o.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-apps/">Watch sample apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss1o.png" alt="Audio Recorder For Smart Wearables screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss2o.png" alt="Audio Recorder For Smart Wearables screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss3o.png" alt="Audio Recorder For Smart Wearables screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Audio Recorder For Smart Wearables</h1>
+      <p class="lead">Record PCM/WAV microphone audio and play it with AVPlayer on HarmonyOS watches using AudioCapturer, file I/O and lifecycle handling.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/audio-recorder">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/audio-recorder.git"><code>git clone https://github.com/Explore-In-HMOS/audio-recorder.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><a href="../../kits/media-kit/">Media Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-kit&type=repositories">audio-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-recording&type=repositories">audio-recording</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amedia-kit&type=repositories">media-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awav&type=repositories">wav</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This sample shows an example of a voice recorder that captures microphone audio with AudioCapturer, writes it to disk as a playable WAV file, and plays it back with AVPlayer. Raw PCM frames are written directly to a file descriptor, and a 44-byte RIFF/WAVE header is patched in once the total size is known. Recording duration is derived from file size rather than stored separately.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss1o.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss2o.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-recorder/main/screenshots/ss3o.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Microphone capture with AudioCapturer using a raw PCM stream (16 kHz, mono, 16-bit)</li>
+<li>Writing a valid WAV file by reserving a header and seeking back to fill it on stop</li>
+<li>Playback of recorded files with AVPlayer driven by its stateChange lifecycle</li>
+<li>File management with fileIo for creating, listing, and deleting recordings in the app sandbox</li>
+<li>Handling audio interrupts and output device changes during capture and playback</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li>Languages: ArkTS</li>
+<li>Framework: HarmonyOS SDK 6.1.1(24)</li>
+<li>Tools: DevEco Studio 6.1.1 Release</li>
+<li>Libraries:
+@kit.AudioKit
+@kit.MediaKit
+@kit.CoreFileKit
+@kit.AbilityKit
+@kit.BasicServicesKit</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.MICROPHONE</code>
+Required to capture audio from the microphone.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>.\entry\src\main
+│   module.json5
+│
+├───ets
+│   ├───common
+│   │       Permissions.ets
+│   │       PlayerEngine.ets
+│   │       RecorderEngine.ets
+│   │       RecordingStore.ets
+│   │
+│   ├───entryability
+│   │       EntryAbility.ets
+│   │
+│   ├───pages
+│   │       Index.ets
+│   │
+│   └───view
+│           RecordView.ets
+│           RecordingsView.ets
+│
+└───resources
+    └───base
+        ├───element
+        │       color.json
+        │       string.json
+        │
+        └───profile
+                main_pages.json
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<p>DevEco Studio Simulator is not supported, as microphone capture requires a physical device.</p>
+<p>Recordings are stored uncompressed in the application sandbox, which consumes roughly 32 KB per second of audio and is removed when the application is uninstalled.</p>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p>Audio Recorder For Smart Wearables is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/wear-rec/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/audio-player/" data-platform="watch" data-search="audio player audio-player audio playback sample for harmonyos watches, with local music browsing and playback controls using media kit and audio kit. arkts arkui audio-kit audio-player deveco-studio harmonyos harmonyos-next huawei-watch media-kit smartwatch wearable abilitykit arkui audiokit mediakit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/audio-player/main/Screenshots/1.png" alt="Audio Player screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Audio Player</strong><span class="desc">Audio playback sample for HarmonyOS watches, with local music browsing and playback controls using Media Kit and Audio Kit.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Media Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/calm-tune/" data-platform="watch" data-search="calm tune calm-tune pomodoro timer and ambient audio player for harmonyos watches, with focus/break sessions, playback controls and background audio. ambient-sound arkts arkui audio-player background-tasks deveco-studio harmonyos harmonyos-next huawei-watch pomodoro smartwatch wearable avsessionkit abilitykit arkgraphics2d arkui audiokit backgroundtaskskit basicserviceskit imagekit localizationkit mediakit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/calm-tune/main/screenshots/1.png" alt="Calm Tune screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Calm Tune</strong><span class="desc">Pomodoro timer and ambient audio player for HarmonyOS watches, with focus/break sessions, playback controls and background audio.</span><span class="meta"><i class="pf watch">Smart Wearable</i> AVSession Kit, ArkGraphics2D, Audio Kit</span></span></a><a class="card" href="../../projects/crown-music/" data-platform="watch" data-search="crown music crown-music music player for harmonyos watches with digital crown controls, circular playback progress, volume adjustment and background audio. arkts arkui audio-player background-tasks deveco-studio digital-crown harmonyos harmonyos-next huawei-watch media-kit smartwatch wearable avsessionkit abilitykit arkui audiokit backgroundtaskskit basicserviceskit imagekit localizationkit mediakit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/crown-music/main/screenshots/output2.png" alt="Crown Music screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Crown Music</strong><span class="desc">Music player for HarmonyOS watches with digital crown controls, circular playback progress, volume adjustment and background audio.</span><span class="meta"><i class="pf watch">Smart Wearable</i> AVSession Kit, Audio Kit, Background Tasks Kit</span></span></a><a class="card" href="../../projects/demo-auth-scan/" data-platform="watch" data-search="demo auth scan demo-auth-scan qr-based sign-in sample for harmonyos watches using scan kit, account kit and scenario fusion kit to retrieve account and device information. account-kit arkts arkui authentication deveco-studio harmonyos harmonyos-next huawei-watch qr-code scan-kit smartwatch wearable abilitykit accountkit arkts arkui basicserviceskit imagekit performanceanalysiskit scankit scenariofusionkit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/demo-auth-scan/main/screenshots/barcodebutton.png" alt="Demo Auth Scan screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Demo Auth Scan</strong><span class="desc">QR-based sign-in sample for HarmonyOS watches using Scan Kit, Account Kit and Scenario Fusion Kit to retrieve account and device information.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Account Kit, ArkTS, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wear Engine Mobile To Watch: Android / iOS phone sample (Kotlin / Swift) | Explore in HarmonyOS</title><meta name="description" content="Android Wear Engine sample in Kotlin and Jetpack Compose for Huawei watch messaging, file transfer, device discovery and peer-app reachability checks."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/wear-engine-mobile-to-watch/"><meta property="og:title" content="Wear Engine Mobile To Watch: Android / iOS phone sample (Kotlin / Swift) | Explore in HarmonyOS"><meta property="og:description" content="Android Wear Engine sample in Kotlin and Jetpack Compose for Huawei watch messaging, file transfer, device discovery and peer-app reachability checks."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/wear-engine-mobile-to-watch/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_01.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Wear Engine Mobile To Watch", "description": "Android Wear Engine sample in Kotlin and Jetpack Compose for Huawei watch messaging, file transfer, device discovery and peer-app reachability checks.", "codeRepository": "https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch", "programmingLanguage": "Kotlin / Swift", "license": "https://opensource.org/licenses/MIT", "keywords": "android, file-transfer, huawei, jetpack-compose, kotlin, p2p, wear-engine, wearengine", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_01.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../companion-apps/">Phone companion apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_01.png" alt="Wear Engine Mobile To Watch screenshot" loading="eager" decoding="async"></span><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_02.png" alt="Wear Engine Mobile To Watch screenshot" loading="lazy" decoding="async"></span><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_03.png" alt="Wear Engine Mobile To Watch screenshot" loading="lazy" decoding="async"></span><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_04.png" alt="Wear Engine Mobile To Watch screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Wear Engine Mobile To Watch</h1>
+      <p class="lead">Android Wear Engine sample in Kotlin and Jetpack Compose for Huawei watch messaging, file transfer, device discovery and peer-app reachability checks.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf other">Android / iOS phone</i></dd></div><div><dt>Language</dt><dd>Kotlin / Swift</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch.git"><code>git clone https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch.git</code><span>Copy</span></button></div>
+      
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aandroid&type=repositories">android</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afile-transfer&type=repositories">file-transfer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei&type=repositories">huawei</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajetpack-compose&type=repositories">jetpack-compose</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Akotlin&type=repositories">kotlin</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ap2p&type=repositories">p2p</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awear-engine&type=repositories">wear-engine</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearengine&type=repositories">wearengine</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>Android P2P Communication Demo using Huawei Wear Engine SDK
+Secure peer-to-peer communication between Android devices and Huawei wearables.
+Demonstrates message transmission, file transfer, and device management using Wear Engine SDK.</p>
+<h1>Preview</h1>
+<table>
+<thead>
+<tr>
+<th><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_01.png" loading="lazy" alt="image_1" /></th>
+<th><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_02.png" loading="lazy" alt="image_2" /></th>
+<th><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_03.png" loading="lazy" alt="image_3" /></th>
+<th><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-mobile-to-watch/main/screenshots/preview_04.png" loading="lazy" alt="image_4" /></th>
+</tr>
+</thead>
+</table>
+<h1>Use Cases</h1>
+<ul>
+<li>Send secure messages between phone and watch</li>
+<li>Transfer files to wearable devices</li>
+<li>Verify if a package is installed on the target device using ping</li>
+<li>Automatic device discovery for paired wearables</li>
+<li>Permission management for wearable operations</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li>Languages: Kotlin</li>
+<li>Frameworks: Jetpack Compose, Wear Engine SDK, Huawei Wear Engine Services</li>
+<li>Tools: Android Studio,Gradle, Huawei AppGallery Connect</li>
+</ul>
+<h2>Required Permissions and Configs</h2>
+<p><code>android.permission.READ_EXTERNAL_STORAGE</code>
+<code>com.huawei.wearengine.permission.DEVICE_MANAGER</code></p>
+<p><strong>P2P Communication Setup:</strong></p>
+<ul>
+<li><code>p2pClient.setPeerPkgName(&quot;&quot;)</code> // Set peer package name
+// Set peer fingerprint (For Smart Next Watch(like watch5) use appID, for <a href="https://developer.huawei.com/consumer/en/doc/connectivity-guides/signature-0000001053969657">lite(like gt/fit/d/ultimate series)/smart wearable(watch4/3)</a>)</li>
+<li><code>p2pClient.setPeerFingerPrint(&quot;&quot;)</code> Set peer fingerprint</li>
+</ul>
+<p>Documentation Link:</p>
+<ul>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/applying-wearengine-0000001050777982">Applying for the Wear Engine Service</a></li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/integrating-phone-sdk-0000001051137958">Wear Engine SDK</a></li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/version-change-history-0000001086350238">Version Change History</a></li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-guides/phone-dev-0000001086797354">Android Phone App Development</a></li>
+</ul>
+<h2>Key Components</h2>
+<p>P2pManager</p>
+<ul>
+<li>Handles message sending/receiving using Wear Engine P2P client</li>
+<li>Manages peer package fingerprint verification</li>
+<li>Implements ping functionality for connection testing</li>
+<li>Registers message receivers for bidirectional communication</li>
+<li>The file is saved in <code>/data/data/{your app package}/files/WearEngine</code>.</li>
+</ul>
+<p>DeviceManager</p>
+<ul>
+<li>Discovers and lists bonded Huawei wearable devices</li>
+<li>Retrieves device information (name, capabilities, connection status)</li>
+<li>Manages device selection for communication</li>
+</ul>
+<p>AuthManager</p>
+<ul>
+<li>Handles <code>DEVICE_MANAGER</code> permission requests</li>
+<li>Validates required permissions for wearable access</li>
+<li>Provides permission status callbacks</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>├───java
+│   └───com
+│       └───hmosdemos
+│           └───wearable
+│               └───wearengineandroidwatchfilemessagesender
+│                   │   MainActivity.kt
+│                   │
+│                   ├───data
+│                   │   └───models
+│                   │           DeviceState.kt
+│                   │           FileState.kt
+│                   │           MessageState.kt
+│                   │
+│                   ├───domain
+│                   │   └───models
+│                   │           UiState.kt
+│                   │
+│                   ├───managers
+│                   │       AuthManager.kt
+│                   │       DeviceManager.kt
+│                   │       P2pManager.kt
+│                   │
+│                   ├───ui
+│                   │   │   WearEngineApp.kt
+│                   │   │
+│                   │   ├───screens
+│                   │   │   │   MessageFileSendScreen.kt
+│                   │   │   │
+│                   │   │   └───components
+│                   │   │           LogCard.kt
+│                   │   │           ReceiveMessageCard.kt
+│                   │   │           SelectDeviceCard.kt
+│                   │   │           SendFileCard.kt
+│                   │   │           SendMessageCard.kt
+│                   │   │
+│                   │   └───theme
+│                   │           Color.kt
+│                   │           Theme.kt
+│                   │           Type.kt
+│                   │
+│                   └───viewmodels
+│                           MainViewModel.kt
+│                           MainViewModelFactory.kt
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Android Phones</li>
+<li>HMS/GMS Huawei Phones</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/applying-wearengine-0000001050777982">Applying for the Wear Engine Service</a></li>
+<li>Huawei Health App need to be installed on Phone</li>
+<li><a href="https://developer.huawei.com/consumer/en/doc/connectivity-Guides/integrating-phone-sdk-0000001051137958">Wear Engine SDK</a></li>
+<li>Paired Huawei wearable</li>
+<li>Device Manager permissions</li>
+<li>Configured peer fingerprints (SportWatch/Lite Wearable or smart wearable)</li>
+</ul>
+<h1>LICENSE</h1>
+<p>[Mobile to Watch] WearEngine Message &amp; File Send/Receiver is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/wear-engine-mobile-to-watch/blob/main/LICENSE">license</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/moveo-mobile/" data-platform="other" data-search="moveo mobile moveo-mobile android companion for moveo using huawei wear engine for discovery, connection monitoring and watch-to-phone health-data exchange. android health-data huawei jetpack-compose kotlin p2p wear-engine wearengine "><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/moveo-mobile/main/screenshots/img1.jpg" alt="Moveo Mobile screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Moveo Mobile</strong><span class="desc">Android companion for Moveo using Huawei Wear Engine for discovery, connection monitoring and watch-to-phone health-data exchange.</span><span class="meta"><i class="pf other">Android / iOS phone</i></span></span></a><a class="card" href="../../projects/wear-engine-ios-to-watch-file-message/" data-platform="other" data-search="wear engine ios to watch file message wear-engine-ios-to-watch-file-message swiftui sample for huawei wear engine on ios with watch messaging, device discovery and app reachability/version checks. huawei ios messaging p2p swift swiftui wear-engine wearengine "><span class="screen rect other "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/wear-engine-ios-to-watch-file-message/main/screenshots/preview_01.png" alt="Wear Engine iOS To Watch File Message screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Wear Engine iOS To Watch File Message</strong><span class="desc">SwiftUI sample for Huawei Wear Engine on iOS with watch messaging, device discovery and app reachability/version checks.</span><span class="meta"><i class="pf other">Android / iOS phone</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

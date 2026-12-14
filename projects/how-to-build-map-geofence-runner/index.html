@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Map Geofence Runner: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Location-aware running codelab for HarmonyOS watches using Map Kit nearby-place search and routing with Location Kit background geofence triggers."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-map-geofence-runner/"><meta property="og:title" content="How To Build Map Geofence Runner: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Location-aware running codelab for HarmonyOS watches using Map Kit nearby-place search and routing with Location Kit background geofence triggers."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-map-geofence-runner/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Map Geofence Runner", "description": "Location-aware running codelab for HarmonyOS watches using Map Kit nearby-place search and routing with Location Kit background geofence triggers.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-map-geofence-runner", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, geofencing, harmonyos, harmonyos-next, huawei-watch, location-kit, map-kit, running, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/1.png" alt="How To Build Map Geofence Runner screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/2.png" alt="How To Build Map Geofence Runner screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Map Geofence Runner</h1>
+      <p class="lead">Location-aware running codelab for HarmonyOS watches using Map Kit nearby-place search and routing with Location Kit background geofence triggers.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK (API 12+)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-map-geofence-runner">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-map-geofence-runner.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-map-geofence-runner.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/crypto-architecture-kit/">Crypto Architecture Kit</a><a href="../../kits/location-kit/">Location Kit</a><a href="../../kits/map-kit/">Map Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ageofencing&type=repositories">geofencing</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alocation-kit&type=repositories">location-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amap-kit&type=repositories">map-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arunning&type=repositories">running</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><strong>How To Build Map Geofence Runner</strong> is a HarmonyOS wearable codelab that builds a location-aware running coach: it uses <strong>MapKit</strong> to discover nearby running destinations and plan routes, and <strong>LocationKit</strong> to auto-manage workout tracking through background geofence triggers.</p>
+<p>This codelab is <strong>FULL CLOSE</strong> on two Kits only — <strong>MapKit</strong> and <strong>LocationKit</strong> — no other Kit is used for the feature logic.</p>
+<p><code>What You'll Learn</code></p>
+<ul>
+<li>Search nearby POIs (parks, gyms, trails) with MapKit's <code>site.nearbySearch</code>, scoped by POI category (<code>PoiType</code>).</li>
+<li>Resolve the current administrative region (city code / admin division code) via <code>site.reverseGeocode</code>, and gate route requests behind a Countries/Regions Supported for Route Planning check.</li>
+<li>Plan a running route with <code>navi.getWalkingRoutes</code> and render it as a polyline overlay.</li>
+<li>Render a running-frequency heat map with <code>MassPointOverlayCallback</code> / <code>addMassPointOverlay</code>.</li>
+<li>Register a geofence around a POI and react to enter/exit transitions <strong>in the background</strong> with a <code>FenceExtensionContext</code>-based <code>FenceExtensionAbility</code>, auto-starting/stopping workout tracking.</li>
+<li>Share session state between the foreground UI and the background geofence extension ability via <code>AppStorage</code>.</li>
+<li>Request location permissions immediately on launch (<code>SplashScreen</code>) instead of gating it behind other UI.</li>
+<li>Lay out a HarmonyOS wearable UI for a <strong>round</strong> display using <code>Swiper</code> + <code>ArcList</code>/<code>ArcListItem</code> instead of a vertical split, so content isn't clipped near the circular bezel's poles.</li>
+</ul>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/1.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-geofence-runner/main/screenshots/2.png" loading="lazy" >
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Discover running destinations:</strong> Find nearby parks, gyms, and trails as candidate running destinations, filtered by POI category.</li>
+<li><strong>Region-aware map data:</strong> Resolve the current city/administrative region so map data and local running notices can be scoped correctly.</li>
+<li><strong>Travel-safe route planning:</strong> Check route-planning coverage for the current country/region before requesting a route, so international travel doesn't hit a confusing failure.</li>
+<li><strong>Visualize running habits:</strong> Show a heat map of historical running frequency across routes.</li>
+<li><strong>Hands-free workout automation:</strong> Auto-start workout tracking when entering a registered running destination's geofence, and auto-stop on exit — even while the app is backgrounded.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK (API 12+)</li>
+<li><strong>Tools</strong>: DevEco Studio 5.0+</li>
+<li><strong>Libraries</strong>:</li>
+<li><code>@kit.MapKit</code> (<code>MapComponent</code>, <code>map</code>, <code>mapCommon</code>, <code>site</code>, <code>navi</code>) — map rendering, POI search, reverse geocoding, route planning, mass-point overlays.</li>
+<li><code>@kit.LocationKit</code> (<code>geoLocationManager</code>, <code>FenceExtensionAbility</code>, <code>FenceExtensionContext</code>) — current location, geofence registration, background geofence transitions.</li>
+<li><code>@kit.AbilityKit</code> (<code>abilityAccessCtrl</code>, <code>bundleManager</code>, <code>common</code>) — runtime permission requests.</li>
+<li><code>@kit.ArkUI</code> (<code>ArcList</code>, <code>ArcListItem</code>, <code>Swiper</code>, <code>router</code>, <code>LoadingProgress</code>) — round-screen-safe layout and page navigation.</li>
+<li><code>@kit.BasicServicesKit</code> (<code>BusinessError</code>) — typed error handling for MapKit/LocationKit calls.</li>
+</ul>
+<h2>Implementation Notes</h2>
+<ul>
+<li><strong>Round-screen layout:</strong> a round display clips content based on distance from the center in both X and Y — a vertical split (map on top, controls on bottom) pushes content toward the poles, where it gets clipped into a sliver. This codelab instead uses a <code>Swiper</code> with two full-bleed pages (map, then an <code>ArcList</code> results/status page); <code>ArcList</code> insets each row based on its distance from the pole automatically.</li>
+<li><strong>Permissions on first open:</strong> <code>SplashScreen</code> requests location permissions in <code>aboutToAppear()</code>, before the map or any location-dependent flow mounts, and only then navigates to the main page.</li>
+<li><strong>Cross-ability session state:</strong> <code>WorkoutSessionState</code> and <code>GeofenceRegistry</code> are backed by <code>AppStorage</code> rather than a plain in-memory singleton, so a geofence transition delivered to <code>GeofenceRunCoachExtensionAbility</code> in the background stays in sync with whatever the foreground <code>MapRunnerView</code> shows.</li>
+<li><strong>No dedicated &quot;running&quot; route mode:</strong> MapKit only exposes driving/walking/cycling/transit route planning, so walking mode (<code>navi.getWalkingRoutes</code>) is used for run routes.</li>
+<li><strong>Assumptions to verify against the live SDK/docs before shipping:</strong></li>
+<li><code>PoiType</code> category codes in <code>common/types.ets</code> are representative placeholders (MapKit doesn't expose a real <code>PoiType</code> enum — only <code>poiTypes?: Array&lt;string&gt;</code> consuming an external Huawei classification table). A keyword-search fallback is included so results stay useful either way.</li>
+<li>The Countries/Regions Supported for Route Planning list in <code>MapReferenceUtil</code> is a curated subset, not an SDK-provided table; it's paired with a runtime fallback that catches MapKit's own cross-region <code>BusinessError</code> (<code>1002602002</code>).</li>
+<li>The <code>&quot;fence&quot;</code> <code>module.json5</code> extensionAbility type string is inferred from the <code>ExtensionAbilityType.FENCE</code> enum naming convention (no local sample project declares one to verify directly against).</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/ets/
+├── entryability/
+│   └── EntryAbility.ets              # Loads SplashScreen as the first page
+├── entrybackupability/
+│   └── EntryBackupAbility.ets
+├── geofenceextability/
+│   └── GeofenceRunCoachExtensionAbility.ets   # FenceExtensionContext-backed background geofence handler
+├── common/
+│   ├── types.ets                     # RunPoi, PoiType, AdminRegion, WorkoutStatus, etc.
+│   └── MapReferenceUtil.ets          # Appendixes: city/admin codes, supported route-planning regions, coordinate helper
+├── services/
+│   ├── LocationService.ets           # Current device location
+│   ├── PoiService.ets                # POI search filtered by PoiType
+│   ├── RouteService.ets              # Region-gated walking-route planning
+│   ├── HeatmapService.ets            # Mock run history + MassPointOverlayCallback rendering
+│   ├── GeofenceService.ets           # Geofence registration/removal
+│   └── PermissionService.ets         # Location permission check/request
+├── model/
+│   ├── WorkoutSessionState.ets       # AppStorage-backed workout session (shared across abilities)
+│   └── GeofenceRegistry.ets          # geofenceId -&gt; POI name lookup (AppStorage-backed)
+├── components/
+│   ├── MapRunnerView.ets             # Main Swiper: map page + ArcList results/status page
+│   └── PoiListPanel.ets              # ArcListItem rows for discovered POIs
+└── pages/
+    ├── SplashScreen.ets              # First screen: requests permissions, then navigates on
+    └── Index.ets                     # Hosts MapRunnerView
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5 (HarmonyOS, round display)</li>
+<li>DevEco Studio Simulator</li>
+</ul>
+<p>This codelab targets a round wearable display (466×466) and has not yet been verified against a rectangular wearable form factor.</p>
+<h2>Known Limitations</h2>
+<ul>
+<li>No signing configuration is set up yet, so the app has been verified to compile (<code>hvigorw assembleHap</code>) but has not been deployed to a device or emulator for on-screen verification.</li>
+<li>Heat map and route history use local mock data; there is no backend/cloud sync.</li>
+</ul>
+<h1>License</h1>
+<p>This project is distributed under the terms of the <strong>MIT License</strong>.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-map-geofence-runner/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-ability-start/" data-platform="watch" data-search="how to build ability start how-to-build-ability-start ability kit launch and deep-link routing sample for harmonyos watches, using mock target abilities to demonstrate launch options and returned results. ability-kit arkts arkui codelab deep-linking deveco-studio harmonyos harmonyos-next huawei-watch navigation smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png" alt="How To Build Ability Start screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Ability Start</strong><span class="desc">Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-advanced-map-overlays/" data-platform="watch" data-search="how to build advanced map overlays how-to-build-advanced-map-overlays advanced map kit overlays for harmonyos watches with custom arcs, animated route traces, dynamic markers and map interaction events. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch map-kit map-overlays maps route-animation smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-advanced-map-overlays/main/screenshots/i1.png" alt="How To Build Advanced Map Overlays screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Advanced Map Overlays</strong><span class="desc">Advanced Map Kit overlays for HarmonyOS watches with custom arcs, animated route traces, dynamic markers and map interaction events.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-coordinate-toolkit/" data-platform="watch" data-search="how to build coordinate toolkit how-to-build-coordinate-toolkit offline coordinate conversion sample for harmonyos watches using synchronous and asynchronous wgs84-to-gcj02 conversion and distance calculations. arkts arkui codelab coordinates deveco-studio gcj02 harmonyos harmonyos-next huawei-watch map-kit smartwatch wearable wgs84 abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-coordinate-toolkit/main/screenshots/1.png" alt="How To Build Coordinate Toolkit screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Coordinate Toolkit</strong><span class="desc">Offline coordinate conversion sample for HarmonyOS watches using synchronous and asynchronous WGS84-to-GCJ02 conversion and distance calculations.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-custom-tile-layers/" data-platform="watch" data-search="how to build custom tile layers how-to-build-custom-tile-layers custom map-layer sample for harmonyos watches using map kit tileoverlay, geographic overlays and touch/digital crown navigation with mvvm. arkts arkui codelab deveco-studio digital-crown harmonyos harmonyos-next huawei-watch map-kit map-overlays map-tiles smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-tile-layers/main/screenshots/ss1.png" alt="How To Build Custom Tile Layers screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Custom Tile Layers</strong><span class="desc">Custom map-layer sample for HarmonyOS watches using Map Kit TileOverlay, geographic overlays and touch/digital crown navigation with MVVM.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Pin QR: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="PIN-to-QR generator for Huawei SportWatch devices with four-digit entry, masked input feedback and immediate QR rendering."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-pin-qr/"><meta property="og:title" content="How To Pin QR: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="PIN-to-QR generator for Huawei SportWatch devices with four-digit entry, masked input feedback and immediate QR rendering."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-pin-qr/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Pin QR", "description": "PIN-to-QR generator for Huawei SportWatch devices with four-digit entry, masked input feedback and immediate QR rendering.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-pin-qr", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "codelab, deveco-studio, harmonyos, huawei-watch, javascript, lite-wearable, pin-input, qr-code, sportwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_1.png" alt="How To Pin QR screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_2.png" alt="How To Pin QR screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Pin QR</h1>
+      <p class="lead">PIN-to-QR generator for Huawei SportWatch devices with four-digit entry, masked input feedback and immediate QR rendering.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-pin-qr">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-pin-qr.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-pin-qr.git</code><span>Copy</span></button></div>
+      
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Apin-input&type=repositories">pin-input</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aqr-code&type=repositories">qr-code</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A lightweight PIN-to-QR generator app made for HarmonyOS wearables.</p>
+<p>You type a 4-digit PIN → the app instantly renders a scannable QR code.<br />
+Designed for ultra-fast short codes (pairing tokens / door pins / POS quick-auth).</p>
+<h1>Preview</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_1.png" loading="lazy" alt="Keypad Screen" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/main/screenshots/output_2.png" loading="lazy" alt="QR Display" />
+</p>
+<h1>Use Cases</h1>
+<ul>
+<li>Quickly convert short 4-digit PINs into QR codes for pairing or quick authentication.</li>
+<li>Standalone functionality without dependency on external devices.</li>
+<li>Optimized for minimal interaction and fast workflow on touch-based HarmonyOS screens.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack (Languages, Frameworks, Tools, Libraries, 3rd Party)</h2>
+<ul>
+<li><strong>Languages</strong>: HML, CSS, JavaScript</li>
+<li><strong>Frameworks/Tools</strong>: HarmonyOS SportWatch (JS), DevEco Studio</li>
+<li><strong>3rd Party</strong>: Built-in <code>&lt;qrcode&gt;</code> component for QR rendering</li>
+</ul>
+<h2>Required Permissions</h2>
+<p>No runtime permissions are required for basic QR generation. For added features like haptics or sounds, declare corresponding capabilities.</p>
+<h2>Diagrams - Process</h2>
+<pre><code class="language-sequence">User-&gt;PinQR App: Input PIN (0-9)
+PinQR App-&gt;QR Component: Generate QR if PIN = 4 digits
+User-&gt;App: View and scan QR
+</code></pre>
+<h1>Tech Stack</h1>
+<ul>
+<li>HML (Hypertext Markup Language)</li>
+<li>CSS (Cascading Style Sheets)</li>
+<li>JavaScript (Logic and QR binding)</li>
+<li>HarmonyOS APIs for wearable devices</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code class="language-text">entry/src/main/pages/
+  ├── Index.hml        # User interface for PIN input and display
+  ├── Index.css        # Styling for app components
+  └── Index.js         # Logic for keypad functionality and QR generation
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>DevEco Studio Simulator (for testing and debugging)</li>
+</ul>
+<h1>Technical Constraints</h1>
+<ul>
+<li>
+<p>Platform Scope</p>
+<ul>
+<li>Specifically built for HarmonyOS SportWatch JS pages; not compatible with ArkTS. Features beyond Lite JS are excluded from this scope.</li>
+</ul>
+</li>
+<li>
+<p>Input Validation</p>
+<ul>
+<li>Only accepts 4-digit PINs to generate QR codes. Longer or invalid inputs are not supported.</li>
+</ul>
+</li>
+<li>
+<p>Security and Privacy</p>
+<ul>
+<li>PIN entry is masked, but the generated QR encodes the PIN in raw form. Avoid using for sensitive or long-term secrets.</li>
+</ul>
+</li>
+<li>
+<p>Offline Functionality</p>
+<ul>
+<li>Fully functional without network connectivity. No cloud sync or external storage required.</li>
+</ul>
+</li>
+<li>
+<p>Performance</p>
+<ul>
+<li>Optimized for QR generation on lightweight wearable hardware. Avoid excessive dynamic updates or animations.</li>
+</ul>
+</li>
+<li>
+<p>Localization</p>
+<ul>
+<li>Strings are shown in English. Replace hardcoded strings with resources for translated versions.</li>
+</ul>
+</li>
+<li>
+<p>Permissions</p>
+<ul>
+<li>Basic functionality runs without special runtime permissions. Optional features like haptics require corresponding capability declarations.</li>
+</ul>
+</li>
+<li>
+<p>Form Factor</p>
+<ul>
+<li>Designed for round screens on small wearables. Test on other form factors to ensure proper layout.</li>
+</ul>
+</li>
+</ul>
+<h1>License (MIT)</h1>
+<p>PinQR is distributed under the terms of the MIT License.<br />
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-pin-qr/blob/main/LICENSE">LICENSE</a> file for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-how-to-blink-flash/" data-platform="sport" data-search="how to blink flash sportwatch-how-to-blink-flash screen flashlight and blinking-light sample for huawei sportwatch devices using display brightness controls. brightness codelab deveco-studio flashlight harmonyos huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-blink-flash/main/screenshots/ss_1.png" alt="How To Blink Flash screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Blink Flash</strong><span class="desc">Screen flashlight and blinking-light sample for Huawei SportWatch devices using display brightness controls.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-build-scrollable-dynamic-text/" data-platform="sport" data-search="how to build scrollable dynamic text sportwatch-how-to-build-scrollable-dynamic-text scrollable dynamic-text codelab for huawei sportwatch devices with word-based wrapping adapted to device width and font size. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable responsive-layout scrolling sportwatch text-layout wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-build-scrollable-dynamic-text/main/screenshots/1.png" alt="How To Build Scrollable Dynamic Text screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Scrollable Dynamic Text</strong><span class="desc">Scrollable dynamic-text codelab for Huawei SportWatch devices with word-based wrapping adapted to device width and font size.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-marquee/" data-platform="sport" data-search="how to create marquee sportwatch-how-to-create-marquee marquee text codelab for huawei sportwatch devices with selectable messages and adjustable scrolling speed. animation codelab deveco-studio harmonyos huawei-watch javascript lite-wearable marquee sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-marquee/main/screenshots/marqueeoutput.png" alt="How To Create Marquee screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Marquee</strong><span class="desc">Marquee text codelab for Huawei SportWatch devices with selectable messages and adjustable scrolling speed.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-selection-button/" data-platform="sport" data-search="how to create selection button sportwatch-how-to-create-selection-button two-option selection button component sample for huawei sportwatch devices using hml and javascript. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable segmented-control sportwatch ui-components wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-selection-button/main/screenshots/1.png" alt="How To Create Selection Button screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Selection Button</strong><span class="desc">Two-option selection button component sample for Huawei SportWatch devices using HML and JavaScript.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

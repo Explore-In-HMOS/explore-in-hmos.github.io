@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flutter HealthKit: Cross Platform sample (Flutter / React Native) | Explore in HarmonyOS</title><meta name="description" content="Flutter client for Huawei Health Kit REST APIs with OAuth2, token refresh, data collectors and health-record I/O using Riverpod and Dio."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/flutter-healthkit/"><meta property="og:title" content="Flutter HealthKit: Cross Platform sample (Flutter / React Native) | Explore in HarmonyOS"><meta property="og:description" content="Flutter client for Huawei Health Kit REST APIs with OAuth2, token refresh, data collectors and health-record I/O using Riverpod and Dio."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/flutter-healthkit/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Flutter HealthKit", "description": "Flutter client for Huawei Health Kit REST APIs with OAuth2, token refresh, data collectors and health-record I/O using Riverpod and Dio.", "codeRepository": "https://github.com/Explore-In-HMOS/flutter-healthkit", "programmingLanguage": "Flutter / React Native", "license": "https://opensource.org/licenses/MIT", "keywords": "dart, dio, flutter, health-kit, huawei, oauth2, rest-api, riverpod", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../cross-platform/">Cross-platform apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen rect other empty " aria-hidden="true"><b>F</b></span></div>
+    <div class="p-info">
+      <h1>Flutter HealthKit</h1>
+      <p class="lead">Flutter client for Huawei Health Kit REST APIs with OAuth2, token refresh, data collectors and health-record I/O using Riverpod and Dio.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf other">Cross Platform</i></dd></div><div><dt>Language</dt><dd>Flutter / React Native</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/flutter-healthkit">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/flutter-healthkit.git"><code>git clone https://github.com/Explore-In-HMOS/flutter-healthkit.git</code><span>Copy</span></button></div>
+      
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Adart&type=repositories">dart</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adio&type=repositories">dio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aflutter&type=repositories">flutter</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahealth-kit&type=repositories">health-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei&type=repositories">huawei</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aoauth2&type=repositories">oauth2</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arest-api&type=repositories">rest-api</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ariverpod&type=repositories">riverpod</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A Flutter client for the <strong>Huawei Health Kit REST API</strong> — OAuth2 login, data collector management, and reading/writing health records and continuous samples.</p>
+<p>This project is primarily a reference implementation: a real-world example of integrating a third-party health platform API into a Flutter app, including the rough edges (OAuth via WebView, token refresh, nanosecond timestamps, two different &quot;read data&quot; endpoints) that API docs tend to gloss over.</p>
+<h2>Features</h2>
+<ul>
+<li>OAuth2 login against Huawei's Health Kit, via an in-app WebView</li>
+<li>Automatic access-token refresh on 401, with retry</li>
+<li>List, create, update, and delete <strong>data collectors</strong> (the core entity every health record/sample belongs to)</li>
+<li>Insert structured health records (e.g. sleep sessions) and upload continuous sample data (e.g. steps)</li>
+<li>View a collector's recorded data, automatically routed to the correct read endpoint for its data type</li>
+<li>Typed API error surfacing (real server error messages, not generic failures)</li>
+</ul>
+<h2>Architecture</h2>
+<p>The codebase is split into two layers:</p>
+<ul>
+<li><strong><code>lib/core</code></strong> — everything that isn't tied to a specific feature: network models, the two API services (<code>AuthService</code>, <code>HealthKitService</code>), environment configuration, navigation, theming, and domain-wide constants/models.</li>
+<li><strong><code>lib/feature</code></strong> — UI and feature-specific state, organized by feature (<code>health</code>, <code>home</code>, <code>login</code>, <code>splash</code>).</li>
+</ul>
+<h3>State management: Riverpod</h3>
+<p>All state is managed with <a href="https://riverpod.dev"><code>flutter_riverpod</code></a>, using <code>AsyncNotifier</code>/<code>AsyncNotifierProvider</code> throughout — no <code>StateNotifier</code>, no raw <code>Provider</code> for mutable state, no <code>setState</code> outside of local form UI state.</p>
+<p>A few patterns recur across the notifiers:</p>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Where</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain <code>AsyncNotifierProvider</code></td>
+<td><code>dataCollectorsNotifierProvider</code></td>
+<td>Caches the collector list app-wide; <code>addOrUpdate</code>/<code>remove</code> mutate the cache in place after a write, instead of refetching.</td>
+</tr>
+<tr>
+<td><code>AsyncNotifierProvider.family</code></td>
+<td><code>dataCollectorDetailNotifierProvider(collectorId)</code></td>
+<td>One independent async state per collector, keyed by ID.</td>
+</tr>
+<tr>
+<td><code>AutoDisposeAsyncNotifierProvider</code></td>
+<td><code>createDataCollectorNotifierProvider</code>, <code>insertHealthRecordsNotifierProvider</code>, etc.</td>
+<td>One-shot write operations tied to a form's lifetime — state is thrown away once the sheet closes.</td>
+</tr>
+<tr>
+<td><code>AsyncValue.guard</code> + a typed exception</td>
+<td>every notifier's write path</td>
+<td><code>HealthKitApiException</code> carries the API's real error message into <code>AsyncError</code>, so the UI can show it directly instead of a generic &quot;something went wrong&quot;.</td>
+</tr>
+</tbody>
+</table>
+<p>Cache invalidation is deliberately <strong>not</strong> done on logout — invalidating a still-watched provider mid-token-clear races the token removal and can cache an empty result. Instead, <code>dataCollectorsNotifierProvider</code> is invalidated right after a <strong>successful login</strong>, when a valid token is guaranteed to exist.</p>
+<h3>Services</h3>
+<p>Two services live in <code>lib/core/network/service.dart</code>, each owning its own <code>Dio</code> instance and its own auth interceptor (a shared instance would only refresh tokens for whichever service was wired up first):</p>
+<ul>
+<li><strong><code>AuthService</code></strong> — OAuth token exchange (<code>postOAuthToken</code>), silent refresh (<code>refreshAccessToken</code>), session check (<code>hasSession</code>), <code>logout</code>. Retries a request once after a successful refresh; a second 401 is treated as a dead session.</li>
+<li><strong><code>HealthKitService</code></strong> — everything under <code>/healthkit/v2</code>: <code>queryDataCollectors</code>, <code>createDataCollector</code>, <code>updateDataCollector</code>, <code>deleteDataCollector</code>, <code>insertHealthRecords</code>, <code>uploadSampleData</code>, <code>queryHealthRecords</code>, <code>querySampleSetsHistory</code>, <code>deleteHealthRecords</code>, <code>deleteSampleSet</code>. Failures throw <code>HealthKitApiException</code> (parsed from the API's <code>{&quot;error&quot;: {&quot;code&quot;, &quot;message&quot;}}</code> body) instead of returning <code>null</code> silently.</li>
+</ul>
+<p>Both are exposed to the widget tree via Riverpod providers in <code>lib/core/service/health_providers.dart</code>, so notifiers depend on the provider, not a concrete instance — tests can override <code>healthKitServiceProvider</code> with a fake.</p>
+<h3>Models</h3>
+<p>Two kinds of models live under <code>lib/core</code>, kept deliberately separate:</p>
+<ul>
+<li><strong><code>lib/core/network/model/</code></strong> — raw request/response shapes for the Huawei API, one file per endpoint family (<code>general_data_collector_*</code>, <code>sample_data_upload_*</code>, <code>health_records_query_*</code>, <code>sample_sets_history_*</code>). These mirror the wire format field-for-field.</li>
+<li><strong><code>lib/core/model/</code></strong> — domain-level types that don't belong to one specific request: <code>HealthDataType</code> (the small set of confirmed <code>dataTypeName</code> values) and <code>DetailRecordEntry</code> (a normalized shape the detail screen renders, regardless of which of the two read endpoints produced it).</li>
+</ul>
+<p>A quirk worth knowing before you extend this: Huawei's API returns timestamps as Unix epoch <strong>nanoseconds</strong>, not milliseconds. <code>lib/feature/health/util/nanoseconds.dart</code> converts to/from Dart's microsecond-precision <code>DateTime</code> — the conversion is lossless because every timestamp observed from the API lands on a millisecond boundary.</p>
+<p>It also splits &quot;give me this collector's data&quot; across two endpoints depending on the data type:</p>
+<ul>
+<li><code>dataTypeName</code> starting with <code>com.huawei.health.*</code> (e.g. sleep) → <code>GET /dataCollectors/{id}/healthRecords</code>, a plain date-range query.</li>
+<li>everything else (continuous samples like steps) → <code>GET /dataCollectors/{id}/sampleSets/history</code>, a <strong>cursor-based delta sync</strong> (<code>insertedSamplePoint</code>/<code>deletedSamplePoint</code>/<code>cursor</code>/<code>hasMoreData</code>), not a range query at all.</li>
+</ul>
+<p><code>DataCollectorDetailNotifier</code> picks the right one automatically and normalizes both into <code>DetailRecordEntry</code>, so the UI never needs to know which endpoint answered.</p>
+<h3>UI: atomic design</h3>
+<p><code>lib/feature/health/view/widgets/</code> follows <a href="https://bradfrost.com/blog/post/atomic-web-design/">atomic design</a>:</p>
+<pre><code>widgets/
+├── atoms/       # DateTimeField, ReadOnlyField, HealthFormSectionLabel, shared form validators
+├── molecules/   # DataTypeChipField, DataCollectorPickerField, ValueInputRow
+└── organisms/   # HealthFormSheet (the bottom-sheet scaffold every write form is built on)
+</code></pre>
+<p><code>ValueInputRow&lt;T&gt;</code> is the one worth calling out: it's a generic field-name/type/value row, parameterized over the value's &quot;kind&quot; enum, used identically by the insert-health-record form (<code>integer | long | string</code>) and the upload-sample-data form (<code>integer | float | string</code>) — before this it was two nearly-identical hand-rolled widgets.</p>
+<p>Page-specific composition (cards, info rows, layout for one particular screen) stays local to that screen's file rather than being promoted to a shared folder — only genuinely cross-cutting pieces live in <code>widgets/</code>.</p>
+<h2>Folder structure</h2>
+<pre><code>lib/
+├── main.dart                          # loads .env, wraps the app in ProviderScope
+├── core/
+│   ├── app_constants.dart             # typed accessors over .env values
+│   ├── constants/
+│   │   └── health_form_defaults.dart  # example/default values used to prefill dev forms
+│   ├── model/                         # domain models (HealthDataType, DetailRecordEntry)
+│   ├── navigation/                    # auto_route config + generated routes
+│   ├── network/
+│   │   ├── service.dart               # AuthService, HealthKitService, HealthKitApiException
+│   │   └── model/                     # raw API request/response models
+│   ├── service/
+│   │   └── health_providers.dart      # Riverpod providers wrapping the services
+│   └── theme.dart
+└── feature/
+    ├── health/
+    │   ├── notifier/                  # one AsyncNotifier per use case (see table above)
+    │   ├── util/nanoseconds.dart
+    │   └── view/
+    │       ├── *_sheet.dart           # create/update/insert/upload forms
+    │       ├── data_collector_detail_view.dart
+    │       ├── add_data_menu_sheet.dart
+    │       └── widgets/               # atoms / molecules / organisms
+    ├── home/view/home_view.dart       # data collector list, entry point after login
+    ├── login/view/                    # login screen + OAuth WebView
+    └── splash/view/splash_view.dart   # session check → home or login
+</code></pre>
+<h2>Setup</h2>
+<ol>
+<li>Install dependencies:<pre><code class="language-sh">flutter pub get
+</code></pre>
+</li>
+<li>Copy the environment template and fill in your own Huawei Health Kit credentials:<pre><code class="language-sh">cp .env.example .env
+</code></pre>
+<code>.env</code> is gitignored — never commit real credentials. See <code>.env.example</code> for the required keys (<code>CLIENT_ID</code>, <code>CLIENT_SECRET</code>, <code>AUTH_URL</code>, <code>TOKEN_URL</code>, <code>REDIRECT_URL</code>, <code>BASE_URL</code>, <code>WAF_COOKIE</code>).</li>
+<li>Run code generation for routing (needed whenever a <code>@RoutePage()</code> is added or changed):<pre><code class="language-sh">dart run build_runner build --delete-conflicting-outputs
+</code></pre>
+</li>
+<li>Run the app:<pre><code class="language-sh">flutter run
+</code></pre>
+</li>
+</ol>
+<h2>Tech stack</h2>
+<p>Flutter · <a href="https://riverpod.dev">Riverpod</a> (state management) · <a href="https://pub.dev/packages/auto_route">auto_route</a> (navigation/codegen) · <a href="https://pub.dev/packages/dio">Dio</a> (HTTP) · <a href="https://pub.dev/packages/flutter_secure_storage">flutter_secure_storage</a> (token storage) · <a href="https://pub.dev/packages/flutter_dotenv">flutter_dotenv</a> (environment config)</p>
+<h2>License</h2>
+<p>This app is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/flutter-healthkit/blob/main/LICENSE">LICENSE</a>. for more information.</p>
+</section>
+  
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Security Buttons: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="PasteButton codelab for HarmonyOS watches showing user-triggered temporary clipboard authorization, paste callbacks and security component styling."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-security-buttons/"><meta property="og:title" content="How To Build Security Buttons: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="PasteButton codelab for HarmonyOS watches showing user-triggered temporary clipboard authorization, paste callbacks and security component styling."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-security-buttons/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/1_watch_smart.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Security Buttons", "description": "PasteButton codelab for HarmonyOS watches showing user-triggered temporary clipboard authorization, paste callbacks and security component styling.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-security-buttons", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, clipboard, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, permissions, security-components, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/1_watch_smart.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/1_watch_smart.png" alt="How To Build Security Buttons screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/2_watch_smart.png" alt="How To Build Security Buttons screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/3_watch_smart.png" alt="How To Build Security Buttons screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/4_watch_smart.png" alt="How To Build Security Buttons screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Security Buttons</h1>
+      <p class="lead">PasteButton codelab for HarmonyOS watches showing user-triggered temporary clipboard authorization, paste callbacks and security component styling.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-security-buttons">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-security-buttons.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-security-buttons.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aclipboard&type=repositories">clipboard</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Apermissions&type=repositories">permissions</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asecurity-components&type=repositories">security-components</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>The <code>how-to-build-security-buttons-on-watch</code> codelab demonstrates how to use HarmonyOS security components on wearables.
+A watch-friendly ArkUI sample for <code>PasteButton</code> temporary pasteboard authorization and secure clipboard access.
+The app combines demo clipboard writing, secure paste callbacks, pasteboard text reading,
+security component styling attributes, light and dark resource colors, and compact Swiper pages with ArcList scrolling for round watch screens.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/1_watch_smart.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/2_watch_smart.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/3_watch_smart.png" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-security-buttons/main/screenshots/4_watch_smart.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Secure paste authorization</strong>: request temporary pasteboard access only after the user taps <code>PasteButton</code>.</li>
+<li><strong>Paste callback handling</strong>: process <code>PasteButtonOnClickResult</code> and optional <code>BusinessError</code> details from the callback.</li>
+<li><strong>Permission behavior logging</strong>: show that direct pasteboard permission can be denied while <code>PasteButton</code> still grants user-tap authorization.</li>
+<li><strong>Clipboard demo setup</strong>: write sample text to the system pasteboard so the watch demo can be tested quickly.</li>
+<li><strong>Primary paste flow</strong>: read primary text from <code>SystemPasteboard</code> after a successful security component authorization.</li>
+<li><strong>Security component styling</strong>: demonstrate icon size, layout direction, font attributes, colors, border, radius, padding, spacing, width, and height.</li>
+<li><strong>Button variants</strong>: show primary, icon-only, text-only, and bordered horizontal <code>PasteButton</code> styles validated on a real watch.</li>
+<li><strong>Test logging</strong>: mirror important permission, copy, paste, and error events to hilog and a compact in-app log page.</li>
+<li><strong>Resource-based UI</strong>: keep user-facing strings and color values in resource files for cleaner ArkTS and easier localization.</li>
+<li><strong>Round watch UI</strong>: use compact Swiper pages and ArcList scrolling on paste and log screens that fit wearable displays.</li>
+<li><strong>Test status</strong>: track permission, copy, paste, and disabled-state checks in a compact status page.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS / ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.BasicServicesKit</code> (PasteButton callback errors, pasteboard access)</li>
+<li><code>@kit.ArkUI</code> (PasteButton, ArcList, Swiper, Scroll, Button, TextInput, Text, Toggle, Column, Row, Stack)</li>
+<li><code>@kit.AbilityKit</code> (UIAbility, lifecycle)</li>
+<li><code>@kit.PerformanceAnalysisKit</code> (hilog)</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+|---ets/
+|   |---entryability/
+|   |   |---EntryAbility.ets          # Loads the main page and configures app color mode
+|   |---entrybackupability/
+|   |   |---EntryBackupAbility.ets
+|   |---pages/
+|       |---Index.ets                 # Compact Swiper UI, PasteButton callbacks, pasteboard binding, and logs
+|---resources/
+|   |---base/
+|   |   |---element/
+|   |   |   |---color.json            # Light theme colors used by the PasteButton sample
+|   |   |   |---float.json
+|   |   |   |---string.json           # UI labels, placeholders, and status messages
+|   |   |---media/
+|   |   |---profile/
+|   |---dark/
+|       |---element/
+|           |---color.json            # Dark theme colors used by the PasteButton sample
+|---module.json5                      # Wearable module configuration
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>Wearable devices with pasteboard and ArkUI security component support</li>
+<li><code>PasteButton</code> requires a foreground user tap to grant temporary pasteboard authorization</li>
+</ul>
+<h2>Work Conditions</h2>
+<ul>
+<li>The app must be in the foreground when testing <code>PasteButton</code>.</li>
+<li>The user must tap the <code>PasteButton</code>; pasteboard authorization is not granted by background code.</li>
+<li>The clipboard must contain primary text before the paste result can pass.</li>
+<li>The emulator or device must support ArkUI security components and pasteboard APIs.</li>
+<li>Direct <code>READ_PASTEBOARD</code> permission can be denied on the watch; the codelab validates the security component authorization path instead.</li>
+</ul>
+<h2>Manual Test Flow</h2>
+<ul>
+<li>Open <strong>Paste Lab</strong>, enter text, and tap <strong>Copy</strong>.</li>
+<li>Tap <strong>Paste</strong> below the copy control; the result field should show the copied text.</li>
+<li>Swipe to <strong>Button Styles</strong> and confirm the copied/pasted text is still visible.</li>
+<li>Tap the icon-only, text-only, and bordered variants; each should authorize and paste.</li>
+<li>Swipe to <strong>Test Status</strong> to confirm the test checkpoints.</li>
+<li>Swipe to <strong>Test Log</strong> to review permission, copy, paste, and failure events.</li>
+</ul>
+<h1>License</h1>
+<p>How to Build Security Buttons is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-security-buttons/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-add-rotating-verifier/" data-platform="watch" data-search="how to add rotating verifier how-to-add-rotating-verifier rotation-based verification ui sample for harmonyos watches, with an interactive dial, success feedback and navigation to the main screen. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch rotation smartwatch verification wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-add-rotating-verifier/main/screenshots/ss0clabop.png" alt="How To Add Rotating Verifier screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Add Rotating Verifier</strong><span class="desc">Rotation-based verification UI sample for HarmonyOS watches, with an interactive dial, success feedback and navigation to the main screen.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-apply-text-typography/" data-platform="watch" data-search="how to apply text typography how-to-apply-text-typography interactive arkui typography codelab for harmonyos watches, demonstrating text component font sizes, weights and styles with live previews. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch text typography wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-apply-text-typography/main/screenshots/2.png" alt="How To Apply Text Typography screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Apply Text Typography</strong><span class="desc">Interactive ArkUI typography codelab for HarmonyOS watches, demonstrating Text component font sizes, weights and styles with live previews.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-audit-accessibility-state/" data-platform="watch" data-search="how to audit accessibility state how-to-audit-accessibility-state accessibility kit sample for harmonyos watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow. accessibility accessibility-kit arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit accessibilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-audit-accessibility-state/main/screenshots/output1.png" alt="How To Audit Accessibility State screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Audit Accessibility State</strong><span class="desc">Accessibility Kit sample for HarmonyOS watches that inspects touch-guide state, accessibility modes and enabled extensions before a mock transit flow.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Accessibility Kit</span></span></a><a class="card" href="../../projects/how-to-build-3d-material-lighting/" data-platform="watch" data-search="how to build 3d material lighting how-to-build-3d-material-lighting arkgraphics3d codelab for harmonyos watches exploring pbr materials, lighting, texture sampling and hdr capability checks on a procedural watch dial. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch lighting pbr smartwatch wearable abilitykit arkgraphics2d arkgraphics3d arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-material-lighting/main/screenshots/1.png" alt="How To Build 3D Material Lighting screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Material Lighting</strong><span class="desc">ArkGraphics3D codelab for HarmonyOS watches exploring PBR materials, lighting, texture sampling and HDR capability checks on a procedural watch dial.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, ArkGraphics3D</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement And Customize QR Code: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="QR code codelab for Huawei SportWatch devices with on-device rendering, dynamic content and configurable code colors and sizes."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-implement-and-customize-qr-code/"><meta property="og:title" content="How To Implement And Customize QR Code: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="QR code codelab for Huawei SportWatch devices with on-device rendering, dynamic content and configurable code colors and sizes."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-implement-and-customize-qr-code/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement And Customize QR Code", "description": "QR code codelab for Huawei SportWatch devices with on-device rendering, dynamic content and configurable code colors and sizes.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "codelab, deveco-studio, harmonyos, huawei-watch, javascript, lite-wearable, qr-code, sportwatch, ui-components, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss1.png" alt="How To Implement And Customize QR Code screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss2.png" alt="How To Implement And Customize QR Code screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss3.png" alt="How To Implement And Customize QR Code screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement And Customize QR Code</h1>
+      <p class="lead">QR code codelab for Huawei SportWatch devices with on-device rendering, dynamic content and configurable code colors and sizes.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 5.0.0(12)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code.git</code><span>Copy</span></button></div>
+      
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aqr-code&type=repositories">qr-code</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aui-components&type=repositories">ui-components</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab demonstrates how to implement and customize QR Code functionality on Huawei SportWatch devices.
+You’ll learn how to create, display, and dynamically update QR codes directly on a smartwatch using the Huawei SportWatch framework.</p>
+<h1>Preview</h1>
+<div align="left">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss1.png" loading="lazy" />
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss2.png" loading="lazy" />
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/main/screenshots/sss3.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Generating QR codes on-device</li>
+<li>Changing QR code color and size dynamically</li>
+<li>Updating the content of QR codes (e.g., URLs, contact info, or app data)</li>
+<li>Efficiently rendering the QR code on the low-power, lightweight wearable platform</li>
+</ul>
+<h1>Tech Stack</h1>
+<p><strong>Languages</strong>: JavaScript (JS), HTML, CSS
+<strong>Frameworks</strong>: HarmonyOS SDK 5.0.0(12)<br />
+<strong>Tools</strong>: DevEco Studio 5.1.0</p>
+<h1>Directory Structure</h1>
+<pre><code>entry\src\main\js
+├───js
+│   └───MainAbility
+│       │   app.js
+│       │
+│       ├───i18n
+│       │       en-US.json
+│       │       zh-CN.json
+│       │
+│       └───pages
+│           └───index
+│                   index.css
+│                   index.hml
+│                   index.js
+│
+└───resources
+    ├───base
+    │   ├───element
+    │   │       string.json
+    │   │
+    │   └───media
+    │           icon.png
+    │           icon_small.png
+    │
+    └───rawfile
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Sport (Lite) Watch GT 4/5/6</li>
+<li>Huawei Sport (Lite) GT4/5 Pro</li>
+<li>Huawei Sport (Lite) Fit 3/4</li>
+<li>Huawei Sport (Lite) D2</li>
+<li>Huawei Sport (Lite) Ultimate</li>
+</ul>
+<h1>License</h1>
+<p><strong>QR Code Codelab</strong> is distributed under the terms of the <strong>MIT License</strong>.<br />
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-implement-and-customize-qr-code/blob/main/LICENSE">LICENSE</a> file for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-how-to-blink-flash/" data-platform="sport" data-search="how to blink flash sportwatch-how-to-blink-flash screen flashlight and blinking-light sample for huawei sportwatch devices using display brightness controls. brightness codelab deveco-studio flashlight harmonyos huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-blink-flash/main/screenshots/ss_1.png" alt="How To Blink Flash screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Blink Flash</strong><span class="desc">Screen flashlight and blinking-light sample for Huawei SportWatch devices using display brightness controls.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-build-scrollable-dynamic-text/" data-platform="sport" data-search="how to build scrollable dynamic text sportwatch-how-to-build-scrollable-dynamic-text scrollable dynamic-text codelab for huawei sportwatch devices with word-based wrapping adapted to device width and font size. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable responsive-layout scrolling sportwatch text-layout wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-build-scrollable-dynamic-text/main/screenshots/1.png" alt="How To Build Scrollable Dynamic Text screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Scrollable Dynamic Text</strong><span class="desc">Scrollable dynamic-text codelab for Huawei SportWatch devices with word-based wrapping adapted to device width and font size.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-marquee/" data-platform="sport" data-search="how to create marquee sportwatch-how-to-create-marquee marquee text codelab for huawei sportwatch devices with selectable messages and adjustable scrolling speed. animation codelab deveco-studio harmonyos huawei-watch javascript lite-wearable marquee sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-marquee/main/screenshots/marqueeoutput.png" alt="How To Create Marquee screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Marquee</strong><span class="desc">Marquee text codelab for Huawei SportWatch devices with selectable messages and adjustable scrolling speed.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-selection-button/" data-platform="sport" data-search="how to create selection button sportwatch-how-to-create-selection-button two-option selection button component sample for huawei sportwatch devices using hml and javascript. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable segmented-control sportwatch ui-components wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-selection-button/main/screenshots/1.png" alt="How To Create Selection Button screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Selection Button</strong><span class="desc">Two-option selection button component sample for Huawei SportWatch devices using HML and JavaScript.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

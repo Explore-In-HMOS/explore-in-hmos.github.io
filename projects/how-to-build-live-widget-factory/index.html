@@ -1,0 +1,182 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Live Widget Factory: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Form Kit weather widget demo for HarmonyOS watches using mock data, widget lifecycle callbacks, interactive live forms and a city-picker edit flow."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-live-widget-factory/"><meta property="og:title" content="How To Build Live Widget Factory: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Form Kit weather widget demo for HarmonyOS watches using mock data, widget lifecycle callbacks, interactive live forms and a city-picker edit flow."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-live-widget-factory/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Live Widget Factory", "description": "Form Kit weather widget demo for HarmonyOS watches using mock data, widget lifecycle callbacks, interactive live forms and a city-picker edit flow.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-live-widget-factory", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, form-kit, harmonyos, harmonyos-next, huawei-watch, lifecycle, smartwatch, wearable, weather, widgets", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss1.png" alt="How To Build Live Widget Factory screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss2.png" alt="How To Build Live Widget Factory screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss3.png" alt="How To Build Live Widget Factory screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss4.png" alt="How To Build Live Widget Factory screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Live Widget Factory</h1>
+      <p class="lead">Form Kit weather widget demo for HarmonyOS watches using mock data, widget lifecycle callbacks, interactive live forms and a city-picker edit flow.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK (API 20+)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-live-widget-factory">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-live-widget-factory.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-live-widget-factory.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/form-kit/">Form Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aform-kit&type=repositories">form-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alifecycle&type=repositories">lifecycle</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aweather&type=repositories">weather</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awidgets&type=repositories">widgets</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A wearable weather widget with full lifecycle management, live interactive overlay, and city-picker edit flow for HarmonyOS watches. The app displays real-time mock weather data via a static widget, supports an interactive live form overlay, and allows city selection through a two-level edit flow — all built with FormKit and ArkTS.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-live-widget-factory/main/screenshots/ss4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Widget Lifecycle Management</strong> — Handle the full widget lifecycle (<code>onAddForm</code>, <code>onUpdateForm</code>, <code>onFormEvent</code>, <code>onRemoveForm</code>) inside <code>EntryFormAbility</code>, persist widget instance IDs with <code>Preferences</code>, and push weather updates to all active instances via <code>formProvider.updateForm</code>.</li>
+<li><strong>Dimension-Aware Widget UI</strong> — Render different layouts based on the widget slot size: small slots (1×1, 1×2, 2×2) show temperature only; larger slots show the full city, temperature, condition, humidity, and last-updated time.</li>
+<li><strong>App → Widget Data Flow</strong> — Push city weather data from the main app to all widget instances simultaneously using <code>formProvider.updateForm</code> with <code>formBindingData.createFormBindingData</code>, keeping every watch face widget in sync.</li>
+<li><strong>Widget Edit Flow (Two Levels)</strong> — Handle the level-1 edit page inside <code>FormEditExtensionAbility</code> via <code>UIExtensionContentSession</code>, bridge communication to the page through <code>ExtensionEvent</code>, and launch the level-2 city picker via <code>FormEditExtensionContext.startSecondPage</code>.</li>
+<li><strong>Live Interactive Widget</strong> — Render an interactive overlay on the watch face using <code>LiveFormExtensionAbility</code> and <code>UIExtensionContentSession</code>, and navigate to the main app directly from the widget via <code>startAbilityByLiveForm</code>.</li>
+<li><strong>Widget Manager Integration</strong> — Open the system Widget Manager from within the app using <code>formProvider.openFormManager</code> so users can add the weather widget to their watch face without leaving the app.</li>
+<li><strong>postCardAction Router &amp; Message Events</strong> — Send <code>router</code> events from the widget body tap to launch <code>EntryAbility</code>, and send <code>message</code> events from the refresh button to trigger <code>onFormEvent</code> for a city data refresh.</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK (API 20+)</li>
+<li><strong>Tools</strong>: DevEco Studio 6.0+</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.FormKit</code></li>
+<li><code>@kit.AbilityKit</code></li>
+<li><code>@kit.ArkUI</code></li>
+<li><code>@kit.ArkData</code></li>
+<li><code>@kit.PerformanceAnalysisKit</code></li>
+<li><code>@kit.BasicServicesKit</code></li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.KEEP_BACKGROUND_RUNNING</code></li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>API Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>formProvider</strong></td>
+<td><code>formProvider.updateForm()</code></td>
+</tr>
+<tr>
+<td><strong>formProvider</strong></td>
+<td><code>formProvider.openFormManager()</code></td>
+</tr>
+<tr>
+<td><strong>formBindingData</strong></td>
+<td><code>formBindingData.createFormBindingData()</code></td>
+</tr>
+<tr>
+<td><strong>FormExtensionAbility</strong></td>
+<td><code>onAddForm()</code> / <code>onUpdateForm()</code> / <code>onFormEvent()</code> / <code>onRemoveForm()</code></td>
+</tr>
+<tr>
+<td><strong>FormExtensionAbility</strong></td>
+<td><code>onCastToNormalForm()</code> / <code>onChangeFormVisibility()</code> / <code>onAcquireFormState()</code></td>
+</tr>
+<tr>
+<td><strong>FormEditExtensionAbility</strong></td>
+<td><code>onSessionCreate()</code> / <code>onSessionDestroy()</code></td>
+</tr>
+<tr>
+<td><strong>FormEditExtensionContext</strong></td>
+<td><code>context.startSecondPage()</code></td>
+</tr>
+<tr>
+<td><strong>LiveFormExtensionAbility</strong></td>
+<td><code>onLiveFormCreate()</code> / <code>onLiveFormDestroy()</code></td>
+</tr>
+<tr>
+<td><strong>LiveFormExtensionContext</strong></td>
+<td><code>context.startAbilityByLiveForm()</code></td>
+</tr>
+<tr>
+<td><strong>UIExtensionContentSession</strong></td>
+<td><code>session.loadContent()</code> / <code>session.terminateSelf()</code></td>
+</tr>
+<tr>
+<td><strong>formInfo</strong></td>
+<td><code>FormParam.IDENTITY_KEY</code> / <code>FormParam.NAME_KEY</code> / <code>FormState.READY</code> / <code>Rect</code></td>
+</tr>
+<tr>
+<td><strong>UIAbility</strong></td>
+<td><code>onCreate()</code> / <code>onNewWant()</code> / <code>onWindowStageCreate()</code></td>
+</tr>
+<tr>
+<td><strong>preferences</strong></td>
+<td><code>getPreferencesSync()</code> / <code>putSync()</code> / <code>deleteSync()</code> / <code>flushSync()</code></td>
+</tr>
+<tr>
+<td><strong>postCardAction</strong></td>
+<td><code>action: 'router'</code> / <code>action: 'message'</code></td>
+</tr>
+<tr>
+<td><strong>AppStorage</strong></td>
+<td><code>AppStorage.setOrCreate()</code> / <code>AppStorage.get()</code></td>
+</tr>
+<tr>
+<td><strong>LocalStorage</strong></td>
+<td><code>storage.setOrCreate()</code> / <code>storage.get()</code></td>
+</tr>
+<tr>
+<td><strong>hilog</strong></td>
+<td><code>hilog.info()</code> / <code>hilog.error()</code></td>
+</tr>
+</tbody>
+</table>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── entryability/
+│   │   └── EntryAbility.ets                  // UIAbility entry point; handles widget router events
+│   ├── entrybackupability/
+│   │   └── EntryBackupAbility.ets             // Backup ability
+│   ├── entryformability/
+│   │   └── EntryFormAbility.ets              // Widget lifecycle: add, update, event, remove
+│   ├── entryformeditability/
+│   │   └── EntryFormEditAbility.ets          // Level-1 widget edit session handler
+│   ├── formeditsecpageability/
+│   │   └── FormEditSecPageAbility.ets        // Level-2 city picker UIAbility
+│   ├── liveformability/
+│   │   └── LiveFormExtAbility.ets            // Live interactive widget extension
+│   ├── model/
+│   │   ├── WeatherData.ets                   // Weather data interface, mock data, helpers
+│   │   └── ExtensionEvent.ets                // Bridge between FormEditAbility and Extension page
+│   ├── pages/
+│   │   ├── Index.ets                         // Main app UI: city selector and widget controls
+│   │   ├── CityPicker.ets                    // Level-2 city selection page
+│   │   └── Extension.ets                     // Level-1 widget edit page
+│   ├── util/
+│   │   └── WidgetIdPrefs.ets                 // Preferences wrapper for persisting widget formIds
+│   └── widget/
+│       └── pages/
+│           ├── WeatherCard.ets               // Static widget UI (dimension-aware)
+│           ├── LiveWeatherPage.ets           // Live widget interactive overlay
+│           └── WidgetCard.ets                // Default widget card
+└── resources/
+    └── base/
+        ├── element/
+        │   ├── color.json                    // All color token definitions
+        │   └── string.json                   // All string definitions
+        └── profile/
+            ├── form_config.json              // Widget configuration (dimensions, update policy)
+            └── main_pages.json               // Page routing
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Build Live Widget Factory</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-live-widget-factory/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-ability-trigger-skills/" data-platform="watch" data-search="how to build ability trigger skills how-to-build-ability-trigger-skills health reminder codelab for harmonyos watches chaining reminderagentmanager alarms, wantagent skill intents and deferred medication reminders. ability-kit arkts arkui background-tasks codelab deveco-studio harmonyos harmonyos-next huawei-watch intents reminders smartwatch wearable abilitykit arkui backgroundtaskskit basicserviceskit notificationkit performanceanalysiskit testkit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-trigger-skills/main/screenshots/ss1.png" alt="How To Build Ability Trigger Skills screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Ability Trigger Skills</strong><span class="desc">Health reminder codelab for HarmonyOS watches chaining reminderAgentManager alarms, WantAgent skill intents and deferred medication reminders.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Background Tasks Kit, Basic Services Kit, Notification Kit</span></span></a><a class="card" href="../../projects/how-to-build-background-task-scheduler/" data-platform="watch" data-search="how to build background task scheduler how-to-build-background-task-scheduler background weather synchronization sample for harmonyos watches using workschedulerextensionability, periodic work and locally cached preferences. arkdata arkts arkui background-tasks codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable weather work-scheduler abilitykit arkdata arkts arkui backgroundtaskskit networkkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-background-task-scheduler/main/screenshots/ss1.png" alt="How To Build Background Task Scheduler screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Background Task Scheduler</strong><span class="desc">Background weather synchronization sample for HarmonyOS watches using WorkSchedulerExtensionAbility, periodic work and locally cached preferences.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Background Tasks Kit</span></span></a><a class="card" href="../../projects/how-to-build-fault-log-extension/" data-platform="watch" data-search="how to build fault log extension how-to-build-fault-log-extension faultlogextensionability sample for harmonyos watches with background crash/anr processing, readable summaries and queued telemetry. arkts arkui background-tasks codelab crash-reporting deveco-studio harmonyos harmonyos-next huawei-watch logging smartwatch telemetry wearable abilitykit arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fault-log-extension/main/screenshots/1.png" alt="How To Build Fault Log Extension screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fault Log Extension</strong><span class="desc">FaultLogExtensionAbility sample for HarmonyOS watches with background crash/ANR processing, readable summaries and queued telemetry.</span><span class="meta"><i class="pf watch">Smart Wearable</i></span></span></a><a class="card" href="../../projects/how-to-build-rich-notification-center/" data-platform="watch" data-search="how to build rich notification center how-to-build-rich-notification-center notification kit sample for harmonyos watches with grouped messages, priority slots, custom layouts and inline reply, dismiss and snooze actions. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch notification-kit notifications quick-reply smartwatch wearable abilitykit arkui basicserviceskit notificationkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-rich-notification-center/main/screenshots/1.png" alt="How To Build Rich Notification Center screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Rich Notification Center</strong><span class="desc">Notification Kit sample for HarmonyOS watches with grouped messages, priority slots, custom layouts and inline reply, dismiss and snooze actions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Notification Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

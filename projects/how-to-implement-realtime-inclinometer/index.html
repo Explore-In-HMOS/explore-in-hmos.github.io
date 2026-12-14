@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement Realtime Inclinometer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Realtime inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data with a complementary filter for pitch and roll."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-realtime-inclinometer/"><meta property="og:title" content="How To Implement Realtime Inclinometer: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Realtime inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data with a complementary filter for pitch and roll."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-realtime-inclinometer/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement Realtime Inclinometer", "description": "Realtime inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data with a complementary filter for pitch and roll.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "accelerometer, arkts, arkui, codelab, deveco-studio, gyroscope, harmonyos, harmonyos-next, huawei-watch, inclinometer, sensor-fusion, sensor-service-kit, sensors, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer/main/screenshots/1.png" alt="How To Implement Realtime Inclinometer screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement Realtime Inclinometer</h1>
+      <p class="lead">Realtime inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data with a complementary filter for pitch and roll.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaccelerometer&type=repositories">accelerometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Agyroscope&type=repositories">gyroscope</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ainclinometer&type=repositories">inclinometer</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-fusion&type=repositories">sensor-fusion</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensor-service-kit&type=repositories">sensor-service-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensors&type=repositories">sensors</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A practical realtime inclinometer sample for HarmonyOS smart wearables. The application combines accelerometer and gyroscope measurements with a complementary filter, displays pitch and roll in degrees, and moves a circular level indicator according to the fused angles. The codelab also demonstrates timestamp based gyroscope integration, separate sensor and UI update rates, sensor availability checks, and lifecycle aware cleanup.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer/main/screenshots/1.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Realtime Tilt Measurement</strong>: Calculates pitch and roll continuously from accelerometer and gyroscope samples.</li>
+<li><strong>Complementary Sensor Fusion</strong>: Combines the accelerometer's stable gravity reference with the gyroscope's smooth short term response using an initial alpha value of <code>0.98</code>.</li>
+<li><strong>Battery Aware Wearable Measurement</strong>: Requests 50 Hz sensor sampling, limits ArkUI updates to approximately 30 Hz, and stops subscriptions as soon as the page is hidden or the application enters the background.</li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.getSensorList</code></td>
+<td>Checks whether the accelerometer and gyroscope are available</td>
+</tr>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.on</code></td>
+<td>Subscribes to accelerometer and gyroscope data at a requested 20 ms interval</td>
+</tr>
+<tr>
+<td>Sensor Service Kit</td>
+<td><code>sensor.off</code></td>
+<td>Stops active sensor subscriptions during cleanup</td>
+</tr>
+<tr>
+<td>AccelerometerResponse</td>
+<td><code>x</code> / <code>y</code> / <code>z</code></td>
+<td>Provides the gravity vector used to calculate pitch and roll</td>
+</tr>
+<tr>
+<td>GyroscopeResponse</td>
+<td><code>x</code> / <code>y</code> / <code>timestamp</code></td>
+<td>Provides angular velocity and timestamps for elapsed time integration</td>
+</tr>
+<tr>
+<td>ArkUI lifecycle</td>
+<td><code>onPageShow</code> / <code>onPageHide</code> / <code>aboutToDisappear</code></td>
+<td>Starts measurement while visible and releases resources when leaving the page</td>
+</tr>
+</tbody>
+</table>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.SensorServiceKit</code> — Accelerometer and gyroscope discovery, subscription, and cleanup</li>
+<li><code>@kit.ArkUI</code> — Wearable interface, level indicator, and page lifecycle</li>
+<li><code>@kit.AbilityKit</code> — UIAbility lifecycle and application entry point</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — Ability lifecycle diagnostics</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.ACCELEROMETER</code> — Reads acceleration, including the gravity component.</li>
+<li><code>ohos.permission.GYROSCOPE</code> — Reads angular velocity around the device axes.</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── entryability/
+│   │   └── EntryAbility.ets             // Main UIAbility and foreground/background handling
+│   ├── model/
+│   │   └── InclinometerReading.ets      // UI reading and measurement status model
+│   ├── pages/
+│   │   └── InclinometerPage.ets         // Level indicator, angle values, and page lifecycle
+│   └── sensor/
+│       ├── ComplementaryFilter.ets      // Angle initialization, integration, and sensor fusion
+│       └── InclinometerController.ets   // Sensor checks, subscriptions, timing, and UI throttling
+└── resources/base/
+    ├── element/
+    │   ├── color.json                   // UI color resources
+    │   └── string.json                  // Labels, values, and status text resources
+    └── profile/
+        └── main_pages.json              // Application page registration
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5 with accelerometer and gyroscope support</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>HarmonyOS API level 21 or higher</li>
+<li>DevEco Studio compatible with HarmonyOS SDK 6.0.1 or later</li>
+<li>A physical wearable with accelerometer and gyroscope sensors</li>
+<li>Physical device testing for axis direction, stability, subscription errors, and lifecycle cleanup</li>
+<li>Previewer and emulator motion data may not represent physical device movement accurately</li>
+<li>Measurement runs only while the page is visible; background measurement is not supported</li>
+<li>Yaw, compass heading, magnetometer fusion, calibration settings, and measurement history are outside this sample's scope</li>
+</ul>
+<h1>License</h1>
+<p>How to Implement Realtime Inclinometer for HarmonyOS is distributed under the terms of the <a href="https://github.com/Explore-In-HMOS/how-to-implement-realtime-inclinometer/blob/main/LICENSE">LICENSE</a>.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-3d-watch-face-development/" data-platform="watch" data-search="how to build 3d watch face development how-to-build-3d-watch-face-development procedural 3d watch-face rendering sample for harmonyos with animated clock hands and wrist-tilt lighting using arkgraphics3d and watch sensors. 3d-graphics arkgraphics3d arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch sensors smartwatch watch-face wearable abilitykit arkgraphics3d arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-3d-watch-face-development/main/screenshots/ss3.png" alt="How To Build 3D Watch Face Development screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build 3D Watch Face Development</strong><span class="desc">Procedural 3D watch-face rendering sample for HarmonyOS with animated clock hands and wrist-tilt lighting using ArkGraphics3D and watch sensors.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics3D, Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-concurrent-lru-cache/" data-platform="watch" data-search="how to build concurrent lru cache how-to-build-concurrent-lru-cache concurrent sensor cache sample for harmonyos watches using sendablelrucache, arkts locks, ason serialization and worker-based data exchange. arkts arkui codelab concurrency deveco-studio harmonyos harmonyos-next huawei-watch lru-cache sensors serialization smartwatch wearable abilitykit arkts arkui performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache/main/screenshots/concurrent1.png" alt="How To Build Concurrent LRU Cache screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Concurrent LRU Cache</strong><span class="desc">Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-fused-sensor-inclinometer/" data-platform="watch" data-search="how to build fused sensor inclinometer how-to-build-fused-sensor-inclinometer inclinometer codelab for harmonyos watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles. accelerometer arkts arkui barometer codelab deveco-studio gyroscope harmonyos harmonyos-next huawei-watch inclinometer sensor-fusion sensor-service-kit smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer/main/screenshots/1.png" alt="How To Build Fused Sensor Inclinometer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Fused Sensor Inclinometer</strong><span class="desc">Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Sensor Service Kit</span></span></a><a class="card" href="../../projects/how-to-build-gesture-engine/" data-platform="watch" data-search="how to build gesture engine how-to-build-gesture-engine multimodal photo viewer codelab for harmonyos watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input. accelerometer arkts arkui codelab deveco-studio gesture-recognition harmonyos harmonyos-next huawei-watch image-viewer smartwatch wearable abilitykit arkui basicserviceskit inputkit performanceanalysiskit sensorservicekit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-gesture-engine/main/screenshots/video.gif" alt="How To Build Gesture Engine screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Gesture Engine</strong><span class="desc">Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Input Kit, Sensor Service Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

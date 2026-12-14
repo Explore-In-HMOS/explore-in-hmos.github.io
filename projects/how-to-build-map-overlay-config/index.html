@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Map Overlay Config: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Map overlay codelab for HarmonyOS watches using simulated hiking positions, waypoint annotations and polygon proximity checks without GPS access."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-map-overlay-config/"><meta property="og:title" content="How To Build Map Overlay Config: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Map overlay codelab for HarmonyOS watches using simulated hiking positions, waypoint annotations and polygon proximity checks without GPS access."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-map-overlay-config/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Map Overlay Config", "description": "Map overlay codelab for HarmonyOS watches using simulated hiking positions, waypoint annotations and polygon proximity checks without GPS access.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-map-overlay-config", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, geospatial, harmonyos, harmonyos-next, hiking, huawei-watch, map-kit, map-overlays, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s1.png" alt="How To Build Map Overlay Config screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s2.png" alt="How To Build Map Overlay Config screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s3.png" alt="How To Build Map Overlay Config screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s4.png" alt="How To Build Map Overlay Config screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Map Overlay Config</h1>
+      <p class="lead">Map overlay codelab for HarmonyOS watches using simulated hiking positions, waypoint annotations and polygon proximity checks without GPS access.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-map-overlay-config">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-map-overlay-config.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-map-overlay-config.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/map-kit/">Map Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ageospatial&type=repositories">geospatial</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahiking&type=repositories">hiking</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amap-kit&type=repositories">map-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amap-overlays&type=repositories">map-overlays</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab demonstrates how to configure and animate map overlays on HarmonyOS wearable Watch 5 devices using <strong>MapKit</strong>. The app displays a short hiking trail through Amsterdamse Bos with four <code>PointAnnotation</code> waypoints, simulates a hiker's progress via Next / Previous <code>ArcButton</code> controls, and uses <code>SpatialRelationUtil</code> to detect when the simulated position enters a rest-zone polygon triggering a proximity alert. No real GPS or location permissions are required.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-map-overlay-config/main/screenshots/s4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>BaseOverlay — tag-based marker identification</strong> — every <code>PointAnnotation</code> is tagged with a unique waypoint ID via <code>setTag()</code> on creation; a <code>pointAnnotationClick</code> listener retrieves it with <code>getTag()</code> to re-select the tapped waypoint without holding direct object references.</li>
+<li><strong>BaseOverlay — visibility and z-ordering</strong> — <code>setZIndex()</code> promotes the active waypoint marker to the top layer and demotes the previous one on each step; <code>setVisible()</code> shows and hides the rest-zone alert overlay on the map in response to the proximity check.</li>
+<li><strong>BasePriorityOverlay — collision priority</strong> — <code>setPriority()</code> is set per waypoint so the active label always wins screen space when markers overlap at the default zoom level.</li>
+<li><strong>BasePriorityOverlay — zoom-range gating</strong> — the &quot;Hidden Orchard Clearing&quot; waypoint (category <code>HIDDEN_GEM</code>) is restricted to zoom levels 16–20 via <code>setZoom()</code>, hiding it on the wide view and revealing it only when the user zooms in close.</li>
+<li><strong>BasePriorityOverlay — idle pulse animation</strong> — <code>setAnimation(AlphaAnimation)</code> is applied to every marker with <code>AnimationFillMode.BACKWARDS</code> and <code>AnimationRepeatMode.RESTART</code>, producing a continuous soft-fade pulse that loops indefinitely (<code>repeatCount: -1</code>).</li>
+<li><strong>FontSizeAnimation — active-waypoint label emphasis</strong> — when a waypoint is selected, <code>setTitleAnimation(FontSizeAnimation)</code> + <code>startTitleAnimation()</code> grows the marker's title text from 15 sp to 26 sp, then eases it back automatically using <code>AnimationRepeatMode.REVERSE</code>.</li>
+<li><strong>SpatialRelationUtil — rest-zone proximity detection</strong> — on every waypoint step, <code>SpatialRelationUtil.isPointContainedInPolygon()</code> checks whether the simulated hiker position is inside the rest-zone polygon drawn on the map; the result toggles an on-screen banner and a dedicated map overlay.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Language</strong>: ArkTS</li>
+<li><strong>UI Framework</strong>: ArkUI (Stage Model)</li>
+<li><strong>Tools</strong>: DevEco Studio 5.1.0 or later</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.MapKit</code> — <code>MapComponent</code>, <code>PointAnnotation</code>, <code>MapPolygon</code>, <code>AlphaAnimation</code>, <code>FontSizeAnimation</code>, <code>SpatialRelationUtil</code>, <code>AnimationFillMode</code>, <code>AnimationRepeatMode</code></li>
+<li><code>@kit.ArkUI</code> — <code>ArcButton</code>, <code>ArcButtonOptions</code>, <code>ArcButtonPosition</code>, <code>ArcButtonStyleMode</code></li>
+<li><code>@kit.BasicServicesKit</code> — <code>AsyncCallback</code> for the map initialization callback</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — <code>hilog</code> for structured error logging</li>
+<li><code>@kit.AbilityKit</code> — <code>UIAbility</code>, <code>AbilityConstant</code>, <code>Want</code></li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>how-to-build-map-overlay-config/
+├── AppScope/
+│   ├── app.json5                            # Bundle name, version
+│   └── resources/base/element/
+│       └── string.json                      # App label
+└── entry/src/main/
+    ├── module.json5                          # deviceTypes: [&quot;wearable&quot;], ability declaration
+    ├── ets/
+    │   ├── entryability/
+    │   │   └── EntryAbility.ets              # UIAbility entry point
+    │   ├── pages/
+    │   │   └── Index.ets                     # MapComponent, overlay setup, animations, ArcButtons
+    │   ├── model/
+    │   │   └── WaypointData.ets              # 4 mock waypoints + rest-zone polygon (Amsterdamse Bos)
+    │   └── constants/
+    │       └── Constants.ets                 # Zoom levels, animation timings, z-indices, polygon colors
+    └── resources/base/
+        ├── element/
+        │   ├── color.json                    # All color tokens (chip, alert, background)
+        │   ├── float.json                    # All dimension tokens (font sizes, padding, radii, margins)
+        │   └── string.json                   # All UI strings (button labels, alert text, ability label)
+        └── profile/
+            └── main_pages.json5              # Page routing
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h3>Map Kit Setup Required</h3>
+<p>Map Kit must be enabled in AppGallery Connect <strong>before</strong> generating the signing profile used to install the app. In DevEco Studio: <strong>File → Project Structure → Signing Configs → Enable open capabilities → Map Kit → Apply</strong>. A debug certificate and profile requested <em>after</em> enabling Map Kit are required; the app will fail to display the map if signed with a profile predating the capability grant.</p>
+<h3>Minimum API Version</h3>
+<table>
+<thead>
+<tr>
+<th>API / Class</th>
+<th>Min version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BaseOverlay</code>, <code>BasePriorityOverlay</code>, <code>AlphaAnimation</code>, <code>FontSizeAnimation</code>, <code>AnimationFillMode</code>, <code>AnimationRepeatMode</code></td>
+<td>4.1.0 (11)</td>
+</tr>
+<tr>
+<td><code>SpatialRelationUtil.isPointContainedInPolygon()</code></td>
+<td>5.0.0 (12)</td>
+</tr>
+<tr>
+<td><code>MapEventManager</code></td>
+<td>5.0.0 (12)</td>
+</tr>
+</tbody>
+</table>
+<p>The codelab targets <strong>API 12</strong> as the minimum.</p>
+<h1>License</h1>
+<p><strong>How to Build Map Overlay Config</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-map-overlay-config/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-ability-start/" data-platform="watch" data-search="how to build ability start how-to-build-ability-start ability kit launch and deep-link routing sample for harmonyos watches, using mock target abilities to demonstrate launch options and returned results. ability-kit arkts arkui codelab deep-linking deveco-studio harmonyos harmonyos-next huawei-watch navigation smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png" alt="How To Build Ability Start screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Ability Start</strong><span class="desc">Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-advanced-map-overlays/" data-platform="watch" data-search="how to build advanced map overlays how-to-build-advanced-map-overlays advanced map kit overlays for harmonyos watches with custom arcs, animated route traces, dynamic markers and map interaction events. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch map-kit map-overlays maps route-animation smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-advanced-map-overlays/main/screenshots/i1.png" alt="How To Build Advanced Map Overlays screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Advanced Map Overlays</strong><span class="desc">Advanced Map Kit overlays for HarmonyOS watches with custom arcs, animated route traces, dynamic markers and map interaction events.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-coordinate-toolkit/" data-platform="watch" data-search="how to build coordinate toolkit how-to-build-coordinate-toolkit offline coordinate conversion sample for harmonyos watches using synchronous and asynchronous wgs84-to-gcj02 conversion and distance calculations. arkts arkui codelab coordinates deveco-studio gcj02 harmonyos harmonyos-next huawei-watch map-kit smartwatch wearable wgs84 abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-coordinate-toolkit/main/screenshots/1.png" alt="How To Build Coordinate Toolkit screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Coordinate Toolkit</strong><span class="desc">Offline coordinate conversion sample for HarmonyOS watches using synchronous and asynchronous WGS84-to-GCJ02 conversion and distance calculations.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-custom-tile-layers/" data-platform="watch" data-search="how to build custom tile layers how-to-build-custom-tile-layers custom map-layer sample for harmonyos watches using map kit tileoverlay, geographic overlays and touch/digital crown navigation with mvvm. arkts arkui codelab deveco-studio digital-crown harmonyos harmonyos-next huawei-watch map-kit map-overlays map-tiles smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-tile-layers/main/screenshots/ss1.png" alt="How To Build Custom Tile Layers screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Custom Tile Layers</strong><span class="desc">Custom map-layer sample for HarmonyOS watches using Map Kit TileOverlay, geographic overlays and touch/digital crown navigation with MVVM.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

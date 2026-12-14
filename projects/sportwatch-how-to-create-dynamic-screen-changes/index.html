@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Create Dynamic Screen Changes: SportWatch sample (JavaScript) | Explore in HarmonyOS</title><meta name="description" content="Screen-transition demo for Huawei SportWatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/sportwatch-how-to-create-dynamic-screen-changes/"><meta property="og:title" content="How To Create Dynamic Screen Changes: SportWatch sample (JavaScript) | Explore in HarmonyOS"><meta property="og:description" content="Screen-transition demo for Huawei SportWatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/sportwatch-how-to-create-dynamic-screen-changes/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Create Dynamic Screen Changes", "description": "Screen-transition demo for Huawei SportWatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback.", "codeRepository": "https://github.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "keywords": "call-simulation, codelab, deveco-studio, haptics, harmonyos, huawei-watch, javascript, lite-wearable, navigation, sportwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../sportwatch-how-to/">SportWatch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss1.png" alt="How To Create Dynamic Screen Changes screenshot" loading="eager" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss2.png" alt="How To Create Dynamic Screen Changes screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss3.png" alt="How To Create Dynamic Screen Changes screenshot" loading="lazy" decoding="async"></span><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss4.png" alt="How To Create Dynamic Screen Changes screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Create Dynamic Screen Changes</h1>
+      <p class="lead">Screen-transition demo for Huawei SportWatch devices using a simulated incoming call, accept/decline flows and optional vibration feedback.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf sport">SportWatch</i></dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>SDK</dt><dd>HarmonyOS 5.1.0(18)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes.git"><code>git clone https://github.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>@system.app</span><span>@system.vibrator</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Acall-simulation&type=repositories">call-simulation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahaptics&type=repositories">haptics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ajavascript&type=repositories">javascript</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alite-wearable&type=repositories">lite-wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anavigation&type=repositories">navigation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asportwatch&type=repositories">sportwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This application demonstrates dynamic screen transitions by simulating a phone call scenario. It features a fake incoming call screen where users can accept or decline, leading to a subsequent call screen. The flow is designed to showcase smooth UI changes, with vibration available as an optional feedback mechanism.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss1.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss2.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss3.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/main/screenshots/ss4.png" loading="lazy" >
+</div>
+<h1>Use Cases</h1>
+<ol>
+<li>Users can start the application and an incoming call screen is started as a fake screen</li>
+<li>Users can decline or accept the fake call.</li>
+<li>If users accept the call, a call screen starts like a real call scenario.</li>
+</ol>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS 5.1.0(18)</li>
+<li><strong>Tools</strong>: DevEco Studio Vers 5.1.0.828SP1,</li>
+<li><strong>Libraries</strong>: @system.app, @system.vibrator</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.VIBRATION</code>
+<blockquote>
+<p>Required to provide vibration.</p>
+</blockquote>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>│   config.json
+│
+├───js
+│   └───MainAbility
+│       │   app.js
+│       │
+│       ├───common
+│       │       avatar.png
+│       │       callAccept.png
+│       │       callClose.png
+│       │       callDecline.png
+│       │       microphone.png
+│       │       speaker.png
+│       │
+│       ├───i18n
+│       │       en-US.json
+│       │       zh-CN.json
+│       │
+│       └───pages
+│           └───index
+│                   index.css
+│                   index.hml
+│                   index.js
+│
+└───resources
+    ├───base
+    │   ├───element
+    │   │       string.json
+    │   │
+    │   └───media
+    │           icon.png
+    │           icon_small.png
+    │
+    └───rawfile
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Suported Devices</h2>
+<ul>
+<li>Huawei Sport (Lite) Watch GT 4/5/6</li>
+<li>Huawei Sport (Lite) GT4/5 Pro</li>
+<li>Huawei Sport (Lite) Fit 3/4</li>
+<li>Huawei Sport (Lite) D2</li>
+<li>Huawei Sport (Lite) Ultimate</li>
+<li></li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>Application needs to be launch on real devices to use vibration kit</li>
+</ul>
+<h1>License</h1>
+<p><strong>Fake Call</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/sportwatch-how-to-create-dynamic-screen-changes/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/sportwatch-how-to-calculate-distance/" data-platform="sport" data-search="how to calculate distance sportwatch-how-to-calculate-distance gps distance codelab for huawei sportwatch devices using the haversine formula and periodically updated distances to saved waypoints. codelab deveco-studio distance-calculation geolocation gps harmonyos haversine huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-calculate-distance/main/screenshots/2_lite.png" alt="How To Calculate Distance screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Calculate Distance</strong><span class="desc">GPS distance codelab for Huawei SportWatch devices using the Haversine formula and periodically updated distances to saved waypoints.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-create-radial-menu/" data-platform="sport" data-search="how to create radial menu sportwatch-how-to-create-radial-menu radial quick-access menu codelab for huawei sportwatch devices, opened with a button press and built with hml, css and javascript. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable navigation radial-menu sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-create-radial-menu/main/screenshots/output.png" alt="How To Create Radial Menu screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Create Radial Menu</strong><span class="desc">Radial quick-access menu codelab for Huawei SportWatch devices, opened with a button press and built with HML, CSS and JavaScript.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-implement-a-custom-navigator/" data-platform="sport" data-search="how to implement a custom navigator sportwatch-how-to-implement-a-custom-navigator stack-based custom router for huawei sportwatch devices adding push, pop and replace with object params where router.back is unavailable. codelab deveco-studio harmonyos huawei-watch javascript lite-wearable navigation router sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-implement-a-custom-navigator/main/screenshots/1o.png" alt="How To Implement A Custom Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Implement A Custom Navigator</strong><span class="desc">Stack-based custom router for Huawei SportWatch devices adding push, pop and replace with object params where router.back is unavailable.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a><a class="card" href="../../projects/sportwatch-how-to-show-user-location/" data-platform="sport" data-search="how to show user location sportwatch-how-to-show-user-location current-location sample for huawei sportwatch devices displaying latitude and longitude through geolocation apis. codelab deveco-studio geolocation gps harmonyos huawei-watch javascript lite-wearable sportwatch wearable "><span class="screen round sport "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/sportwatch-how-to-show-user-location/main/screenshots/screenshot1.png" alt="How To Show User Location screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Show User Location</strong><span class="desc">Current-location sample for Huawei SportWatch devices displaying latitude and longitude through geolocation APIs.</span><span class="meta"><i class="pf sport">SportWatch</i></span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beacon Based Attendance: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="BLE beacon attendance sample for HarmonyOS watches, demonstrating proximity check-ins, beacon scanning and background task integration."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/beacon-based-attendance/"><meta property="og:title" content="Beacon Based Attendance: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="BLE beacon attendance sample for HarmonyOS watches, demonstrating proximity check-ins, beacon scanning and background task integration."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/beacon-based-attendance/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_not_in_range.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Beacon Based Attendance", "description": "BLE beacon attendance sample for HarmonyOS watches, demonstrating proximity check-ins, beacon scanning and background task integration.", "codeRepository": "https://github.com/Explore-In-HMOS/beacon-based-attendance", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, attendance, background-tasks, beacon, bluetooth-low-energy, deveco-studio, harmonyos, harmonyos-next, huawei-watch, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_not_in_range.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-apps/">Watch sample apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_not_in_range.png" alt="Beacon Based Attendance screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_completed.png" alt="Beacon Based Attendance screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_history.png" alt="Beacon Based Attendance screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Beacon Based Attendance</h1>
+      <p class="lead">BLE beacon attendance sample for HarmonyOS watches, demonstrating proximity check-ins, beacon scanning and background task integration.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>ArkUI, HarmonyOS 5.1.0(18)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/beacon-based-attendance">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/beacon-based-attendance.git"><code>git clone https://github.com/Explore-In-HMOS/beacon-based-attendance.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/connectivity-kit/">Connectivity Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aattendance&type=repositories">attendance</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abackground-tasks&type=repositories">background-tasks</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abeacon&type=repositories">beacon</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abluetooth-low-energy&type=repositories">bluetooth-low-energy</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>Beacon Based Attendance is a smartwatch application built with ArkTS and ArkUI on HarmonyOS.<br />
+It enables automatic attendance tracking using beacon technology. When a user approaches a registered beacon, the watch app detects it and records the attendance entry seamlessly.</p>
+<p>The app is designed for schools, universities, and workplaces where manual check-ins are replaced with a contactless, secure, and background-enabled attendance system.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_not_in_range.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_completed.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_history.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ol>
+<li><strong>School Attendance</strong>: Students can check in automatically when they enter the classroom with their smartwatch.</li>
+<li><strong>Workplace Check-in</strong>: Employees’ attendance is recorded by detecting beacon devices installed at office entrances.</li>
+<li><strong>Event Management</strong>: Participants automatically register when entering a conference or event hall.</li>
+<li><strong>Background Tracking</strong>: Even if the app is not active, beacon scanning can run in the background for reliable attendance.</li>
+</ol>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: ArkUI, HarmonyOS 5.1.0(18)</li>
+<li><strong>Kits Used</strong>:
+<ul>
+<li>Connectivity Kit (BLE Scanning &amp; Beacon detection)</li>
+<li>Background Tasks Kit (Keep scanning alive in background)</li>
+<li>Performance Analysis Kit (Logging with HiLog)</li>
+<li>Basic Services Kit (Error handling with BusinessError)</li>
+</ul>
+</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>├── core
+│   ├── base
+│   │     └── BaseModel
+│   │     └── DurationModel
+│   ├── bluetooth
+│   │     └── BleManager
+│   ├── logger
+│   │     └── LogManager
+│   ├── navigation
+│   │     └── NavigationManager
+│   ├── permission
+│   │     └── PermissionManager
+│   ├── storage
+│   │     └── StorageManager
+├── feature
+│   ├── dashboard
+│   │     └── model
+│   │     │     └── AttendanceListModel
+│   │     │     └── AttendanceModel
+│   │     └── state
+│   │     │     └── DashboardState
+│   │     │     └── IDashboardState
+│   │     └── utils
+│   │     │     └── constants
+│   │     │     │      └── CacheConstants
+│   │     │     │      └── NavigationConstants
+│   │     └── view
+│   │     │     └── DashboardView
+│   │     └── viewModel
+│   │           └── DashboardViewModel
+│   ├── history
+│   │     └── model
+│   │     │     └── AttendanceListModel
+│   │     │     └── AttendanceModel
+│   │     └── constants
+│   │     │     └── CacheConstants
+│   │     │     └── NavigationConstants
+│   │     └── state
+│   │     │     └── HistoryState
+│   │     │     └── IHistoryState
+│   │     └── view
+│   │     │     └── HistoryView
+│   │     └── viewModel
+│   │           └── HistoryViewModel
+│   ├── splash
+│   │     └── constants
+│   │     │     └── NavigationConstants
+│   │     └── state
+│   │     │     └── SplashState
+│   │     │     └── ISplashState
+│   │     └── view
+│   │     │     └── SplashView
+│   │     └── viewModel
+│   │           └── SplashViewModel
+│   ├─── pages
+│   │   └─── Index.ets
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<ul>
+<li>Beacon detection depends on <strong>BLE signal strength</strong> (RSSI) and environmental factors.</li>
+<li>The app requires <strong>Bluetooth enabled</strong> on the smartwatch.</li>
+<li>Continuous background scanning may affect <strong>battery consumption</strong>.</li>
+<li>Internet connection is optional; attendance can be stored locally and synced later.</li>
+</ul>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p>Beacon Based Attendance is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/beacon-based-attendance/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/airlines/" data-platform="watch" data-search="airlines airlines flight status and boarding-pass sample for harmonyos watches with mock flight lists, departure/arrival details, gate, seat and boarding-time screens. arkts arkui boarding-pass deveco-studio flight-status harmonyos harmonyos-next huawei-watch smartwatch travel wear-engine wearable wearengine abilitykit arkts arkui corefilekit performanceanalysiskit wearengine"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/airlines/main/screenshots/SS1.png" alt="Airlines screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Airlines</strong><span class="desc">Flight status and boarding-pass sample for HarmonyOS watches with mock flight lists, departure/arrival details, gate, seat and boarding-time screens.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Wear Engine</span></span></a><a class="card" href="../../projects/currency-converter/" data-platform="watch" data-search="currency converter currency-converter currency converter for harmonyos watches that fetches online exchange rates, with a converter page and a rate list for usd, eur, gbp, try and more. arkts arkui currency-converter deveco-studio exchange-rates finance harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit arkgraphics2d arkui performanceanalysiskit remotecommunicationkit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/currency-converter/main/Screenshots/image1.png" alt="Currency Converter screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Currency Converter</strong><span class="desc">Currency converter for HarmonyOS watches that fetches online exchange rates, with a converter page and a rate list for USD, EUR, GBP, TRY and more.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Remote Communication Kit</span></span></a><a class="card" href="../../projects/meet-by-near-link/" data-platform="watch" data-search="meet by near link meet-by-near-link nearlink business-card sharing sample for harmonyos watches with nearby device discovery and contact-information exchange. arkts arkui business-card contacts deveco-studio device-discovery harmonyos harmonyos-next huawei-watch nearlink smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit nearlinkkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/meet-by-near-link/main/screenshots/1.png" alt="Meet By Near Link screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Meet By Near Link</strong><span class="desc">NearLink business-card sharing sample for HarmonyOS watches with nearby device discovery and contact-information exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/mini-browser/" data-platform="watch" data-search="mini browser mini-browser mini web browser for harmonyos watches with address entry, recent sites and reader mode that extracts article text for small circular screens. arkts arkui arkweb deveco-studio harmonyos harmonyos-next huawei-watch reader-mode smartwatch wearable web-browser webview abilitykit arkdata arkui arkweb basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/mini-browser/main/screenshots/ss1.png" alt="Mini Browser screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Mini Browser</strong><span class="desc">Mini web browser for HarmonyOS watches with address entry, recent sites and reader mode that extracts article text for small circular screens.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkWeb, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

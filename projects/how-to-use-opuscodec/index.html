@@ -1,0 +1,256 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Use OpusCodec: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Opus codec codelab for HarmonyOS watches encoding and decoding live microphone audio via AVCodec NDK with AVPlayer and AVSession playback."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-use-opuscodec/"><meta property="og:title" content="How To Use OpusCodec: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Opus codec codelab for HarmonyOS watches encoding and decoding live microphone audio via AVCodec NDK with AVPlayer and AVSession playback."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-use-opuscodec/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-opuscodec/main/screenshots/11.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Use OpusCodec", "description": "Opus codec codelab for HarmonyOS watches encoding and decoding live microphone audio via AVCodec NDK with AVPlayer and AVSession playback.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-use-opuscodec", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-codec, audio-kit, avcodec, avsession-kit, codelab, cpp, deveco-studio, harmonyos, harmonyos-next, huawei-watch, ndk, opus, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-opuscodec/main/screenshots/11.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-opuscodec/main/screenshots/11.png" alt="How To Use OpusCodec screenshot" loading="eager" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Use OpusCodec</h1>
+      <p class="lead">Opus codec codelab for HarmonyOS watches encoding and decoding live microphone audio via AVCodec NDK with AVPlayer and AVSession playback.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS Stage Model, AVCodec NDK</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-use-opuscodec">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-use-opuscodec.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-use-opuscodec.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><a href="../../kits/avsession-kit/">AVSession Kit</a><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><a href="../../kits/media-kit/">Media Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-codec&type=repositories">audio-codec</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-kit&type=repositories">audio-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavcodec&type=repositories">avcodec</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavsession-kit&type=repositories">avsession-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acpp&type=repositories">cpp</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Andk&type=repositories">ndk</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aopus&type=repositories">opus</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A HarmonyOS wearable sample that shows the three things the Opus codec is
+normally needed for on device:</p>
+<ol>
+<li><strong>Initialisation and configuration</strong> of an Opus encoder and decoder.</li>
+<li><strong>Real-time encoding and decoding</strong> with low-latency settings, measured live.</li>
+<li><strong>Handing the result to AVPlayer and AVSessionKit</strong> for playback and system
+media controls.</li>
+</ol>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-use-opuscodec/main/screenshots/11.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Query what the device's AVCodec service actually offers for <code>audio/opus</code>
+before creating anything, and report it instead of failing later</li>
+<li>Configure an Opus encoder and decoder from named presets covering sample
+rate, bitrate, complexity and frame duration</li>
+<li>Run a live microphone loopback through encode and decode, and read the
+round-trip cost frame by frame</li>
+<li>Export a session as a WAV file or as a raw Opus packet container</li>
+<li>Hand a recorded session to AVPlayer and publish it to AVSessionKit for system
+media controls</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, C++</li>
+<li><strong>Frameworks</strong>: HarmonyOS Stage Model, AVCodec NDK</li>
+<li><strong>Tools</strong>: DevEco Studio, Hvigor, CMake</li>
+<li><strong>Libraries</strong>:
+<ul>
+<li><code>@kit.AudioKit</code></li>
+<li><code>@kit.MediaKit</code></li>
+<li><code>@kit.AVSessionKit</code></li>
+<li><code>@kit.AbilityKit</code></li>
+<li><code>libnative_media_codecbase.so</code>, <code>libnative_media_core.so</code>, <code>libace_napi.z.so</code></li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li><code>ohos.permission.MICROPHONE</code> — declared in <code>module.json5</code> and requested at
+runtime before the loopback starts</li>
+</ul>
+<h2>Why there is a C++ layer</h2>
+<p>ArkTS <code>media.CodecMimeType</code> exposes AAC, FLAC, Vorbis, MP3, G.711 µ-law and AMR
+— but no Opus. Opus is only reachable through the AVCodec NDK, as
+<code>OH_AVCODEC_MIMETYPE_AUDIO_OPUS</code> (<code>&quot;audio/opus&quot;</code>, available since API 11).</p>
+<p>So the codec runs in <code>entry/src/main/cpp</code> and is published to ArkTS as the NAPI
+module <code>libopuscodec.so</code>. Everything else — capture, playback, session,
+file I/O, UI — stays in ArkTS.</p>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/cpp
+  opus_session.h/.cpp   OH_AudioCodec_* wrapper, one instance per direction
+  napi_init.cpp         NAPI surface, threadsafe callback into ArkTS
+  types/libopuscodec/   Index.d.ts, the ArkTS view of the module
+
+entry/src/main/ets
+  model/OpusProfiles.ets    presets (sample rate, bitrate, complexity, frame ms)
+  service/OpusCodec.ets     codec lifecycle + capability queries
+  service/PcmBuffers.ets    frame splitter, jitter ring buffer, PCM collector
+  service/OpusLoopback.ets  mic -&gt; encode -&gt; decode -&gt; speaker pipeline
+  service/MediaExport.ets   WAV writer and raw Opus packet container
+  service/SessionPlayer.ets AVPlayer + AVSession
+  pages/Index.ets           the watch UI
+</code></pre>
+<h2>1. Initialisation and configuration</h2>
+<p><code>OH_AVCodec_GetCapability(&quot;audio/opus&quot;, isEncoder)</code> is queried before anything
+is created, so the app can report what the device actually offers (codec name,
+hardware or software, supported sample rates, channel and bitrate ranges,
+complexity range) instead of failing later. Section 1 of the UI shows it.</p>
+<p>Configuration goes through <code>OH_AVFormat</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OH_MD_KEY_AUD_SAMPLE_RATE</code></td>
+<td>8k / 12k / 16k / 24k / 48k</td>
+</tr>
+<tr>
+<td><code>OH_MD_KEY_AUD_CHANNEL_COUNT</code></td>
+<td>1 or 2</td>
+</tr>
+<tr>
+<td><code>OH_MD_KEY_AUDIO_SAMPLE_FORMAT</code></td>
+<td><code>SAMPLE_S16LE</code></td>
+</tr>
+<tr>
+<td><code>OH_MD_KEY_BITRATE</code></td>
+<td>target bitrate, encoder</td>
+</tr>
+<tr>
+<td><code>OH_MD_KEY_AUDIO_COMPRESSION_LEVEL</code></td>
+<td>Opus complexity 0..10, encoder</td>
+</tr>
+<tr>
+<td><code>OH_MD_KEY_IDENTIFICATION_HEADER</code></td>
+<td>synthesised <code>OpusHead</code>, decoder</td>
+</tr>
+</tbody>
+</table>
+<p>The decoder is a special case: without a container there is no demuxer to
+deliver the Opus identification header, so <code>opus_session.cpp</code> builds the 19 byte
+<code>OpusHead</code> (RFC 7845) itself. If a device rejects that key, <code>Create()</code> retries
+with the plain description and the UI shows which path was taken
+(&quot;Decoder cfg&quot; row). The encoder's own codec-data output, if it emits one, is
+also forwarded to the decoder at runtime.</p>
+<p>Three presets are available in section 2:</p>
+<table>
+<thead>
+<tr>
+<th>Preset</th>
+<th>Setup</th>
+<th>Point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low latency</td>
+<td>16 kHz mono, 10 ms frames, complexity 3, 24 kbps</td>
+<td>shortest delay</td>
+</tr>
+<tr>
+<td>Voice</td>
+<td>16 kHz mono, 20 ms frames, complexity 5, 24 kbps</td>
+<td>usual VoIP default</td>
+</tr>
+<tr>
+<td>Wideband</td>
+<td>48 kHz mono, 20 ms frames, complexity 8, 64 kbps</td>
+<td>quality over CPU</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Real-time encode and decode</h2>
+<p>Section 3 runs the full chain:</p>
+<pre><code>AudioCapturer(readData)
+  -&gt; FrameSplitter (HAL buffer size -&gt; exact Opus frame)
+  -&gt; encoder.push()            OH_AudioCodec_PushInputBuffer, never blocks
+  -&gt; onEncoded (codec thread -&gt; ArkTS via napi_threadsafe_function)
+  -&gt; decoder.push()
+  -&gt; onDecoded -&gt; PcmRingBuffer
+  -&gt; AudioRenderer(writeData)
+</code></pre>
+<p>What keeps the delay down:</p>
+<ul>
+<li><strong>Frame size is the floor.</strong> 10 ms frames instead of 20 ms halve the
+buffering delay; the preset makes the difference visible on screen.</li>
+<li><strong>Nothing waits.</strong> <code>push()</code> takes a free input buffer or returns <code>false</code>; the
+dropped-frame counter makes back pressure visible instead of hiding it in a
+blocking call.</li>
+<li><strong>Output buffers are released immediately</strong> in <code>OnNewOutputBuffer</code>, before the
+frame is handed to ArkTS.</li>
+<li><strong>A three-frame jitter buffer</strong> absorbs a late codec callback without letting
+the renderer starve. Underruns are counted and shown in milliseconds.</li>
+<li><strong><code>SOURCE_TYPE_VOICE_COMMUNICATION</code> and <code>STREAM_USAGE_VOICE_COMMUNICATION</code></strong>
+ask the system for the voice path, which is the low-latency route and brings
+echo cancellation — needed because this is literally a microphone-to-speaker
+loop.</li>
+</ul>
+<p>Live readings: measured bitrate, average packet size, compression ratio against
+raw PCM, encode and decode latency (measured inside the codec, push to output)
+and the end-to-end microphone-to-speaker figure.</p>
+<p>Use headphones. The loop plays the microphone back through the speaker.</p>
+<h2>3. AVPlayer and AVSessionKit</h2>
+<p>Section 4 exports the last run and plays it back.</p>
+<p>AVPlayer has no raw Opus elementary stream input, and the muxer NDK writes
+mp4/m4a/mp3/amr/wav/aac only — not Ogg. The integration point is therefore the
+decoded PCM: AVCodec decodes Opus, the sample wraps the PCM in a RIFF/WAVE
+header, and AVPlayer takes it from there through <code>fdSrc</code>.</p>
+<p>Both files land in the app sandbox (<code>context.filesDir</code>):</p>
+<ul>
+<li><code>loopback.wav</code> — decoded audio, what AVPlayer plays.</li>
+<li><code>loopback.opusraw</code> — the encoded packets with a small length-prefixed header
+(<code>&quot;OPUSRAW1&quot;</code>, sample rate, channels, frame ms, then <code>u16</code> length + payload
+per packet), since Opus packets are not self-delimiting outside a container.</li>
+</ul>
+<p>AVSessionKit then publishes the playback: metadata (<code>assetId</code>, title, artist,
+duration) and playback state are pushed to the system, and the <code>play</code>, <code>pause</code>,
+<code>stop</code> and <code>seek</code> commands are wired back to the same AVPlayer instance. The
+whole session part is guarded by
+<code>canIUse('SystemCapability.Multimedia.AVSession.Core')</code>, so on a device without
+AVSession the player still works and the UI says so.</p>
+<h2>Building</h2>
+<pre><code>hvigorw --mode module -p product=default -p buildMode=debug assembleHap
+</code></pre>
+<p><code>abiFilters</code> is set to <code>arm64-v8a</code> and <code>x86_64</code>. The HAP carries
+<code>libs/&lt;abi&gt;/libopuscodec.so</code>.</p>
+<h2>Reading the numbers</h2>
+<ul>
+<li><code>Encode</code> / <code>Decode</code> are the codec round trips only.</li>
+<li><code>Mic to speaker</code> is capture callback to decoded PCM ready for the renderer; it
+does not include the renderer's own buffering, so the delay you hear is a bit
+higher than the number shown.</li>
+<li><code>Dropped</code> should stay at 0. A rising count means the codec is not keeping up
+with the capture rate — lower the complexity or the sample rate.</li>
+<li><code>Underrun</code> counts the silence the renderer had to play because the decoded
+frame had not arrived yet.</li>
+</ul>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+<li>HarmonyOS smart wearables</li>
+<li>Round-screen wearable layouts are the primary target</li>
+</ul>
+<h2>Known Limitations</h2>
+<ul>
+<li>
+<p><strong>The device must actually carry an Opus codec, and not every wearable does.</strong>
+On a Huawei Watch 5 running HarmonyOS 6.0.1,
+<code>OH_AVCodec_GetCapability(&quot;audio/opus&quot;, ...)</code> fails for both directions:</p>
+<pre><code>NativeAVCapability: Get capability failed: cannot find matched capability
+</code></pre>
+<p>Neither <code>/system/lib64</code> nor <code>/vendor/lib64</code> carries an Opus library and no
+codec configuration under <code>/system/etc</code> or <code>/vendor/etc</code> mentions Opus, so the
+encoder and decoder are genuinely absent rather than merely unregistered. This
+is exactly what the capability query in section 1 exists to surface: the app
+reports it on the first screen instead of failing when a codec is created.</p>
+</li>
+<li>
+<p><strong><code>abiFilters</code> is limited to <code>arm64-v8a</code> and <code>x86_64</code>.</strong> Other ABIs need a
+CMake configuration change.</p>
+</li>
+<li>
+<p><strong>AVSession is optional.</strong> The session path is guarded by
+<code>canIUse('SystemCapability.Multimedia.AVSession.Core')</code>; without it the player
+still works and the UI says so.</p>
+</li>
+</ul>
+<h1>License</h1>
+<p><strong>How To Use Opus Codec</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-use-opuscodec/blob/main/LICENSE">LICENSE</a> for more information</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

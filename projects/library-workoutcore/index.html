@@ -1,0 +1,792 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WorkoutCore Library: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="ArkTS sport tracking library for HarmonyOS watches reporting distance, speed, steps, heading, heart rate, swim strokes and swim style."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/library-workoutcore/"><meta property="og:title" content="WorkoutCore Library: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="ArkTS sport tracking library for HarmonyOS watches reporting distance, speed, steps, heading, heart rate, swim strokes and swim style."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/library-workoutcore/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "WorkoutCore Library", "description": "ArkTS sport tracking library for HarmonyOS watches reporting distance, speed, steps, heading, heart rate, swim strokes and swim style.", "codeRepository": "https://github.com/Explore-In-HMOS/library-workoutcore", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, deveco-studio, fitness, gps, harmonyos, harmonyos-next, huawei-watch, library, ohpm, sensors, smartwatch, swimming, wearable, workout-tracker", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../libraries/">Libraries</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery single"><span class="screen round watch empty " aria-hidden="true"><b>W</b></span></div>
+    <div class="p-info">
+      <h1>WorkoutCore Library</h1>
+      <p class="lead">ArkTS sport tracking library for HarmonyOS watches reporting distance, speed, steps, heading, heart rate, swim strokes and swim style.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/library-workoutcore">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/library-workoutcore.git"><code>git clone https://github.com/Explore-In-HMOS/library-workoutcore.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><a href="../../kits/location-kit/">Location Kit</a><span>Performance Analysis Kit</span><a href="../../kits/sensor-service-kit/">Sensor Service Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afitness&type=repositories">fitness</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Agps&type=repositories">gps</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alibrary&type=repositories">library</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aohpm&type=repositories">ohpm</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asensors&type=repositories">sensors</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aswimming&type=repositories">swimming</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aworkout-tracker&type=repositories">workout-tracker</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A sport tracking library for HarmonyOS wearables, written in ArkTS. Give it a sport type, start it, and it reports distance, speed, duration, steps, heading, heart rate, swim strokes, swim style and lap count on a fixed interval, so a workoutcore screen only has to draw numbers.</p>
+<p>The library has no UI and requests no permissions. It measures and reports; the app owns the screen, the permission prompts and the saved session.</p>
+<h2>How to Install</h2>
+<pre><code>ohpm install @explore-in-hmos/workoutcore
+</code></pre>
+<h2>Usage</h2>
+<p>Build a config for the sport, hand it to a client, listen, start:</p>
+<pre><code class="language-ts">import {
+  TrackingClient,
+  TrackingConfig,
+  TrackingConfigBuilder,
+  SportType,
+  TrackingUpdate,
+  TrackError
+} from '@explore-in-hmos/workoutcore';
+
+const RUN_CONFIG: TrackingConfig = new TrackingConfigBuilder(SportType.RUNNING).build();
+
+@Entry
+@ComponentV2
+struct RunPage {
+  @Local distance: number = 0;
+  @Local seconds: number = 0;
+  private client: TrackingClient = new TrackingClient();
+
+  aboutToAppear(): void {
+    this.client.onError((e: TrackError) =&gt; {
+      console.error(`workoutcore ${e.code}: ${e.message}`);
+    });
+    this.client.onUpdate((u: TrackingUpdate) =&gt; {
+      this.distance = u.movement.distanceMeters;
+      this.seconds = u.timer.activeSeconds;
+    });
+    this.client.init(RUN_CONFIG);
+  }
+
+  aboutToDisappear(): void {
+    this.client.stop();
+  }
+
+  build() {
+    Column({ space: 8 }) {
+      Text(`${(this.distance / 1000).toFixed(2)} km`)
+      Text(`${this.seconds} s`)
+      Button('Start').onClick(() =&gt; this.client.start())
+      Button('Stop').onClick(() =&gt; this.client.stop())
+    }
+  }
+}
+</code></pre>
+<p>Copy the fields you show into your own state. <code>onUpdate</code> passes the same <code>TrackingUpdate</code> object every time, so assigning the object itself to a <code>@Local</code> does not trigger a re-render.</p>
+<p>The sport type is the first constructor argument and defaults to <code>RUNNING</code> if omitted. Everything else is optional; the sport profile fills in what you leave out.</p>
+<h3>Swimming</h3>
+<pre><code class="language-ts">const SWIM_CONFIG: TrackingConfig = new TrackingConfigBuilder(SportType.SWIMMING)
+  .poolLength(25)
+  .build();
+</code></pre>
+<p><code>poolLength</code> defaults to 25 metres. <code>swimStyle</code> arrives as a number:</p>
+<pre><code class="language-ts">const STYLE_NAMES: string[] = ['Freestyle', 'Breaststroke', 'Backstroke', 'Butterfly', 'Transition'];
+
+function styleName(style: number): string {
+  return style &lt; 0 ? '—' : STYLE_NAMES[style];
+}
+</code></pre>
+<h3>Treadmill</h3>
+<p>Distance comes from steps, so set the user's stride length if you know it:</p>
+<pre><code class="language-ts">const TREADMILL_CONFIG: TrackingConfig = new TrackingConfigBuilder(SportType.INDOOR_RUN)
+  .strideLength(0.82)
+  .build();
+</code></pre>
+<h3>Cycling, with overrides</h3>
+<p>Only give the settings you want to change:</p>
+<pre><code class="language-ts">const RIDE_CONFIG: TrackingConfig = new TrackingConfigBuilder(SportType.CYCLING)
+  .minAccuracy(20)
+  .updateInterval(2000)
+  .build();
+</code></pre>
+<p>Keep configs at module level, as above, rather than building one inside <code>build()</code>. <code>build()</code> returns a copy: changing the builder afterwards does not change a config that was already built.</p>
+<h3>Pause and resume</h3>
+<p><code>pause()</code> and <code>resume()</code> work manually. When <code>autoPause(true)</code> is set and location is on, <code>GpsAutoPause</code> pauses after the configured slow-speed delay and resumes after the configured fast-speed delay. A manual pause is never cleared by the automatic logic.</p>
+<h2>API</h2>
+<h3>Classes</h3>
+<table>
+<thead>
+<tr>
+<th>Class / type</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TrackingClient</code></td>
+<td>Starts and stops the sensors, runs the calculations, reports updates and errors</td>
+</tr>
+<tr>
+<td><code>TrackingConfigBuilder</code></td>
+<td>Collects settings; <code>build()</code> returns a copy</td>
+</tr>
+<tr>
+<td><code>TrackingConfig</code></td>
+<td>Settings, passed to <code>init()</code></td>
+</tr>
+<tr>
+<td><code>TrackingUpdate</code></td>
+<td>The values reported on every update</td>
+</tr>
+<tr>
+<td><code>TrackError</code></td>
+<td><code>code</code> and <code>message</code> of a reported error</td>
+</tr>
+<tr>
+<td><code>SportType</code></td>
+<td><code>RUNNING</code>, <code>WALKING</code>, <code>INDOOR_RUN</code>, <code>CYCLING</code>, <code>SWIMMING</code>, <code>WATER_SPORTS</code></td>
+</tr>
+<tr>
+<td><code>TrackErrorCode</code></td>
+<td>Error codes, see below</td>
+</tr>
+<tr>
+<td><code>TrackPoint</code></td>
+<td>One GPS fix: latitude, longitude, altitude, accuracy, speed, direction, timestamp</td>
+</tr>
+<tr>
+<td><code>ClimbTracker</code></td>
+<td>Barometer-based elevation gain and loss</td>
+</tr>
+<tr>
+<td><code>RouteRecorder</code></td>
+<td>GPS route segments, Douglas-Peucker simplification and polyline encoding</td>
+</tr>
+<tr>
+<td><code>Logger</code></td>
+<td>Thin hilog wrapper; <code>Logger.setLevel()</code> silences levels</td>
+</tr>
+</tbody>
+</table>
+<h3>TrackingClient</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>init(config)</code></td>
+<td>Applies the config. Throws if called while running</td>
+</tr>
+<tr>
+<td><code>start()</code></td>
+<td>Starts the sensors and the update timer. Values start from zero</td>
+</tr>
+<tr>
+<td><code>stop()</code></td>
+<td>Stops all sensors and the timer, then sends one last update</td>
+</tr>
+<tr>
+<td><code>pause()</code> / <code>resume()</code></td>
+<td>Manual pause and resume; ignored while stopped</td>
+</tr>
+<tr>
+<td><code>isRunning()</code></td>
+<td><code>true</code> between <code>start()</code> and <code>stop()</code></td>
+</tr>
+<tr>
+<td><code>isPaused()</code></td>
+<td><code>true</code> while paused</td>
+</tr>
+<tr>
+<td><code>snapshot()</code></td>
+<td>The latest values, without waiting for the next update</td>
+</tr>
+<tr>
+<td><code>onUpdate(cb)</code></td>
+<td>Sets the update listener. A second call replaces the first</td>
+</tr>
+<tr>
+<td><code>onError(cb)</code></td>
+<td>Sets the error listener. A second call replaces the first</td>
+</tr>
+<tr>
+<td><code>routeSegments()</code></td>
+<td>Recorded route, split at pause/resume boundaries</td>
+</tr>
+<tr>
+<td><code>routePolylines(toleranceM)</code></td>
+<td>Route segments as encoded polylines; <code>toleranceM &gt; 0</code> simplifies first</td>
+</tr>
+</tbody>
+</table>
+<h3>Lifecycle</h3>
+<pre><code>new TrackingClient()  →  init(config)  →  start()  →  pause()/resume()  →  stop()
+                            ↑                                                 │
+                            └─────────────────────────────────────────────────┘
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>start()</code> without <code>init()</code></td>
+<td><code>onError</code> with <code>INVALID_STATE</code>; tracking does not start</td>
+</tr>
+<tr>
+<td><code>start()</code> while running</td>
+<td>Ignored</td>
+</tr>
+<tr>
+<td><code>init()</code> while running</td>
+<td>Throws; call <code>stop()</code> first</td>
+</tr>
+<tr>
+<td><code>pause()</code> / <code>resume()</code> while stopped</td>
+<td>Ignored</td>
+</tr>
+<tr>
+<td><code>stop()</code> while stopped</td>
+<td>Ignored</td>
+</tr>
+<tr>
+<td><code>start()</code> after <code>stop()</code></td>
+<td>New session, values from zero</td>
+</tr>
+</tbody>
+</table>
+<h3>Sport profiles</h3>
+<p>Each sport comes with its own profile. Settings resolve in three layers: <strong>what you set &gt; sport profile &gt; library default</strong>.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>RUNNING</code></th>
+<th><code>WALKING</code></th>
+<th><code>INDOOR_RUN</code></th>
+<th><code>CYCLING</code></th>
+<th><code>SWIMMING</code></th>
+<th><code>WATER_SPORTS</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distance from</td>
+<td>GPS</td>
+<td>GPS</td>
+<td>Steps × stride</td>
+<td>GPS</td>
+<td>Laps × pool length</td>
+<td>GPS</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>on</td>
+<td>on</td>
+<td>off</td>
+<td>on</td>
+<td>off</td>
+<td>on</td>
+</tr>
+<tr>
+<td>Steps</td>
+<td>off</td>
+<td>off</td>
+<td>on</td>
+<td>off</td>
+<td>off</td>
+<td>off</td>
+</tr>
+<tr>
+<td>Motion (accel + gyro)</td>
+<td>off</td>
+<td>off</td>
+<td>off</td>
+<td>off</td>
+<td>on</td>
+<td>off</td>
+</tr>
+<tr>
+<td>Auto pause</td>
+<td>on</td>
+<td>on</td>
+<td>off</td>
+<td>on</td>
+<td>off</td>
+<td>off</td>
+</tr>
+<tr>
+<td>Kalman speed filter</td>
+<td>on</td>
+<td>on</td>
+<td>off</td>
+<td>on</td>
+<td>off</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>pauseSpeedMps</code></td>
+<td>0.5</td>
+<td>0.5</td>
+<td>—</td>
+<td>1.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>resumeSpeedMps</code></td>
+<td>0.8</td>
+<td>0.8</td>
+<td>—</td>
+<td>1.5</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>strideLengthMeters</code></td>
+<td>—</td>
+<td>—</td>
+<td>0.75</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>poolLengthMeters</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>25</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>updateIntervalMs</code></td>
+<td>1000</td>
+<td>1000</td>
+<td>1000</td>
+<td>1000</td>
+<td>1000</td>
+<td>1000</td>
+</tr>
+</tbody>
+</table>
+<p>A dash means the sport does not use the setting. <code>minAccuracyMeters</code> defaults to 25 m for every sport.</p>
+<h3>TrackingConfigBuilder</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Default</th>
+<th>Allowed</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>constructor(sport?)</code></td>
+<td><code>RUNNING</code></td>
+<td><code>SportType</code></td>
+<td>Picks the sport profile</td>
+</tr>
+<tr>
+<td><code>sport(value)</code></td>
+<td><code>RUNNING</code></td>
+<td><code>SportType</code></td>
+<td>Changes the sport before <code>build()</code></td>
+</tr>
+<tr>
+<td><code>useLocation(on)</code></td>
+<td>per sport</td>
+<td><code>boolean</code></td>
+<td>GPS on or off</td>
+</tr>
+<tr>
+<td><code>useStep(on)</code> / <code>useSteps(on)</code></td>
+<td>per sport</td>
+<td><code>boolean</code></td>
+<td>Pedometer on or off</td>
+</tr>
+<tr>
+<td><code>useMotion(on)</code></td>
+<td>per sport</td>
+<td><code>boolean</code></td>
+<td>Accelerometer and gyroscope on or off</td>
+</tr>
+<tr>
+<td><code>minAccuracy(m)</code></td>
+<td>25</td>
+<td>0.1 to 1000</td>
+<td>GPS fixes with worse accuracy are dropped</td>
+</tr>
+<tr>
+<td><code>strideLength(m)</code></td>
+<td>0.75</td>
+<td>0.2 to 1.5</td>
+<td>Metres per step on the treadmill</td>
+</tr>
+<tr>
+<td><code>poolLength(m)</code></td>
+<td>25</td>
+<td>10 to 100</td>
+<td>Pool length for swimming</td>
+</tr>
+<tr>
+<td><code>updateInterval(ms)</code> / <code>intervals(ms)</code></td>
+<td>1000</td>
+<td>200 to 10000</td>
+<td>How often updates are emitted and GPS is requested</td>
+</tr>
+<tr>
+<td><code>autoPause(on)</code></td>
+<td>per sport</td>
+<td><code>boolean</code></td>
+<td>Automatic pause on slow speed</td>
+</tr>
+<tr>
+<td><code>pauseSpeed(mps)</code></td>
+<td>per sport</td>
+<td>≥ 0</td>
+<td>Speed below which the user counts as stopped</td>
+</tr>
+<tr>
+<td><code>resumeSpeed(mps)</code></td>
+<td>per sport</td>
+<td>≥ 0</td>
+<td>Speed above which auto-pause resumes</td>
+</tr>
+<tr>
+<td><code>pauseDelay(ms)</code></td>
+<td>5000</td>
+<td>≥ 0</td>
+<td>Slow speed must last this long before pausing</td>
+</tr>
+<tr>
+<td><code>resumeDelay(ms)</code></td>
+<td>2000</td>
+<td>≥ 0</td>
+<td>Fast speed must last this long before resuming</td>
+</tr>
+<tr>
+<td><code>kalman(on)</code></td>
+<td>per sport</td>
+<td><code>boolean</code></td>
+<td>Kalman speed filter on or off</td>
+</tr>
+<tr>
+<td><code>kalmanOptions(options)</code></td>
+<td>per sport</td>
+<td><code>SpeedFilterOptions</code></td>
+<td>Tuning for the speed filter</td>
+</tr>
+<tr>
+<td><code>source(source)</code></td>
+<td>—</td>
+<td><code>DistanceSource</code></td>
+<td>Stored on the config; not applied yet</td>
+</tr>
+<tr>
+<td><code>unit(unit)</code></td>
+<td>—</td>
+<td><code>DistanceUnit</code></td>
+<td>Stored on the config; not applied yet</td>
+</tr>
+<tr>
+<td><code>build()</code></td>
+<td></td>
+<td></td>
+<td>Returns a copy of the config</td>
+</tr>
+</tbody>
+</table>
+<p>A setter that receives an out-of-range value throws right away. <code>build()</code> also throws when location, steps and motion were all explicitly switched off.</p>
+<h3>TrackingUpdate</h3>
+<p><code>TrackingUpdate</code> is nested by category:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Unit</th>
+<th>Filled for</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>timer.elapsedSeconds</code></td>
+<td>s</td>
+<td>all</td>
+<td>Time since <code>start()</code>, including pauses</td>
+</tr>
+<tr>
+<td><code>timer.activeSeconds</code></td>
+<td>s</td>
+<td>all</td>
+<td>Moving time, pauses excluded</td>
+</tr>
+<tr>
+<td><code>timer.pausedSeconds</code></td>
+<td>s</td>
+<td>all</td>
+<td>Time spent paused</td>
+</tr>
+<tr>
+<td><code>timer.durationSeconds</code></td>
+<td>s</td>
+<td>all</td>
+<td>Currently the same value as <code>activeSeconds</code></td>
+</tr>
+<tr>
+<td><code>timer.paused</code></td>
+<td></td>
+<td>all</td>
+<td><code>true</code> while paused</td>
+</tr>
+<tr>
+<td><code>timer.startTime</code> / <code>timer.endTime</code></td>
+<td>ms</td>
+<td>all</td>
+<td>Session boundaries; <code>endTime</code> is 0 until stopped</td>
+</tr>
+<tr>
+<td><code>movement.distanceMeters</code></td>
+<td>m</td>
+<td>all</td>
+<td>Total distance this session</td>
+</tr>
+<tr>
+<td><code>movement.speed</code></td>
+<td>m/s</td>
+<td>GPS, treadmill</td>
+<td>Current speed; 0 while standing still or paused</td>
+</tr>
+<tr>
+<td><code>movement.avgSpeed</code></td>
+<td>m/s</td>
+<td>GPS, treadmill</td>
+<td><code>distanceMeters / activeSeconds</code></td>
+</tr>
+<tr>
+<td><code>movement.maxSpeed</code></td>
+<td>m/s</td>
+<td>GPS, treadmill</td>
+<td>Highest non-paused speed this session</td>
+</tr>
+<tr>
+<td><code>gps.latitude</code>, <code>gps.longitude</code></td>
+<td>°</td>
+<td>GPS</td>
+<td>Latest fix</td>
+</tr>
+<tr>
+<td><code>gps.altitude</code></td>
+<td>m</td>
+<td>GPS</td>
+<td>Latest altitude</td>
+</tr>
+<tr>
+<td><code>gps.accuracy</code></td>
+<td>m</td>
+<td>GPS</td>
+<td>Latest horizontal accuracy</td>
+</tr>
+<tr>
+<td><code>gps.direction</code></td>
+<td>°</td>
+<td>GPS</td>
+<td>Heading from the fix, 0 = north</td>
+</tr>
+<tr>
+<td><code>steps.stepCount</code></td>
+<td>steps</td>
+<td>pedometer</td>
+<td>Steps reported by the pedometer</td>
+</tr>
+<tr>
+<td><code>steps.cadenceSpm</code></td>
+<td>steps/min</td>
+<td>—</td>
+<td>Reserved; not calculated yet</td>
+</tr>
+<tr>
+<td><code>heartRate.bpm</code></td>
+<td>bpm</td>
+<td>heart rate sensor</td>
+<td>Latest value, -1 before the first reading</td>
+</tr>
+<tr>
+<td><code>heartRate.avgBpm</code>, <code>maxBpm</code>, <code>minBpm</code></td>
+<td>bpm</td>
+<td>heart rate sensor</td>
+<td>Session aggregates</td>
+</tr>
+<tr>
+<td><code>swim.strokeCount</code></td>
+<td>strokes</td>
+<td>swimming</td>
+<td>One full arm cycle is one stroke</td>
+</tr>
+<tr>
+<td><code>swim.strokeRateSpm</code></td>
+<td>strokes/min</td>
+<td>—</td>
+<td>Reserved; not calculated yet</td>
+</tr>
+<tr>
+<td><code>swim.style</code></td>
+<td></td>
+<td>swimming</td>
+<td>-1 none yet, 0 freestyle, 1 breaststroke, 2 backstroke, 3 butterfly, 4 transition</td>
+</tr>
+<tr>
+<td><code>swim.lapCount</code></td>
+<td>laps</td>
+<td>swimming</td>
+<td>Pool lengths detected by the transition detector</td>
+</tr>
+</tbody>
+</table>
+<h3>TrackErrorCode</h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PERMISSION_DENIED</code></td>
+<td>1</td>
+<td>A required permission was not granted</td>
+</tr>
+<tr>
+<td><code>LOCATION_UNAVAILABLE</code></td>
+<td>2</td>
+<td>Location service is off or there is no signal</td>
+</tr>
+<tr>
+<td><code>SENSOR_UNAVAILABLE</code></td>
+<td>3</td>
+<td>The device lacks a required sensor</td>
+</tr>
+<tr>
+<td><code>INVALID_STATE</code></td>
+<td>4</td>
+<td>Methods were called in the wrong order</td>
+</tr>
+<tr>
+<td><code>HEART_RATE_UNAVAILABLE</code></td>
+<td>5</td>
+<td>Heart rate could not be read</td>
+</tr>
+<tr>
+<td><code>INTERNAL</code></td>
+<td>99</td>
+<td>Unexpected failure</td>
+</tr>
+</tbody>
+</table>
+<h3>ClimbTracker</h3>
+<pre><code class="language-ts">const climb = new ClimbTracker();
+const ok = climb.start((data: ClimbData) =&gt; {
+  this.gain = data.totalGainM;
+  this.loss = data.totalLossM;
+});
+// ...
+climb.stop();
+</code></pre>
+<p><code>start()</code> returns <code>false</code> when the barometer is unavailable. <code>saveRecording(context)</code> writes a CSV under the app's <code>filesDir</code>.</p>
+<h2>How It Works</h2>
+<p><strong>GPS distance.</strong> Each fix is checked against <code>minAccuracyMeters</code> and the sign of its speed. Fixes below 0.28 m/s are treated as standing still and do not add distance. The first usable fix becomes the reference; later fixes add haversine distance and move the reference. Pausing freezes accumulation.</p>
+<p><strong>Treadmill distance.</strong> The pedometer counts steps since boot, so the first reading of a session becomes zero. Distance is steps × <code>strideLengthMeters</code>, and steps taken while paused are excluded.</p>
+<p><strong>Speed filtering.</strong> GPS sports feed the speed filter. With Kalman enabled it is a two-state <code>[v, a]</code> filter whose measurement noise scales with GPS accuracy and whose acceleration and speed are physically clamped. With Kalman disabled the pass-through strategy only drops invalid speeds and clamps to <code>maxSpeedMps</code>.</p>
+<p><strong>Auto pause.</strong> The filtered speed feeds <code>GpsAutoPause</code>. Speed below <code>pauseSpeedMps</code> for <code>pauseDelayMs</code> pauses the session; speed above <code>resumeSpeedMps</code> for <code>resumeDelayMs</code> resumes it. Poor accuracy and unknown speeds are ignored, and long GPS gaps reset the dwell counters.</p>
+<p><strong>Strokes.</strong> Each accelerometer axis is smoothed (1 Hz low-pass), the slow gravity component is subtracted (0.1 Hz baseline), and the axis with the most movement is picked automatically, so it works however the watch sits on the wrist. A stroke is counted when the signal crosses +3.0 and then −3.0, with at least 700 ms between strokes.</p>
+<p><strong>Swim style.</strong> A small 1D convolutional network (int8 weights, plain ArkTS, no native code) reads 3 seconds of accelerometer and gyroscope data, every 1.5 seconds. Sensor data is resampled to 30 Hz internally. The reported style is the majority of the last five decisions.</p>
+<p><strong>Laps.</strong> A transition detector runs on the same motion stream. <code>LapCounter</code> closes a lap on a transition and on long blocks, with lap duration bounds scaled by pool length. <code>lapCount</code> and, for swimming, <code>distanceMeters</code> come from it.</p>
+<p><strong>Route.</strong> When location is on, <code>RouteRecorder</code> stores points at least 10 m apart, also keeping turns of 25° or more. Pause/resume starts a new segment; <code>routePolylines()</code> optionally simplifies each segment before encoding.</p>
+<h2>Technology</h2>
+<h3>Stack</h3>
+<ul>
+<li>ArkTS</li>
+<li>DevEco Studio</li>
+<li>No native code, no MindSpore, no network</li>
+</ul>
+<h3>Required Permissions</h3>
+<p>The library does not request permissions. The app must hold these before calling <code>start()</code>, depending on the features it uses:</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Needed for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ohos.permission.LOCATION</code> and <code>ohos.permission.APPROXIMATELY_LOCATION</code></td>
+<td>Running, walking, cycling, water sports, route recording</td>
+</tr>
+<tr>
+<td><code>ohos.permission.ACTIVITY_MOTION</code></td>
+<td>Pedometer (walking, treadmill)</td>
+</tr>
+<tr>
+<td><code>ohos.permission.ACCELEROMETER</code> and <code>ohos.permission.GYROSCOPE</code></td>
+<td>Swimming, climb motion detection</td>
+</tr>
+<tr>
+<td><code>ohos.permission.READ_HEALTH_DATA</code></td>
+<td>Heart rate</td>
+</tr>
+</tbody>
+</table>
+<p>Tracking with the screen off needs a background task started by the app.</p>
+<h2>Directory Structure</h2>
+<pre><code>Index.ets                                   public API
+src/main/ets/
+  api/TrackingClient.ets                    facade: lifecycle, sensors, updates
+  api/TrackingConfig.ets                    settings container
+  api/TrackingConfigBuilder.ets             settings validation
+  api/ConfigMerger.ets                      user &gt; profile &gt; default resolution
+  api/DefaultSettings.ets                   library defaults
+  api/ClimbTracker.ets                      barometer elevation tracker
+  models/TrackingTypes.ets                  sport, source and unit enums
+  models/TrackingListener.ets               update, point and error types
+  models/AutoPauseTypes.ets                 auto-pause state and options
+  models/SpeedFilterTypes.ets               speed filter options and result
+  models/ClimbTypes.ets                     climb data and options
+  domain/GeoMath.ets                        haversine distance
+  domain/track/ITrackCalculator.ets         distance strategy contract
+  domain/track/GpsTrackCalculator.ets       GPS distance with filters
+  domain/track/StepTrackCalculator.ets      step-based distance
+  domain/filter/*.ets                       Kalman, pass-through and low-pass filters
+  domain/autopause/GpsAutoPause.ets         speed-based auto pause
+  domain/route/RouteRecorder.ets            route segments, simplification, polyline
+  domain/climb/ClimbCalculator.ets          pressure-based elevation
+  domain/sport/SportProfile.ets             sport profile contract
+  domain/sport/SportProfileFactory.ets      sport type to profile
+  domain/sport/*Profile.ets                 per-sport defaults
+  domain/swim/StrokeDetector.ets            stroke counter
+  domain/swim/LapCounter.ets                lap and pool distance
+  domain/swim/SwimStyleCnn.ets              swim style classifier
+  domain/swim/SwimTransitionDetector.ets    lap transition detector
+  domain/swim/weight/SwimCnnWeights.ets     int8 model weights
+  domain/swim/test/*.ets                    golden tests for the swim models
+  source/GpsSource.ets                      location provider
+  source/StepSource.ets                     pedometer provider
+  source/AccelerometerSource.ets            accelerometer provider
+  source/GyroscopeSource.ets                gyroscope provider
+  source/HRSource.ets                       heart rate provider
+  util/Logger.ets                           hilog wrapper
+</code></pre>
+<h2>Constraints and Restrictions</h2>
+<ul>
+<li><strong>Errors are partly reported.</strong> Only <code>INVALID_STATE</code> is emitted by the client today. A denied permission, location off or a missing sensor is not raised as an error.</li>
+<li><strong><code>source()</code> and <code>unit()</code> are stored but not applied.</strong> The sport profile still decides how distance is calculated.</li>
+<li><strong><code>steps.cadenceSpm</code> and <code>swim.strokeRateSpm</code> are reserved</strong> and stay 0.</li>
+<li><strong>Duration is counted by the update timer.</strong> If the system delays the timer in the background, duration can come out short.</li>
+<li><strong>Sensors are assumed to run at 50 Hz</strong> for stroke counting.</li>
+<li><strong>The swim style model was trained on wrist data from another device.</strong> Axis directions and the wrist the watch is worn on can affect accuracy.</li>
+<li><strong>Only pool swimming</strong> is supported; open water is not.</li>
+<li><strong>Field tests are pending.</strong> Track running and pool swimming have not been verified on site yet.</li>
+</ul>
+<h2>Supported Devices</h2>
+<ul>
+<li>Watch 5</li>
+<li>Watch Ultimate 2</li>
+</ul>
+<h2>License</h2>
+<p><strong>WorkoutCore</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/library-workoutcore/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

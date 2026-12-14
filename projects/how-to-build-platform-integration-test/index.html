@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Platform Integration Test: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Integration test suite for HarmonyOS watches covering input methods, Huawei ID, push extensions, accessibility, certificates and raw resources."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-platform-integration-test/"><meta property="og:title" content="How To Build Platform Integration Test: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Integration test suite for HarmonyOS watches covering input methods, Huawei ID, push extensions, accessibility, certificates and raw resources."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-platform-integration-test/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Platform Integration Test", "description": "Integration test suite for HarmonyOS watches covering input methods, Huawei ID, push extensions, accessibility, certificates and raw resources.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-platform-integration-test", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, deveco-studio, diagnostics, harmonyos, harmonyos-next, huawei-watch, integration-testing, smartwatch, test-automation, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/1.png" alt="How To Build Platform Integration Test screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/2.png" alt="How To Build Platform Integration Test screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/3.png" alt="How To Build Platform Integration Test screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/4.png" alt="How To Build Platform Integration Test screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Platform Integration Test</h1>
+      <p class="lead">Integration test suite for HarmonyOS watches covering input methods, Huawei ID, push extensions, accessibility, certificates and raw resources.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-platform-integration-test">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-platform-integration-test.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-platform-integration-test.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>Accessibility Kit</span><a href="../../kits/account-kit/">Account Kit</a><a href="../../kits/arkdata/">ArkData</a><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><span>Device Certificate Kit</span><a href="../../kits/imekit/">IMEKit</a><a href="../../kits/localization-kit/">Localization Kit</a><span>Multimodal Awareness Kit</span><span>Performance Analysis Kit</span><a href="../../kits/push-kit/">Push Kit</a><a href="../../kits/test-kit/">Test Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adiagnostics&type=repositories">diagnostics</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aintegration-testing&type=repositories">integration-testing</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Atest-automation&type=repositories">test-automation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p><em>how-to-build-platform-integration-test</em> This codelab is a HarmonyOS wearable app that bundles several platform subsystems (Input Method, Huawei ID Login, Push Extension, Accessibility Gesture, Certificate Verify, Raw Resource, User Activity) into a single, self-contained integration test suite for the Huawei Watch 5. A dashboard lists each subsystem with its last known status; individual module panels let you exercise a subsystem in isolation, while &quot;Run All Tests&quot; drives every headless-capable module back-to-back and reports a pass/fail summary. Results are persisted with <code>@kit.ArkData</code> Preferences so the UI and the IME extension ability stay in sync across processes, and modules that require live human interaction are reported as skipped rather than faked. It demonstrates how to structure, run, and persist cross-subsystem tests on a HarmonyOS device.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/1.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/2.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/3.png" loading="lazy" >
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-platform-integration-test/main/screenshots/4.png" loading="lazy" >
+</div>
+<h1>Use Cases</h1>
+<ol>
+<li>The dashboard lists every platform subsystem under test (Input Method, Huawei ID Login, Push Extension, Accessibility Gesture, Certificate Verify, Raw Resource, User Activity) along with its last known status.</li>
+<li>Tapping a module card opens its dedicated test panel to exercise that subsystem in isolation.</li>
+<li>&quot;Run All Tests&quot; drives every module that can run headlessly back-to-back, timing each one with PerfTest when an AbilityDelegator is available (falling back to manual timing otherwise), and reports a pass/fail summary.</li>
+<li>Modules that require live human interaction (Huawei ID sign-in, a real user-activity reading) are reported as skipped by the automated run instead of being faked, and must be verified from their own module screen.</li>
+<li>Results are persisted through <code>@kit.ArkData</code> Preferences, so the dashboard and IME extension ability converge on the same result set regardless of which process last ran a test.</li>
+</ol>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio Vers 6.0.0</li>
+<li><strong>Libraries</strong>: @kit.ArkUI, @kit.AbilityKit, @kit.ArkData, @kit.DeviceCertificateKit, @kit.CoreFileKit, @kit.LocalizationKit, @kit.TestKit, @kit.PerformanceAnalysisKit, @kit.BasicServicesKit</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry
+├───src
+   ├───main
+   │   ├───ets
+   │   │   ├───entryability
+   │   │   │       EntryAbility.ets
+   │   │   ├───entrybackupability
+   │   │   │       EntryBackupAbility.ets
+   │   │   ├───imeability
+   │   │   │       CustomWatchIME.ets
+   │   │   ├───pushability
+   │   │   │       WatchPushHandler.ets
+   │   │   ├───common
+   │   │   │       TestPageHeader.ets
+   │   │   │       ResultBanner.ets
+   │   │   ├───model
+   │   │   │       TestTypes.ets
+   │   │   │       TestResultStore.ets
+   │   │   │       SubsystemTests.ets
+   │   │   └───pages
+   │   │           Index.ets
+   │   │           RunAllTests.ets
+   │   │           IMETestPanel.ets
+   │   │           AccountLoginTest.ets
+   │   │           PushExtensionTest.ets
+   │   │           GestureCaptureTest.ets
+   │   │           CryptoCertTest.ets
+   │   │           RawResourceTest.ets
+   │   │           UserActivityTest.ets
+   │   └───resources
+   │           rawfile
+   │               sample_cert.der
+   │               sample_data.bin
+   ├───ohosTest
+   │   └───ets
+   │       └───test
+   │               Ability.test.ets
+   │               List.test.ets
+   └───test
+           List.test.ets
+           LocalUnit.test.ets
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>Requires the <code>ohos.permission.ACTIVITY_MOTION</code> permission for the User Activity module.</li>
+<li>The Huawei ID Login and User Activity modules need live, interactive verification; &quot;Run All Tests&quot; reports them as skipped rather than simulating a result.</li>
+</ul>
+<h1>License</h1>
+<p>This project is distributed under the terms of the <strong>MIT License</strong>.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-platform-integration-test/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Implement Local File Storage: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Quick notes codelab for HarmonyOS watches storing files in the app sandbox with Core File Kit atomic writes, taskpool and storage monitoring."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-implement-local-file-storage/"><meta property="og:title" content="How To Implement Local File Storage: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Quick notes codelab for HarmonyOS watches storing files in the app sandbox with Core File Kit atomic writes, taskpool and storage monitoring."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-implement-local-file-storage/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/1_watch_smart.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Implement Local File Storage", "description": "Quick notes codelab for HarmonyOS watches storing files in the app sandbox with Core File Kit atomic writes, taskpool and storage monitoring.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, codelab, core-file-kit, deveco-studio, file-storage, harmonyos, harmonyos-next, huawei-watch, mvvm, sandbox, smartwatch, state-management-v2, taskpool, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/1_watch_smart.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/1_watch_smart.png" alt="How To Implement Local File Storage screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/2_watch_smart.png" alt="How To Implement Local File Storage screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/3_watch_smart.png" alt="How To Implement Local File Storage screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/4_watch_smart.png" alt="How To Implement Local File Storage screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Implement Local File Storage</h1>
+      <p class="lead">Quick notes codelab for HarmonyOS watches storing files in the app sandbox with Core File Kit atomic writes, taskpool and storage monitoring.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 5.1.0(18) or later</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><a href="../../kits/arkts/">ArkTS</a><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Core File Kit</span><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acore-file-kit&type=repositories">core-file-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Afile-storage&type=repositories">file-storage</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amvvm&type=repositories">mvvm</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asandbox&type=repositories">sandbox</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Astate-management-v2&type=repositories">state-management-v2</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ataskpool&type=repositories">taskpool</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>This codelab shows how to implement local file storage on HarmonyOS wearable devices using Core File Kit.<br />
+The project is a one-tap quick notes app that stores each note as a file in the application sandbox, built with the MVVM architecture and State Management V2, and optimized for the limited storage, battery and screen of a smartwatch.</p>
+<h1>Preview</h1>
+<div>
+<img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/1_watch_smart.png" loading="lazy" />
+<img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/2_watch_smart.png" loading="lazy" />
+<img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/3_watch_smart.png" loading="lazy" />
+<img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-implement-local-file-storage/main/screenshots/4_watch_smart.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>Create, list, read and delete files with <code>fileIo</code> asynchronous APIs</li>
+<li>Write files atomically (<code>.tmp</code> → <code>fsync</code> → <code>rename</code>) so interrupted writes never corrupt data</li>
+<li>Use sandbox directories correctly: persistent notes in <code>filesDir</code>, a rebuildable index cache in <code>cacheDir</code></li>
+<li>Read only what the UI needs: partial reads for list previews and a size cap per note</li>
+<li>Show cached data instantly on launch, then refresh from disk (stale-while-revalidate)</li>
+<li>Move batch file writes off the UI thread with <code>taskpool</code></li>
+<li>Monitor app and file system space with <code>storageStatistics</code> and <code>statfs</code>, and warn on low storage via <code>@Monitor</code></li>
+<li>Persist small UI preferences with <code>PersistenceV2</code> and share the ViewModel across pages with <code>AppStorageV2</code></li>
+<li>Build a round-screen UI with <code>ArcList</code>, <code>ArcButton</code>, a ring <code>Progress</code> gauge and digital crown scrolling</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 5.1.0(18) or later</li>
+<li><strong>Tools</strong>: DevEco Studio 5.1.0 or later</li>
+<li><strong>Architecture</strong>: MVVM with State Management V2</li>
+<li><strong>Libraries</strong>: @kit.AbilityKit, @kit.ArkUI, @kit.ArkTS, @kit.CoreFileKit, @kit.BasicServicesKit, @kit.PerformanceAnalysisKit</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/ets/
+├── common
+│    ├── AppConstants.ets
+│    ├── FormatUtil.ets
+│    └── Logger.ets
+├── entryability
+│    └── EntryAbility.ets
+├── model
+│    ├── AppSettings.ets
+│    ├── NoteFile.ets
+│    └── StorageInfo.ets
+├── pages
+│    └── Index.ets
+├── service
+│    ├── BatchWriter.ets
+│    ├── FileService.ets
+│    └── StorageService.ets
+├── view
+│    ├── components
+│    │    ├── ActionChip.ets
+│    │    ├── NoteListItem.ets
+│    │    ├── StatRow.ets
+│    │    └── StorageGauge.ets
+│    ├── NoteDetailPage.ets
+│    ├── NoteListView.ets
+│    └── StoragePage.ets
+└── viewmodel
+     └── NotesViewModel.ets
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Preparations Before Run</h2>
+<ul>
+<li>No permissions are required. Files inside the application sandbox are private to the app and can be accessed without requesting any permission.</li>
+<li>To run on a real device, <strong>sign the application</strong> first (automatic signing in DevEco Studio is sufficient).</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Implement Local File Storage in Wearable Apps</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-auto-clear-storage-manager/" data-platform="watch" data-search="how to build auto clear storage manager how-to-build-auto-clear-storage-manager auto-clear storage codelab for harmonyos watches that deletes the oldest relational database rows once a configured storage limit is reached. arkdata arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch relational-database smartwatch storage-management wearable abilitykit arkdata arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-auto-clear-storage-manager/main/screenshots/1.png" alt="How To Build Auto Clear Storage Manager screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Auto Clear Storage Manager</strong><span class="desc">Auto-clear storage codelab for HarmonyOS watches that deletes the oldest relational database rows once a configured storage limit is reached.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-cloud-file-sync/" data-platform="watch" data-search="how to build cloud file sync how-to-build-cloud-file-sync offline-first file sync codelab for harmonyos watches, showing queued transfers, retries, conflict handling and file-sharing permissions. arkts arkui cloud-storage codelab deveco-studio file-sharing file-sync harmonyos harmonyos-next huawei-watch offline-first smartwatch wearable abilitykit arkui basicserviceskit corefilekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-cloud-file-sync/main/screenshots/4.png" alt="How To Build Cloud File Sync screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Cloud File Sync</strong><span class="desc">Offline-first file sync codelab for HarmonyOS watches, showing queued transfers, retries, conflict handling and file-sharing permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-ability-operations/" data-platform="watch" data-search="how to build data ability operations how-to-build-data-ability-operations health-data sync sample for harmonyos watches showing atomic rdb batches, remote ability readiness checks and resumable watch-to-phone workflows. ability-kit arkts arkui codelab data-sync deveco-studio harmonyos harmonyos-next health-data huawei-watch relational-database smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-ability-operations/main/screenshots/ss1.png" alt="How To Build Data Ability Operations screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Ability Operations</strong><span class="desc">Health-data sync sample for HarmonyOS watches showing atomic RDB batches, remote ability readiness checks and resumable watch-to-phone workflows.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-data-serializer/" data-platform="watch" data-search="how to build data serializer how-to-build-data-serializer local data serialization sample for harmonyos watches using mock xml/xmi health records, stream chunks, binary buffers and decimal-safe arithmetic. arkts arkts-utils arkui binary-data codelab deveco-studio harmonyos harmonyos-next huawei-watch serialization smartwatch wearable xml abilitykit arkdata arkts arkui performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-data-serializer/main/screenshots/output1.png" alt="How To Build Data Serializer screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Data Serializer</strong><span class="desc">Local data serialization sample for HarmonyOS watches using mock XML/XMI health records, stream chunks, binary buffers and decimal-safe arithmetic.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

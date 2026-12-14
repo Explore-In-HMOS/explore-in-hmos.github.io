@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Build Watch Media Player With Playback Control: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Media player for HarmonyOS watches using AVPlayer and AVSession for metadata, playback state and controller-based transport actions."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-build-watch-media-player-with-playback-control/"><meta property="og:title" content="How To Build Watch Media Player With Playback Control: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Media player for HarmonyOS watches using AVPlayer and AVSession for metadata, playback state and controller-based transport actions."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-build-watch-media-player-with-playback-control/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Build Watch Media Player With Playback Control", "description": "Media player for HarmonyOS watches using AVPlayer and AVSession for metadata, playback state and controller-based transport actions.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, audio-player, avsession, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, media-controls, media-kit, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss1.png" alt="How To Build Watch Media Player With Playback Control screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss2.png" alt="How To Build Watch Media Player With Playback Control screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss3.png" alt="How To Build Watch Media Player With Playback Control screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Build Watch Media Player With Playback Control</h1>
+      <p class="lead">Media player for HarmonyOS watches using AVPlayer and AVSession for metadata, playback state and controller-based transport actions.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK (API 20+)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><a href="../../kits/avsession-kit/">AVSession Kit</a><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/audio-kit/">Audio Kit</a><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/image-kit/">Image Kit</a><a href="../../kits/media-kit/">Media Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aaudio-player&type=repositories">audio-player</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aavsession&type=repositories">avsession</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amedia-controls&type=repositories">media-controls</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Amedia-kit&type=repositories">media-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A wearable media player with AVSession-based playback control for HarmonyOS watches. The app plays real audio tracks via AVPlayer, manages session metadata and playback state through AVSession, and exposes full playback control (play, pause, next, previous) through an AVSessionController  all from a compact round watch UI.</p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/main/screenshots/ss3.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Audio Playback via AVPlayer</strong> — Play MP3 tracks loaded from <code>resources/rawfile/</code> using <code>AVPlayer.fdSrc</code>, with the full state machine (<code>idle</code> → <code>initialized</code> → <code>prepared</code> → <code>playing</code> → <code>completed</code>) handled in <code>stateChange</code> callbacks.</li>
+<li><strong>AVSession Provider</strong> — Register the app as an AVSession provider: set <code>AVMetadata</code> (title, artist, duration) and <code>AVPlaybackState</code> (state, position, speed) so the system media controller can display and manage playback.</li>
+<li><strong>AVSessionController</strong> — Obtain an <code>AVSessionController</code> from the same session via <code>getController()</code>, read state and metadata reactively through <code>playbackStateChange</code> and <code>metadataChange</code> event subscriptions.</li>
+<li><strong>Playback Commands</strong> — Send play, pause, next, and previous commands from the watch UI through <code>sendControlCommand</code>, which are received by the provider-side command listeners and forwarded to the AVPlayer.</li>
+<li><strong>Auto Track Advance</strong> — When a track completes (<code>stateChange('completed')</code>), the player automatically resets and loads the next track in the playlist.</li>
+</ul>
+<h1>Tech Stack</h1>
+<ul>
+<li><strong>Languages</strong>: ArkTS</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK (API 20+)</li>
+<li><strong>Tools</strong>: DevEco Studio 6.0</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.AVSessionKit</code></li>
+<li><code>@kit.MediaKit</code></li>
+</ul>
+</li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>API Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>avsession</strong></td>
+<td><code>avSession.createAVSession()</code></td>
+</tr>
+<tr>
+<td><strong>AVSession</strong></td>
+<td><code>session.activate()</code> / <code>session.destroy()</code></td>
+</tr>
+<tr>
+<td><strong>AVSession</strong></td>
+<td><code>session.setAVMetadata()</code></td>
+</tr>
+<tr>
+<td><strong>AVSession</strong></td>
+<td><code>session.setAVPlaybackState()</code></td>
+</tr>
+<tr>
+<td><strong>AVSession</strong></td>
+<td><code>session.on('play' | 'pause' | 'playNext' | 'playPrevious' | 'seek')</code></td>
+</tr>
+<tr>
+<td><strong>AVSession</strong></td>
+<td><code>session.getController()</code></td>
+</tr>
+<tr>
+<td><strong>AVSessionController</strong></td>
+<td><code>controller.getAVPlaybackState()</code></td>
+</tr>
+<tr>
+<td><strong>AVSessionController</strong></td>
+<td><code>controller.getAVMetadata()</code></td>
+</tr>
+<tr>
+<td><strong>AVSessionController</strong></td>
+<td><code>controller.sendControlCommand()</code></td>
+</tr>
+<tr>
+<td><strong>AVSessionController</strong></td>
+<td><code>controller.on('playbackStateChange')</code></td>
+</tr>
+<tr>
+<td><strong>AVSessionController</strong></td>
+<td><code>controller.on('metadataChange')</code></td>
+</tr>
+<tr>
+<td><strong>avsession (types)</strong></td>
+<td><code>AVMetadata</code>, <code>AVPlaybackState</code>, <code>AVControlCommand</code>, <code>PlaybackState</code></td>
+</tr>
+<tr>
+<td><strong>AVPlayer</strong></td>
+<td><code>media.createAVPlayer()</code></td>
+</tr>
+<tr>
+<td><strong>AVPlayer</strong></td>
+<td><code>avPlayer.fdSrc</code></td>
+</tr>
+<tr>
+<td><strong>AVPlayer</strong></td>
+<td><code>avPlayer.prepare()</code> / <code>play()</code> / <code>pause()</code> / <code>seek()</code> / <code>reset()</code> / <code>release()</code></td>
+</tr>
+<tr>
+<td><strong>AVPlayer</strong></td>
+<td><code>avPlayer.on('stateChange')</code> / <code>on('timeUpdate')</code></td>
+</tr>
+<tr>
+<td><strong>resourceManager</strong></td>
+<td><code>getRawFd()</code></td>
+</tr>
+</tbody>
+</table>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/
+├── ets/
+│   ├── entryability/
+│   │   └── EntryAbility.ets              // UIAbility entry point
+│   ├── pages/
+│   │   └── Index.ets                     // Main watch UI (Now Playing screen)
+│   ├── session/
+│   │   └── MediaSessionManager.ets       // AVSession + AVSessionController + AVPlayer lifecycle
+│   └── model/
+│       └── MockTrackData.ets             // Playlist: 3 tracks with rawfile names
+└── resources/
+    └── base/
+        └── element/
+            ├── color.json                // All color definitions
+            └── string.json              // All string definitions
+    └── rawfile/
+        ├── track_001.mp3               
+        ├── track_002.mp3               
+        └── track_003.mp3                
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Devices</h2>
+<ul>
+<li>Huawei Watch 5 (HarmonyOS API 20+)</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Build Watch Media Player with Playback Control</strong> is distributed under the terms of the MIT License.
+See the <a href="https://github.com/Explore-In-HMOS/how-to-build-watch-media-player-with-playback-control/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-access-system-gallery-on-kids-watch/" data-platform="watch" data-search="how to access system gallery on kids watch how-to-access-system-gallery-on-kids-watch system gallery picker codelab for huawei kids watch using media library kit photoaccesshelper to select photos and videos without permissions. arkts arkui codelab deveco-studio gallery harmonyos harmonyos-next huawei-watch kids-watch media-library-kit photo-picker smartwatch wearable abilitykit arkui basicserviceskit medialibrarykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-access-system-gallery-on-kids-watch/main/screenshots/1.png" alt="How To Access System Gallery On Kids Watch screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Access System Gallery On Kids Watch</strong><span class="desc">System gallery picker codelab for Huawei Kids Watch using Media Library Kit photoAccessHelper to select photos and videos without permissions.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Media Library Kit</span></span></a><a class="card" href="../../projects/how-to-build-animatable-transform/" data-platform="watch" data-search="how to build animatable transform how-to-build-animatable-transform arkui animation playground for harmonyos watches with custom animatable properties, transforms, screen transitions and watch-face motion examples. animation arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch smartwatch transforms watch-face wearable abilitykit arkts arkui backgroundtaskskit basicserviceskit corefilekit imagekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-animatable-transform/main/screenshots/1.png" alt="How To Build Animatable Transform screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Animatable Transform</strong><span class="desc">ArkUI animation playground for HarmonyOS watches with custom animatable properties, transforms, screen transitions and watch-face motion examples.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Background Tasks Kit, Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-crown-gesture-navigator/" data-platform="watch" data-search="how to build crown gesture navigator how-to-build-crown-gesture-navigator gesture navigation codelab for harmonyos watches combining digital crown input, two-finger rotation and sequenced gestures for media controls. arkts arkui codelab deveco-studio digital-crown gesture-recognition harmonyos harmonyos-next huawei-watch media-controls smartwatch wearable abilitykit arkui audiokit basicserviceskit cryptoarchitecturekit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-crown-gesture-navigator/main/screenshots/1.png" alt="How To Build Crown Gesture Navigator screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Crown Gesture Navigator</strong><span class="desc">Gesture navigation codelab for HarmonyOS watches combining digital crown input, two-finger rotation and sequenced gestures for media controls.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit, Crypto Architecture Kit</span></span></a><a class="card" href="../../projects/how-to-build-haptic-coach/" data-platform="watch" data-search="how to build haptic coach how-to-build-haptic-coach rhythm coaching sample for harmonyos watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks. arkts arkui audio-kit codelab deveco-studio haptics harmonyos harmonyos-next huawei-watch rhythm smartwatch spatial-audio wearable abilitykit arkui audiokit basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-haptic-coach/main/screenshots/ss1.png" alt="How To Build Haptic Coach screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Haptic Coach</strong><span class="desc">Rhythm coaching sample for HarmonyOS watches with synchronized audio/haptic cues, output-device routing and spatial-audio capability checks.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Audio Kit, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

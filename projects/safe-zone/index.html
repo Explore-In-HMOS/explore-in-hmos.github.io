@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Safe Zone: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="BLE proximity alert sample for HarmonyOS watches using scanning, advertising and RSSI-based distance estimates between nearby devices."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/safe-zone/"><meta property="og:title" content="Safe Zone: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="BLE proximity alert sample for HarmonyOS watches using scanning, advertising and RSSI-based distance estimates between nearby devices."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/safe-zone/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe Zone", "description": "BLE proximity alert sample for HarmonyOS watches using scanning, advertising and RSSI-based distance estimates between nearby devices.", "codeRepository": "https://github.com/Explore-In-HMOS/safe-zone", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "arkts, arkui, bluetooth-low-energy, connectivity-kit, deveco-studio, harmonyos, harmonyos-next, huawei-watch, proximity, rssi, smartwatch, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-apps/">Watch sample apps</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss1.png" alt="Safe Zone screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss2.png" alt="Safe Zone screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss3.png" alt="Safe Zone screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>Safe Zone</h1>
+      <p class="lead">BLE proximity alert sample for HarmonyOS watches using scanning, advertising and RSSI-based distance estimates between nearby devices.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/safe-zone">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/safe-zone.git"><code>git clone https://github.com/Explore-In-HMOS/safe-zone.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><a href="../../kits/connectivity-kit/">Connectivity Kit</a><span>Performance Analysis Kit</span></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Abluetooth-low-energy&type=repositories">bluetooth-low-energy</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aconnectivity-kit&type=repositories">connectivity-kit</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aproximity&type=repositories">proximity</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Arssi&type=repositories">rssi</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>SafeZone is an innovative sample application built for HarmonyOS-based wearable devices, primarily demonstrating the efficient integration of low-level system services to create real-time, proximity-based alerts. The core function of SafeZone is to establish device-to-device awareness by continuously scanning for and advertising Bluetooth Low Energy (BLE) signals.</p>
+<p>By utilizing the ConnectivityKit Kit and the standard Bluetooth API, the application measures the approximate distance between two nearby compatible wearables (via RSSI calculation). The primary user benefit is instantaneous and visual notification when the distance falls below a configurable safe threshold, promoting smart social and environmental awareness on a compact platform.</p>
+<h1>Preview</h1>
+<div align="left">
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss1.png" loading="lazy" />
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss2.png" loading="lazy" />
+    <img src="https://raw.githubusercontent.com/Explore-In-HMOS/safe-zone/main/screenshots/ss3.png" loading="lazy" />
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li>
+<p>Social and Physical Distancing: Provides subtle, real-time alerts to users when they breach a predetermined social distance threshold (e.g., 1.5 meters) relative to another equipped device.</p>
+</li>
+<li>
+<p>Child Safety and Guardianship: Allows a parent or guardian's watch to alert them immediately if a child (also wearing a device) moves outside a close proximity range (e.g., 5-10 meters), acting as a digital leash.</p>
+</li>
+<li>
+<p>Industrial and Workplace Safety: Ensures workers maintain a safe operating perimeter around heavy machinery, high-voltage areas, or dangerous equipment where physical markers may be insufficient.</p>
+</li>
+<li>
+<p>Asset Tracking and Theft Prevention: Alerts the user if a tagged item (e.g., a specific tool, bag, or wallet broadcasting the required BLE advertisement) is left behind or moved beyond a close range.</p>
+</li>
+<li>
+<p>Collaborative Learning/Training: Facilitates exercises where maintaining formation or specific distances between team members is mandatory (e.g., medical training, military drills).</p>
+</li>
+</ul>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<p><strong>Languages</strong>: ArkTS, ArkUI<br />
+<strong>Libraries/Kits</strong>:</p>
+<ul>
+<li>@kit.ArkUI</li>
+<li>@kit.AbilityKit</li>
+<li>@kit.ConnectivityKit</li>
+<li>@kit.BasicServicesKit</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>&quot;ohos.permission.ACCESS_BLUETOOTH&quot;</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>│   .gitignore
+│   build-profile.json5
+│   hvigorfile.ts
+│   obfuscation-rules.txt
+│   oh-package.json5
+│
+└───src
+    ├───main
+    │   │   module.json5
+    │   │
+    │   ├───ets
+    │   │   ├───entryability
+    │   │   │       EntryAbility.ets
+    │   │   │
+    │   │   ├───entrybackupability
+    │   │   │       EntryBackupAbility.ets
+    │   │   │
+    │   │   ├───pages
+    │   │   │       Index.ets
+    │   │   │
+    │   │   └───utils
+    │   │           BleAdvertisingManager.ets
+    │   │           BleScanManager.ets
+    │   │           RequestPermission.ets
+    │   │
+    │   └───resources
+    │       ├───base
+    │       │   ├───element
+    │       │   │       color.json
+    │       │   │       float.json
+    │       │   │       string.json
+    │       │   │
+    │       │   ├───media
+    │       │   │
+    │       │   └───profile
+    │       │
+    │       ├───dark
+    │       └───rawfile
+    │
+    ├───ohosTest
+
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<ul>
+<li>
+<p>The application requires the following user permissions to function properly:</p>
+<ul>
+<li>ohos.permission.ACCESS_BLUETOOTH – for accessing precise location data.</li>
+</ul>
+</li>
+<li>
+<p>Without the necessary permissions, certain features may not operate correctly.</p>
+</li>
+</ul>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h1>License</h1>
+<p><strong>SafeZone</strong> is distributed under the terms of the <strong>MIT License</strong>.</p>
+<p>See the <a href="https://github.com/Explore-In-HMOS/safe-zone/blob/main/LICENSE">LICENSE</a> file for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/airlines/" data-platform="watch" data-search="airlines airlines flight status and boarding-pass sample for harmonyos watches with mock flight lists, departure/arrival details, gate, seat and boarding-time screens. arkts arkui boarding-pass deveco-studio flight-status harmonyos harmonyos-next huawei-watch smartwatch travel wear-engine wearable wearengine abilitykit arkts arkui corefilekit performanceanalysiskit wearengine"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/airlines/main/screenshots/SS1.png" alt="Airlines screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Airlines</strong><span class="desc">Flight status and boarding-pass sample for HarmonyOS watches with mock flight lists, departure/arrival details, gate, seat and boarding-time screens.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkTS, Wear Engine</span></span></a><a class="card" href="../../projects/beacon-based-attendance/" data-platform="watch" data-search="beacon based attendance beacon-based-attendance ble beacon attendance sample for harmonyos watches, demonstrating proximity check-ins, beacon scanning and background task integration. arkts arkui attendance background-tasks beacon bluetooth-low-energy deveco-studio harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit arkui basicserviceskit connectivitykit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/beacon-based-attendance/main/screenShots/attendance_not_in_range.png" alt="Beacon Based Attendance screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Beacon Based Attendance</strong><span class="desc">BLE beacon attendance sample for HarmonyOS watches, demonstrating proximity check-ins, beacon scanning and background task integration.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Connectivity Kit</span></span></a><a class="card" href="../../projects/currency-converter/" data-platform="watch" data-search="currency converter currency-converter currency converter for harmonyos watches that fetches online exchange rates, with a converter page and a rate list for usd, eur, gbp, try and more. arkts arkui currency-converter deveco-studio exchange-rates finance harmonyos harmonyos-next huawei-watch smartwatch wearable abilitykit arkgraphics2d arkui performanceanalysiskit remotecommunicationkit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/currency-converter/main/Screenshots/image1.png" alt="Currency Converter screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Currency Converter</strong><span class="desc">Currency converter for HarmonyOS watches that fetches online exchange rates, with a converter page and a rate list for USD, EUR, GBP, TRY and more.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkGraphics2D, Remote Communication Kit</span></span></a><a class="card" href="../../projects/meet-by-near-link/" data-platform="watch" data-search="meet by near link meet-by-near-link nearlink business-card sharing sample for harmonyos watches with nearby device discovery and contact-information exchange. arkts arkui business-card contacts deveco-studio device-discovery harmonyos harmonyos-next huawei-watch nearlink smartwatch wearable abilitykit arkdata arkts arkui basicserviceskit nearlinkkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/meet-by-near-link/main/screenshots/1.png" alt="Meet By Near Link screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>Meet By Near Link</strong><span class="desc">NearLink business-card sharing sample for HarmonyOS watches with nearby device discovery and contact-information exchange.</span><span class="meta"><i class="pf watch">Smart Wearable</i> ArkData, ArkTS, Basic Services Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>

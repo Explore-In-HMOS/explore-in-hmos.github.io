@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How To Manage Global Data During Navigation: Smart Wearable sample (ArkTS) | Explore in HarmonyOS</title><meta name="description" content="Navigation data sync codelab for HarmonyOS watches comparing globals, AppStorage, NavPathStack results and a route manager to avoid stale values."><link rel="canonical" href="https://explore-in-hmos.github.io/projects/how-to-manage-global-data-during-navigation/"><meta property="og:title" content="How To Manage Global Data During Navigation: Smart Wearable sample (ArkTS) | Explore in HarmonyOS"><meta property="og:description" content="Navigation data sync codelab for HarmonyOS watches comparing globals, AppStorage, NavPathStack results and a route manager to avoid stale values."><meta property="og:url" content="https://explore-in-hmos.github.io/projects/how-to-manage-global-data-during-navigation/"><meta property="og:type" content="website"><meta property="og:site_name" content="Explore in HarmonyOS"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../../assets/site.css"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss1.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How To Manage Global Data During Navigation", "description": "Navigation data sync codelab for HarmonyOS watches comparing globals, AppStorage, NavPathStack results and a route manager to avoid stale values.", "codeRepository": "https://github.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation", "programmingLanguage": "ArkTS", "license": "https://opensource.org/licenses/MIT", "keywords": "appstorage, arkts, arkui, codelab, deveco-studio, harmonyos, harmonyos-next, huawei-watch, lifecycle, navigation, navpathstack, smartwatch, state-management, wearable", "author": {"@type": "Organization", "name": "Explore-In-HMOS", "url": "https://github.com/Explore-In-HMOS"}, "image": "https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss1.png"}</script></head><body><header class="top"><a class="brand" href="../.././"><span class="dial" aria-hidden="true"></span>Explore in HarmonyOS</a><nav><a href="../../watch-apps/">Watch</a><a href="../../sportwatch-apps/">SportWatch</a><a href="../../pc-how-to/">PC</a><a href="../../kits/">Kits</a><a href="https://github.com/Explore-In-HMOS">GitHub</a></nav></header><main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../watch-how-to/">Watch how-to projects</a></nav>
+<article class="project">
+  <header class="p-head">
+    <div class="gallery "><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss1.png" alt="How To Manage Global Data During Navigation screenshot" loading="eager" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss2.png" alt="How To Manage Global Data During Navigation screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss3.png" alt="How To Manage Global Data During Navigation screenshot" loading="lazy" decoding="async"></span><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss4.png" alt="How To Manage Global Data During Navigation screenshot" loading="lazy" decoding="async"></span></div>
+    <div class="p-info">
+      <h1>How To Manage Global Data During Navigation</h1>
+      <p class="lead">Navigation data sync codelab for HarmonyOS watches comparing globals, AppStorage, NavPathStack results and a route manager to avoid stale values.</p>
+      <dl class="facts"><div><dt>Platform</dt><dd><i class="pf watch">Smart Wearable</i></dd></div><div><dt>Language</dt><dd>ArkTS</dd></div><div><dt>SDK</dt><dd>HarmonyOS SDK 6.0.1(21)</dd></div></dl>
+      <div class="actions"><a class="btn" href="https://github.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation">View source on GitHub</a>
+      <button type="button" class="clone" data-copy="git clone https://github.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation.git"><code>git clone https://github.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation.git</code><span>Copy</span></button></div>
+      <div class="tags"><h2>Kits and modules</h2><p><span>Ability Kit</span><span>ArkUI</span><a href="../../kits/basic-services-kit/">Basic Services Kit</a><span>Performance Analysis Kit</span><a href="../../kits/test-kit/">Test Kit</a></p></div>
+      <div class="tags topics"><h2>Topics</h2><p><a href="https://github.com/Explore-In-HMOS?q=topic%3Aappstorage&type=repositories">appstorage</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkts&type=repositories">arkts</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aarkui&type=repositories">arkui</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Acodelab&type=repositories">codelab</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Adeveco-studio&type=repositories">deveco-studio</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos&type=repositories">harmonyos</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Aharmonyos-next&type=repositories">harmonyos-next</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Ahuawei-watch&type=repositories">huawei-watch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Alifecycle&type=repositories">lifecycle</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anavigation&type=repositories">navigation</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Anavpathstack&type=repositories">navpathstack</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Asmartwatch&type=repositories">smartwatch</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Astate-management&type=repositories">state-management</a><a href="https://github.com/Explore-In-HMOS?q=topic%3Awearable&type=repositories">wearable</a></p></div>
+    </div>
+  </header>
+  <section class="readme"><h2>From the README</h2><p>A sample for HarmonyOS smart wearables that shows when to update shared data during <code>Navigation</code> transitions. When the user goes back from page B to page A, A is shown before B is torn down, so a value that B saves in <code>aboutToDisappear</code> reaches A too late and A shows the old value. The app builds the same &quot;edit daily step goal&quot; flow (Dashboard → Edit Goal → Review → Confirm) four ways: one broken on purpose and three correct ones. It logs every lifecycle callback on the watch in the order it really fires, so you can see the timing for yourself. The rule the codelab teaches: <strong>commit data before you call <code>pop()</code>, <code>popToName()</code> or <code>replacePath()</code>. Never publish results from a closing page's <code>aboutToDisappear</code> or <code>onDisAppear</code>.</strong></p>
+<h1>Preview</h1>
+<div>
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss1.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss2.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss3.png" loading="lazy">
+  <img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/main/screenshots/ss4.png" loading="lazy">
+</div>
+<h1>Use Cases</h1>
+<ul>
+<li><strong>Reproducing the stale-value bug</strong>: Approach 1 writes a plain global in <code>aboutToDisappear()</code> and the Dashboard reads it in <code>onShown()</code>. The Dashboard keeps showing the old goal, and the lifecycle log marks the read with ⚠ STALE.</li>
+<li><strong>Sharing app-wide state with AppStorage</strong>: Approach 2 calls <code>AppStorage.set</code> on Save, before <code>pop()</code>. The Dashboard binds with <code>@StorageProp</code>, so it shows the new value on the first frame after the pop.</li>
+<li><strong>Returning a result to the caller</strong>: Approach 3 passes the goal as a <code>NavPathStack</code> param and returns it with <code>pop(result)</code> / <code>popToName(name, result)</code>. The result reaches the Dashboard's <code>onPop</code> callback synchronously inside <code>pop()</code>, before the Dashboard's <code>onWillShow</code>, with no global state.</li>
+<li><strong>Central route management</strong>: Approach 4 uses a <code>RouteManager</code> singleton that commits the result and notifies listeners, then pops. One <code>setInterception</code> hook sees every transition. The commit-then-pop logic is unit-tested.</li>
+<li><strong>Seeing the real lifecycle order</strong>: The Lifecycle log screen and the log strip on each Dashboard record every callback in the order it fires. On the wearable emulator (API 21), going back from B to A fires: <code>B.onWillHide → A.onWillShow → B.onHidden → B.onWillDisappear → A.onShown → B.onDisAppear → B.aboutToDisappear</code>.</li>
+<li><strong>Checking the app is healthy</strong>: Startup, navigation and uncaught errors are logged to hilog under domain <code>0x0A11</code>, tag <code>NavSyncApp</code>. Run <code>hdc shell hilog -T NavSyncApp</code> to follow them, or <code>hdc hilog | grep NavSync</code> to see them together with the lifecycle log.</li>
+</ul>
+<p><strong>Target APIs</strong></p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Method</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Navigation / NavDestination</td>
+<td><code>onReady</code> / <code>onWillShow</code> / <code>onShown</code> / <code>onWillHide</code> / <code>onHidden</code> / <code>onWillDisappear</code> / <code>onDisAppear</code></td>
+<td>Page lifecycle callbacks whose order the sample logs and explains</td>
+</tr>
+<tr>
+<td>NavPathStack</td>
+<td><code>pushPath</code> / <code>pushPathByName</code> / <code>pop(result)</code> / <code>popToName(name, result)</code></td>
+<td>Navigates between pages and returns results to the caller</td>
+</tr>
+<tr>
+<td>NavPathStack</td>
+<td><code>setInterception</code></td>
+<td>Logs every transition (<code>willShow</code> / <code>didShow</code>) in one place</td>
+</tr>
+<tr>
+<td>NavPathInfo / PopInfo</td>
+<td><code>onPop</code></td>
+<td>Receives the result of <code>pop(result)</code> on the calling page</td>
+</tr>
+<tr>
+<td>AppStorage</td>
+<td><code>set</code> / <code>get</code> / <code>@StorageProp</code></td>
+<td>Stores the shared goal app-wide and binds it to the UI</td>
+</tr>
+<tr>
+<td>ArcList</td>
+<td><code>ArcList</code> / <code>ArcListItem</code> / <code>header</code></td>
+<td>Round-screen list that curves and scales items to the watch face</td>
+</tr>
+<tr>
+<td>Common events</td>
+<td><code>onDigitalCrown</code></td>
+<td>Adjusts the goal with the watch crown</td>
+</tr>
+<tr>
+<td>errorManager</td>
+<td><code>on('error')</code></td>
+<td>Logs uncaught exceptions to hilog</td>
+</tr>
+<tr>
+<td>hilog</td>
+<td><code>info</code> / <code>warn</code> / <code>error</code></td>
+<td>Writes the lifecycle log (tag <code>NavSync</code>) and app health log (tag <code>NavSyncApp</code>)</td>
+</tr>
+</tbody>
+</table>
+<h1>Technology</h1>
+<h2>Stack</h2>
+<ul>
+<li><strong>Languages</strong>: ArkTS, ArkUI</li>
+<li><strong>Frameworks</strong>: HarmonyOS SDK 6.0.1(21)</li>
+<li><strong>Tools</strong>: DevEco Studio Version 6.0.1.251</li>
+<li><strong>Libraries &amp; Kits</strong>:
+<ul>
+<li><code>@kit.ArkUI</code> — Navigation, NavDestination, NavPathStack, ArcList, ComponentContent</li>
+<li><code>@kit.AbilityKit</code> — UIAbility, errorManager</li>
+<li><code>@kit.PerformanceAnalysisKit</code> — hilog for logging</li>
+<li><code>@kit.TestKit</code> / <code>@ohos/hypium</code> — UI and unit tests</li>
+</ul>
+</li>
+</ul>
+<h2>Required Permissions</h2>
+<ul>
+<li>None</li>
+</ul>
+<h1>Directory Structure</h1>
+<pre><code>entry/src/main/ets/
+├── entryability/
+│   └── EntryAbility.ets            // Main entry point, loads pages/Index, logs startup and uncaught errors
+├── pages/
+│   └── Index.ets                   // Root Navigation that owns the app-wide NavPathStack
+├── common/
+│   ├── Constants.ets               // Route names, storage keys, palette, ArcList layout
+│   ├── AppLog.ets                  // App health log to hilog (tag &quot;NavSyncApp&quot;)
+│   ├── LifecycleLogger.ets         // Ordered lifecycle log (tag &quot;NavSync&quot;), flags stale reads
+│   ├── RouteCore.ets               // Testable commit-then-navigate logic
+│   ├── RouteManager.ets            // Route-management singleton wrapping NavPathStack, with interception
+│   └── GoalStore.ets               // Plain global used by the broken approach
+├── approaches/
+│   ├── broken/                     // Approach 1: writes in aboutToDisappear (stale on purpose)
+│   ├── appstorage/                 // Approach 2: AppStorage, set before pop
+│   ├── popresult/                  // Approach 3: NavPathStack param + pop(result)
+│   └── routemgr/                   // Approach 4: RouteManager, commit then pop
+└── views/
+    ├── HomePage.ets                // ArcList menu of the four approaches, log and compare
+    ├── LogPage.ets                 // Full ordered lifecycle log
+    ├── ComparePage.ets             // Which approach to use when
+    └── components/                 // Shared Dashboard/Edit/Confirm views, goal editor, ArcList header, log rows
+</code></pre>
+<h1>Constraints and Restrictions</h1>
+<h2>Supported Device</h2>
+<ul>
+<li>Huawei Watch 5</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>Round-screen wearable (<code>ArcList</code> needs the round-screen capability <code>SystemCapability.ArkUI.ArkUI.Circle</code>)</li>
+<li>Signing configured in DevEco Studio before running on a watch</li>
+<li>HarmonyOS API level 21 or higher</li>
+</ul>
+<h1>License</h1>
+<p><strong>How to Manage Global Data During Navigation</strong> is distributed under the terms of the MIT License. See the <a href="https://github.com/Explore-In-HMOS/how-to-manage-global-data-during-navigation/blob/main/LICENSE">LICENSE</a> for more information.</p>
+</section>
+  <section class="related"><h2>Related samples</h2><div class="grid"><a class="card" href="../../projects/how-to-build-ability-start/" data-platform="watch" data-search="how to build ability start how-to-build-ability-start ability kit launch and deep-link routing sample for harmonyos watches, using mock target abilities to demonstrate launch options and returned results. ability-kit arkts arkui codelab deep-linking deveco-studio harmonyos harmonyos-next huawei-watch navigation smartwatch wearable abilitykit arkui basicserviceskit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-ability-start/main/screenshots/1.png" alt="How To Build Ability Start screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Ability Start</strong><span class="desc">Ability Kit launch and deep-link routing sample for HarmonyOS watches, using mock target abilities to demonstrate launch options and returned results.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit</span></span></a><a class="card" href="../../projects/how-to-build-advanced-map-overlays/" data-platform="watch" data-search="how to build advanced map overlays how-to-build-advanced-map-overlays advanced map kit overlays for harmonyos watches with custom arcs, animated route traces, dynamic markers and map interaction events. arkts arkui codelab deveco-studio harmonyos harmonyos-next huawei-watch map-kit map-overlays maps route-animation smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-advanced-map-overlays/main/screenshots/i1.png" alt="How To Build Advanced Map Overlays screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Advanced Map Overlays</strong><span class="desc">Advanced Map Kit overlays for HarmonyOS watches with custom arcs, animated route traces, dynamic markers and map interaction events.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-coordinate-toolkit/" data-platform="watch" data-search="how to build coordinate toolkit how-to-build-coordinate-toolkit offline coordinate conversion sample for harmonyos watches using synchronous and asynchronous wgs84-to-gcj02 conversion and distance calculations. arkts arkui codelab coordinates deveco-studio gcj02 harmonyos harmonyos-next huawei-watch map-kit smartwatch wearable wgs84 abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-coordinate-toolkit/main/screenshots/1.png" alt="How To Build Coordinate Toolkit screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Coordinate Toolkit</strong><span class="desc">Offline coordinate conversion sample for HarmonyOS watches using synchronous and asynchronous WGS84-to-GCJ02 conversion and distance calculations.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a><a class="card" href="../../projects/how-to-build-custom-tile-layers/" data-platform="watch" data-search="how to build custom tile layers how-to-build-custom-tile-layers custom map-layer sample for harmonyos watches using map kit tileoverlay, geographic overlays and touch/digital crown navigation with mvvm. arkts arkui codelab deveco-studio digital-crown harmonyos harmonyos-next huawei-watch map-kit map-overlays map-tiles smartwatch wearable abilitykit arkui basicserviceskit mapkit performanceanalysiskit"><span class="screen round watch "><img src="https://raw.githubusercontent.com/Explore-In-HMOS/how-to-build-custom-tile-layers/main/screenshots/ss1.png" alt="How To Build Custom Tile Layers screenshot" loading="lazy" decoding="async"></span><span class="body"><strong>How To Build Custom Tile Layers</strong><span class="desc">Custom map-layer sample for HarmonyOS watches using Map Kit TileOverlay, geographic overlays and touch/digital crown navigation with MVVM.</span><span class="meta"><i class="pf watch">Smart Wearable</i> Basic Services Kit, Map Kit</span></span></a></div></section>
+</article></main><footer class="foot"><p>Explore in HarmonyOS is the catalog of open source samples published by <a href="https://github.com/Explore-In-HMOS">Explore-In-HMOS</a> on GitHub. Every project is MIT licensed unless its repository says otherwise.</p><p><a href="https://github.com/Explore-In-HMOS/hmos-index">hmos-index</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md">Getting started</a> · <a href="https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a></p></footer><script src="../../assets/site.js" defer></script></body></html>
