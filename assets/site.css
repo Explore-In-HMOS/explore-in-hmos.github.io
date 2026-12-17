@@ -100,10 +100,11 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 64px}
 
 .page-head{padding:32px 0 24px}
 .page-head h1{font-size:clamp(32px,4vw,48px);letter-spacing:-.03em;line-height:1.05;margin:0 0 12px}
-.kits{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.kits a{display:flex;justify-content:space-between;gap:10px;padding:14px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;text-decoration:none;color:var(--ink)}
+.kits{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));grid-auto-rows:1fr;gap:10px}
+.kits li{display:flex}
+.kits a{flex:1;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;text-decoration:none;color:var(--ink)}
 .kits a:hover{border-color:var(--ink)}
-.kits span{color:var(--ink-2);font-size:14px}
+.kits a>span{flex:none;white-space:nowrap;color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;background:var(--porcelain);border-radius:999px;padding:2px 9px}
 
 .crumbs{padding:16px 0 0;font-size:14px;color:var(--ink-2)}
 .crumbs a{color:var(--ink-2)}
