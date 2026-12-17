@@ -13,6 +13,7 @@
   --pc-soft:#ece8fc;
   --other:#55626e;
   --other-soft:#e9edf0;
+  --lib:#2f7d4f;
   --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
 }
@@ -46,6 +47,7 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 64px}
 .chip.watch:not(.on){box-shadow:inset 4px 0 0 var(--watch)}
 .chip.sport:not(.on){box-shadow:inset 4px 0 0 var(--sport)}
 .chip.pc:not(.on){box-shadow:inset 4px 0 0 var(--pc)}
+.chip.lib:not(.on){box-shadow:inset 4px 0 0 var(--lib)}
 
 .dial-cluster{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
 .dial-cluster .screen{position:absolute;width:30%}
@@ -119,6 +121,9 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 64px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
 .btn{display:inline-flex;align-items:center;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
 .btn:hover{background:#000}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--porcelain)}
+.ohpm{display:flex;flex-wrap:wrap;gap:10px;width:100%}
 .clone{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:10px 14px;border-radius:999px;border:1.5px solid var(--rule);background:var(--paper);cursor:pointer;font:inherit;color:var(--ink)}
 .clone code{font-family:var(--mono);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .clone span{font-weight:600;font-size:13px;color:var(--watch)}
