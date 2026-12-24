@@ -1,6 +1,6 @@
 # Explore in HarmonyOS
 
-> 598 open source sample projects for Huawei wearable and HarmonyOS PC development. Smart Wearable projects (HUAWEI WATCH 5 / WATCH 4) are written in ArkTS; SportWatch projects (WATCH GT / FIT, repository prefix `sportwatch-`) are written in JavaScript with HML and CSS; HarmonyOS PC projects (2in1 devices, repository prefix `pc-`) are mostly ArkTS, with a few Flutter and Python samples. ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS NEXT. Code from one platform does not run on another.
+> ~600 open source sample projects for Huawei wearable and HarmonyOS PC development. Smart Wearable projects (HUAWEI WATCH 5 / WATCH 4) are written in ArkTS; SportWatch projects (WATCH GT / FIT, repository prefix `sportwatch-`) are written in JavaScript with HML and CSS; HarmonyOS PC projects (2in1 devices, repository prefix `pc-`) are mostly ArkTS, with a few Flutter and Python samples. ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS NEXT. Code from one platform does not run on another.
 
 ## Guides
 
