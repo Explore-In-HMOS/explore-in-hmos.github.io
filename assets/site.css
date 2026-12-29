@@ -145,6 +145,15 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 64px}
 .readme table{border-collapse:collapse;display:block;overflow:auto}
 .readme td,.readme th{border:1px solid var(--rule);padding:6px 10px}
 .readme blockquote{margin:12px 0;padding:8px 16px;border-left:4px solid var(--sport);background:var(--sport-soft);border-radius:0 10px 10px 0}
+.article{margin-top:24px;font-size:18px;line-height:1.6}
+.article h1{font-size:clamp(32px,4vw,46px);line-height:1.08;margin:8px 0 14px}
+.article h2{color:var(--ink);font-size:26px;margin:36px 0 10px}
+.article figure{margin:28px 0}
+.article img{display:block;width:100%;max-height:none;margin:0}
+.article figcaption{font-size:14px;color:var(--ink-2);margin-top:8px}
+.article li{margin-bottom:8px}
+.article li code{overflow-wrap:anywhere}
+.byline{color:var(--ink-2);font-size:14px}
 .related{padding:36px 0 0}
 .related h2{font-size:24px;letter-spacing:-.02em}
 
